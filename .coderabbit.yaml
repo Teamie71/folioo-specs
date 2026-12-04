@@ -13,25 +13,33 @@ reviews:
   path_instructions:
     - path: "features/**/*.md"
       instructions: |
-        AGENTS.md의 문서 조회·원문 연결·기획 검토 기준 적용.
+        README.md의 문서 기준·ID·버전 읽기와 AGENTS.md의 파일 배치·원문 연결·업데이트·기능 연결 기준 적용.
     - path: "policies/**/*.md"
       instructions: |
-        AGENTS.md의 계승·정책·결정 근거 및 기획 검토 기준 적용.
+        AGENTS.md의 계승·정책·결정 근거 기준 적용.
     - path: "updates/**/*.md"
       instructions: |
-        AGENTS.md의 문서 조회·계승·기획 검토·업데이트 최종본 기준 적용.
+        README.md의 문서 기준과 AGENTS.md의 업데이트·기능 연결·브랜치·병합·최종본 기준 적용.
     - path: "decisions/**/*.md"
       instructions: |
-        AGENTS.md의 계승·정책·결정 근거 및 기획 검토 기준 적용.
+        AGENTS.md의 계승·정책·결정 근거 기준 적용.
 knowledge_base:
   code_guidelines:
     enabled: true
     filePatterns:
-      - files: "AGENTS.md"
+      - files: "README.md"
         applyTo: "features/**/*.md"
       - files: "AGENTS.md"
+        applyTo: "features/**/*.md"
+      - files: "README.md"
         applyTo: "policies/**/*.md"
       - files: "AGENTS.md"
+        applyTo: "policies/**/*.md"
+      - files: "README.md"
         applyTo: "updates/**/*.md"
+      - files: "AGENTS.md"
+        applyTo: "updates/**/*.md"
+      - files: "README.md"
+        applyTo: "decisions/**/*.md"
       - files: "AGENTS.md"
         applyTo: "decisions/**/*.md"
