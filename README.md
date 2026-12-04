@@ -40,8 +40,7 @@ folioo-specs/
 │       └── release.json                # 업데이트 최종본 참조
 ├── features/                           # 기능별 상세 문서
 │   └── <FEAT-ID>/
-│       ├── feature-overview.md         # 기능 개요와 관련 문서
-│       ├── spec.md                     # 기능명세
+│       ├── spec.md                     # 기능 개요·관련 문서·기능명세
 │       ├── screen-description.md       # 화면 설명·정책·예외
 │       ├── wireframe.json              # Figma 위치와 선택 버전
 │       ├── elements.json               # 화면요소 ID 연결
@@ -96,8 +95,7 @@ folioo-specs/
 
 | 파일 | 내용 |
 | --- | --- |
-| `feature-overview.md` | 기능 개요와 관련 명세·화면·정책 진입점 |
-| `spec.md` | 기능명세서와 적용 요구사항 |
+| `spec.md` | 상단의 기능 개요·상위 기획·관련 문서 링크와 상세 요구사항 |
 | `screen-description.md` | 화면 설명·정책·예외와 화면요소 ID 참조 |
 | `wireframe.json` | 선택한 Figma 파일·페이지·기능 Section·화면 Frame·버전과 이미지 경로 |
 | `elements.json` | 화면 설명에서 참조하는 요소 ID와 Figma 요소 연결 |
