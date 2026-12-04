@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-004",
+  "feature_id": "FEAT-001",
+  "version_policy": "legacy",
+  "version": "v.3.9",
+  "source_version": "v.3.9",
+  "figma": {
+    "file_key": "190ub4CA8flVwOniEWAXRd",
+    "file_name": "화면설계서 v.3",
+    "file_version_id": null,
+    "page": {
+      "node_id": "1677:1132",
+      "name": "v.3.9 (26.09.23)",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+    },
+    "section": {
+      "node_id": "1677:4112",
+      "name": "직무 찾기",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112"
+    }
+  },
+  "section_image_path": null,
+  "screens": [
+    {
+      "screen_id": "SCR-001",
+      "name": "직무 찾기 - 메인",
+      "frame_node_id": "1677:4410",
+      "description_node_id": "1677:4604",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4410",
+      "image_path": null,
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-002",
+      "name": "직무 찾기 - 전공",
+      "frame_node_id": "1677:4113",
+      "description_node_id": "1677:4619",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113",
+      "image_path": null,
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-003",
+      "name": "직무 찾기 - 흥미",
+      "frame_node_id": "1677:4235",
+      "description_node_id": "1677:4650",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4235",
+      "image_path": null,
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-004",
+      "name": "직무 찾기 - 가치관",
+      "frame_node_id": "1677:4184",
+      "description_node_id": "1677:4635",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4184",
+      "image_path": null,
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-005",
+      "name": "직무 찾기 - 대기",
+      "frame_node_id": "1677:4213",
+      "description_node_id": "1677:4667",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4213",
+      "image_path": null,
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-006",
+      "name": "직무 찾기 - 결과",
+      "frame_node_id": "1677:4436",
+      "description_node_id": "1677:4844",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4436",
+      "image_path": null,
+      "auxiliary_nodes": [
+        {
+          "state_name": "all-types-modal",
+          "name": "전체 유형 모달",
+          "node_id": "1677:5004",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5004",
+          "image_path": null
+        },
+        {
+          "state_name": "guest-job-card",
+          "name": "비로그인 직무 카드",
+          "node_id": "2138:1138",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1138",
+          "image_path": null
+        },
+        {
+          "state_name": "guest-company-card",
+          "name": "비로그인 기업 형태 카드",
+          "node_id": "2138:1139",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1139",
+          "image_path": null
+        },
+        {
+          "state_name": "link-copied-toast",
+          "name": "링크 복사 토스트 메세지",
+          "node_id": "1677:4974",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4974",
+          "image_path": null
+        }
+      ]
+    },
+    {
+      "screen_id": "SCR-007",
+      "name": "직무 찾기 - 결과 공유",
+      "frame_node_id": "1677:4700",
+      "description_node_id": null,
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4700",
+      "image_path": null,
+      "auxiliary_nodes": []
+    }
+  ],
+  "external_dependencies": [
+    {
+      "name": "로그인 안내 모달 (공통 5)",
+      "section_node_id": "1677:1133",
+      "node_id": "1677:1552",
+      "note": "공통 Section 요소. 레포 미등록"
+    }
+  ]
+}

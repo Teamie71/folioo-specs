@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-001",
+  "title": "직무 찾기",
+  "version_policy": "legacy",
+  "planning_refs": [
+    {
+      "document_id": "DOC-001",
+      "type": "prd",
+      "update_id": "UPD-003",
+      "path": "updates/UPD-003/PRD.md"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-002",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "version": "v.1",
+      "source_version": "v.1",
+      "source_type": "notion",
+      "source_url": "https://app.notion.com/p/1a366be5909b82818f3a01b2f2da4d84",
+      "previous_source_url": null,
+      "source_page_id": "1a366be5-909b-8281-8f3a-01b2f2da4d84",
+      "source_title": "직무 찾기",
+      "source_last_edited_at": "2026-10-05T05:31:14.018Z",
+      "collected_at": "2026-12-04T10:30:34Z",
+      "source_content_sha256": "f149ae31a71a6884bab901cc1a62c5ef5fc87a85e0b46e0cd33e208fa0bb6d48",
+      "source_content_basis": "Notion 페이지 하위 블록 138개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
+      "repository_content_sha256": "378a44e553b08825db519ffcc72a20390a33414fd90f6b594788f995d1ca7922",
+      "unstored_source_attachments": [
+        {
+          "block": "토글 「경기도일자리포털 직업선호도 검사 예시」",
+          "count": 7,
+          "note": "참고 스크린샷. 레포 보관 예정 (원본 파일 확보 대기)"
+        }
+      ],
+      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)"
+    },
+    {
+      "document_id": "DOC-003",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "version": "v.3.9",
+      "source_version": "v.3.9",
+      "wireframe_version": "v.3.9",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전 연결",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112",
+      "previous_source_url": null,
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v.3.9 (26.09.23)",
+      "source_section_node_id": "1677:4112",
+      "source_file_version_id": null,
+      "collected_at": "2026-12-04T10:30:34Z",
+      "source_content_sha256": null,
+      "source_content_basis": "Figma 내용 해시 미산출",
+      "repository_content_sha256": "f10c2a169f2dfe5a5d81ed17f10c069344f015aea91ad9a5885e9ee6ba5732bc"
+    },
+    {
+      "document_id": "DOC-004",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "version": "v.3.9",
+      "source_version": "v.3.9",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112",
+      "previous_source_url": null,
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_section_node_id": "1677:4112",
+      "source_file_version_id": null,
+      "collected_at": "2026-12-04T10:30:34Z",
+      "repository_content_sha256": "80d2a4240d822813d5bfcf25d919569e83a5f43ff114b3a0910bea45bac3d0e4",
+      "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영"
+    },
+    {
+      "document_id": "DOC-005",
+      "type": "reference-data",
+      "title": "직무 찾기 DB",
+      "path": "assets/data/",
+      "version": "v.1",
+      "source_version": "v.1",
+      "source_type": "google-sheets",
+      "source_url": "https://docs.google.com/spreadsheets/d/1S3-wFH48P2mxUO8HgXDJP6RVoCuzPa-6pcjPwwyxj3Y/edit?gid=0#gid=0",
+      "previous_source_url": null,
+      "source_spreadsheet_id": "1S3-wFH48P2mxUO8HgXDJP6RVoCuzPa-6pcjPwwyxj3Y",
+      "collected_at": "2026-12-04T10:30:34Z",
+      "collection_method": "시트별 CSV 내보내기 원본 그대로 보관",
+      "files": [
+        {
+          "sheet_name": "직무 배점표",
+          "gid": "0",
+          "path": "assets/data/job-scores.csv",
+          "bytes": 2933,
+          "source_content_sha256": "9cd86fd86a7ee8843cc9f4df0751cc5fe552e82e179b55006ec10236b26463ca",
+          "repository_content_sha256": "9cd86fd86a7ee8843cc9f4df0751cc5fe552e82e179b55006ec10236b26463ca"
+        },
+        {
+          "sheet_name": "직무 결과표",
+          "gid": "1509671270",
+          "path": "assets/data/job-results.csv",
+          "bytes": 31859,
+          "source_content_sha256": "d2b87ccc7f111050a25d14e69279d0023883d89f0551182c4f6e6ce35995ed4f",
+          "repository_content_sha256": "d2b87ccc7f111050a25d14e69279d0023883d89f0551182c4f6e6ce35995ed4f"
+        },
+        {
+          "sheet_name": "기업 결과표",
+          "gid": "1620399878",
+          "path": "assets/data/company-results.csv",
+          "bytes": 3566,
+          "source_content_sha256": "d058a6d65fe3011a96dbc6584283901991b1fd311a1053de24a805f5466bf9f8",
+          "repository_content_sha256": "d058a6d65fe3011a96dbc6584283901991b1fd311a1053de24a805f5466bf9f8"
+        },
+        {
+          "sheet_name": "기업 배점표",
+          "gid": "2011497573",
+          "path": "assets/data/company-scores.csv",
+          "bytes": 293,
+          "source_content_sha256": "7ab2b610fe1aecd228e480f9f62bdf4075a79f3d018dbf88dfb5775a456b1877",
+          "repository_content_sha256": "7ab2b610fe1aecd228e480f9f62bdf4075a79f3d018dbf88dfb5775a456b1877"
+        },
+        {
+          "sheet_name": "성향 문항",
+          "gid": "2128224225",
+          "path": "assets/data/interest-questions.csv",
+          "bytes": 1538,
+          "source_content_sha256": "9e1427602cfaeb2d34aa4d5b8134d94b8a092e6df2447232b43cfceab8b803f0",
+          "repository_content_sha256": "9e1427602cfaeb2d34aa4d5b8134d94b8a092e6df2447232b43cfceab8b803f0"
+        },
+        {
+          "sheet_name": "가치관 문항",
+          "gid": "1604811951",
+          "path": "assets/data/value-questions.csv",
+          "bytes": 2828,
+          "source_content_sha256": "647e93064b6c6319e3595328a2f26bbbb349505451a42747b79f2f9fed611fb6",
+          "repository_content_sha256": "647e93064b6c6319e3595328a2f26bbbb349505451a42747b79f2f9fed611fb6"
+        }
+      ],
+      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)"
+    }
+  ],
+  "related_files": {
+    "elements": "elements.json"
+  },
+  "assets": []
+}

@@ -1,4 +1,47 @@
 {
   "schema_version": 1,
-  "screens": []
+  "screens": [
+    {
+      "screen_id": "SCR-001",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 메인",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-002",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 전공",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-003",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 흥미",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-004",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 가치관",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-005",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 대기",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-006",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 결과",
+      "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-007",
+      "feature_id": "FEAT-001",
+      "name": "직무 찾기 - 결과 공유",
+      "path": "features/FEAT-001/screen-description.md"
+    }
+  ]
 }
