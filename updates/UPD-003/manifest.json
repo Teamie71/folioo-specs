@@ -82,6 +82,19 @@
               "version_after": "v.1"
             }
           ]
+        },
+        {
+          "summary": "v.3 IA 등록에 따라 기능명세 상단 IA 링크를 v.3 IA 「직무 찾기」 항목으로 연결",
+          "pull_request": 9,
+          "base_commit": "02bf1c3148b466a5f53020364acdbbadee2265ca",
+          "documents": [
+            {
+              "document_id": "DOC-002",
+              "path": "features/FEAT-001/spec.md",
+              "version_before": "v.1",
+              "version_after": "v.1"
+            }
+          ]
         }
       ]
     }
