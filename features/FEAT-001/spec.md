@@ -11,7 +11,7 @@ source_version: "v.1"
 
 - 기능: FEAT-001 직무 찾기
 - 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md) — 2.1의 「4. 직무 찾기 → 추가」, 2.2의 「1. 직무 찾기」 타깃·페르소나, 3.2 직무 찾기 릴리즈 범위
-- IA: 레포 미등록. 연결 대상 미확정
+- IA: [v.3 IA](../../updates/UPD-003/IA.md) — 「직무 찾기」 항목
 - 공통 정책: 레포 미등록
 - 기능 정책: [결과 저장](policies/result-storage.md)
 - 화면 설명: [screen-description.md](screen-description.md)

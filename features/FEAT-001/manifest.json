@@ -9,6 +9,12 @@
       "type": "prd",
       "update_id": "UPD-003",
       "path": "updates/UPD-003/PRD.md"
+    },
+    {
+      "document_id": "DOC-007",
+      "type": "ia",
+      "update_id": "UPD-003",
+      "path": "updates/UPD-003/IA.md"
     }
   ],
   "documents": [
@@ -27,7 +33,7 @@
       "collected_at": "2026-12-04T15:19:00Z",
       "source_content_sha256": "696c832b454353d14c35bfc72543554b6603ed77064925c6e66e4e43bb64abef",
       "source_content_basis": "Notion 페이지 하위 블록 148개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
-      "repository_content_sha256": "5909c41eff29f787942b4ad4230eeaa76c767cbb0d4f9698bd264ae41ad36284",
+      "repository_content_sha256": "325be87472dfb71a2a064d32bc0786765cb6e84a1b05a92d88cc182ee9c45e04",
       "unstored_source_attachments": [
         {
           "block": "토글 「경기도일자리포털 직업선호도 검사 예시」",

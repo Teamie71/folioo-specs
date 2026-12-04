@@ -16,6 +16,26 @@
       "collected_at": "2026-11-20T20:26:57.935Z",
       "source_content_sha256": "256aa4b31ead5ca4335b7d492b3979500b320f2d80045c957e0c6e720df0b4ad",
       "repository_content_sha256": "c1d5f1a319329e7e596a71b0eb024c066ad5f81bd5029c0e16d5b3aeef5714c8"
+    },
+    {
+      "document_id": "DOC-007",
+      "type": "ia",
+      "path": "IA.md",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=1-137",
+      "previous_source_url": null,
+      "source_file_key": "AAYZkVCC4agWvx9VH88zFL",
+      "source_page_node_id": "1:137",
+      "source_page_name": "v.3",
+      "source_node_id": "1:138",
+      "source_title": "IA",
+      "source_version": "v.3",
+      "source_file_version_id": null,
+      "collected_at": "2026-12-04T15:26:24Z",
+      "source_content_sha256": "959e235c75b80e496797ce54cd3b0f3c874592960cb6dd0def5b42d91004f52c",
+      "source_content_basis": "v.3 페이지 그룹 1:138의 도형 35개 [node ID, 텍스트, x, y, 상자 형태]와 연결선 18개 [node ID, x, y, 길이, 회전] 배열 JSON",
+      "repository_content_sha256": "298070b9838f270c4e150c246dff8e28d117534f4eb028f5c3f6c9e0eb0a9bac",
+      "source_note": "원문 파일의 v.1 페이지(0:1)는 수집 범위 외. IA 이미지는 레포 미보관"
     }
   ],
   "features": [

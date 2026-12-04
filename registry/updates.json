@@ -6,7 +6,9 @@
       "update_id": "UPD-003",
       "title": "v.3",
       "path": "updates/UPD-003/PRD.md",
-      "prd_document_id": "DOC-001"
+      "prd_document_id": "DOC-001",
+      "ia_path": "updates/UPD-003/IA.md",
+      "ia_document_id": "DOC-007"
     }
   ]
 }
