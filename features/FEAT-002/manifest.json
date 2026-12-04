@@ -29,7 +29,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "a6d2be032ff8acecec59f8ee176e2014c7eebff80db2ccf4db80e52a0d24b5a9",
+      "repository_content_sha256": "2b3aaba1831a5e5b44d320cd0808f3c3ab093a2d2d5674f22e3f121bf55c031b",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -60,7 +60,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "81e7112af8eff4703e54b50840c81f692ceb5f4d051d81bf8d4a4548ae9e9747",
+      "repository_content_sha256": "3494eb9e29abc45ae938019056aee655d3c69d3cd598a175b3e92d774945c05f",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -90,7 +90,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "5af9c9ac241fc14da75f849f6582eb1744b38637410b0b9c576bd10c5fae0dc0",
+      "repository_content_sha256": "cdc96b91a463b72128699f7ed138f0b04c01d344bf4085bea90fc22425a63690",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -332,7 +332,8 @@
       "맵 뷰 확대 설명의 6-1 참조를 5-1로 정정",
       "문제해결 템플릿의 4단계 1개·5단계 4개 구조 명확화",
       "선택 삭제의 상하위 선택 동기화·표시 개수와 삭제 범위 일치 명시",
-      "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분"
+      "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분",
+      "외부 진입 대상과 경험 정리 페이지의 기본 뷰 정의 분리"
     ],
     "source_updated": false,
     "service_reference": {
