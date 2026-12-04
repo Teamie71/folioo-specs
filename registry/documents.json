@@ -30,6 +30,12 @@
       "type": "reference-data",
       "feature_id": "FEAT-001",
       "path": "features/FEAT-001/assets/data/"
+    },
+    {
+      "document_id": "DOC-006",
+      "type": "feature-policy",
+      "feature_id": "FEAT-001",
+      "path": "features/FEAT-001/policies/result-storage.md"
     }
   ]
 }

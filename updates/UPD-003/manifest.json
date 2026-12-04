@@ -52,6 +52,12 @@
               "path": "features/FEAT-001/assets/data/",
               "version_before": null,
               "version_after": "v.1"
+            },
+            {
+              "document_id": "DOC-006",
+              "path": "features/FEAT-001/policies/result-storage.md",
+              "version_before": null,
+              "version_after": "v.1"
             }
           ]
         }

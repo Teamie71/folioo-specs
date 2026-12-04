@@ -27,7 +27,7 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "source_content_sha256": "f149ae31a71a6884bab901cc1a62c5ef5fc87a85e0b46e0cd33e208fa0bb6d48",
       "source_content_basis": "Notion 페이지 하위 블록 138개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
-      "repository_content_sha256": "dd37e18b6aec599d52f2fd2191aaf041bf8cf9bddc86cf1e9c6e87451cb3520d",
+      "repository_content_sha256": "651e4ee9b57c78aa280cef336484a7fe89e1524fbb117c3c8b6ba6b1fdfcd359",
       "unstored_source_attachments": [
         {
           "block": "토글 「경기도일자리포털 직업선호도 검사 예시」",
@@ -56,7 +56,7 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "551a71e954a9425073eb81b31ee0d2f99973d9486148011c2d0836b24b06f01d"
+      "repository_content_sha256": "77eb0c528f3c3b85a3d5066ec81ac75ab6ed65061da70a79740a8d74c44f3603"
     },
     {
       "document_id": "DOC-004",
@@ -74,6 +74,25 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "repository_content_sha256": "80d2a4240d822813d5bfcf25d919569e83a5f43ff114b3a0910bea45bac3d0e4",
       "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영"
+    },
+    {
+      "document_id": "DOC-006",
+      "type": "feature-policy",
+      "path": "policies/result-storage.md",
+      "version": "v.1",
+      "source_version": "v.1",
+      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)",
+      "source_type": "notion",
+      "source_url": "https://app.notion.com/p/1a366be5909b82818f3a01b2f2da4d84",
+      "source_section": "6. 결과 저장 정책",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4845",
+      "previous_source_note": "Figma v.3.9 직무 찾기 결과 화면 설명 「결과 저장」. 2026-12-04 기능 정책으로 이동하며 Notion에 추가, Figma에서 삭제",
+      "collected_at": null,
+      "repository_content_sha256": "2b70b98bc5e61e76c847bf3dcca95e49fa09500040b19659fe0d454c58d05109",
+      "source_last_edited_at": null,
+      "source_content_sha256": null,
+      "source_content_basis": null,
+      "source_page_id": null
     },
     {
       "document_id": "DOC-005",
