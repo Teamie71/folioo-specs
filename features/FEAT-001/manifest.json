@@ -95,7 +95,7 @@
           "path": "assets/data/job-scores.csv",
           "bytes": 2933,
           "source_content_sha256": "9cd86fd86a7ee8843cc9f4df0751cc5fe552e82e179b55006ec10236b26463ca",
-          "repository_content_sha256": "9cd86fd86a7ee8843cc9f4df0751cc5fe552e82e179b55006ec10236b26463ca"
+          "repository_content_sha256": "e1262182508e544efda78d98b4ef97be5ad54166d7a3089f25d3c95324d26de3"
         },
         {
           "sheet_name": "직무 결과표",
@@ -103,7 +103,7 @@
           "path": "assets/data/job-results.csv",
           "bytes": 31859,
           "source_content_sha256": "d2b87ccc7f111050a25d14e69279d0023883d89f0551182c4f6e6ce35995ed4f",
-          "repository_content_sha256": "d2b87ccc7f111050a25d14e69279d0023883d89f0551182c4f6e6ce35995ed4f"
+          "repository_content_sha256": "8bc3fcb89056ae81e7f4e850d6c23ffa4d83e202f50928c6bba9256e6288bda2"
         },
         {
           "sheet_name": "기업 결과표",
