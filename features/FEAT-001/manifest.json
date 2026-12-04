@@ -56,7 +56,7 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "77eb0c528f3c3b85a3d5066ec81ac75ab6ed65061da70a79740a8d74c44f3603"
+      "repository_content_sha256": "35a8b7e53d23f41ac4a7c0ae27e4e561649f65224ba2702add07c8b5c61c46e2"
     },
     {
       "document_id": "DOC-004",
@@ -88,7 +88,7 @@
       "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4845",
       "previous_source_note": "Figma v.3.9 직무 찾기 결과 화면 설명 「결과 저장」. 2026-12-04 기능 정책으로 이동하며 Notion에 추가, Figma에서 삭제",
       "collected_at": null,
-      "repository_content_sha256": "b70039814ee7765ea1b72e29ebc8912dbe7c1daf78ad6621d1e6366018c601de",
+      "repository_content_sha256": "0d0db609255f6368c666a4e59400492b14dcaa4ad910d63f6b9d8b57fbd2747f",
       "source_last_edited_at": null,
       "source_content_sha256": null,
       "source_content_basis": null,
