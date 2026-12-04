@@ -19,7 +19,7 @@ reviews:
         AGENTS.md의 계승·정책·결정 근거 기준 적용.
     - path: "updates/**/*.md"
       instructions: |
-        README.md의 문서 기준과 AGENTS.md의 업데이트·기능 연결·브랜치·병합·최종본 기준 적용.
+        README.md의 문서 기준과 AGENTS.md의 업데이트·기능 연결·브랜치·병합·변경 이력 기준 적용.
     - path: "decisions/**/*.md"
       instructions: |
         AGENTS.md의 계승·정책·결정 근거 기준 적용.
