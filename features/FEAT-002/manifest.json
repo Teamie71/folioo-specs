@@ -322,7 +322,7 @@
   ],
   "local_revision": {
     "status": "local-draft",
-    "base_commit": "3aec2496c1c2539a53aa8f64285e0ee30dbea07e",
+    "base_commit": "7c73888ffb61c992e1dd4c492bc9cdf134c1d366",
     "summaries": [
       "활동 50개 계정 로그인 시 기존 데이터 유지·비로그인 데이터 폐기",
       "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정",
