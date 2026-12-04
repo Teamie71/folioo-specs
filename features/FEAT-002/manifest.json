@@ -60,7 +60,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "4b9c5a88646a7e571b0e860f961bad7f8d0b42e29be9ab58fe5c844240d26070",
+      "repository_content_sha256": "7168eb5eb9a06ef2b004f75ee720a86622e45aa73b0facf56d573b3428a845bd",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -90,7 +90,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "09113a06416e559569fb4fa0592944b2e2afb79e7f875c993c7c8f681a2fb3e9",
+      "repository_content_sha256": "5af9c9ac241fc14da75f849f6582eb1744b38637410b0b9c576bd10c5fae0dc0",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -321,7 +321,8 @@
       "활동 50개 계정 로그인 시 기존 데이터 유지·비로그인 데이터 폐기",
       "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정",
       "서비스 기준 5단계 템플릿 메뉴의 중복 적용 조건 정정",
-      "블록 이동 후 이전 규칙 비계승·새 위치 기준 적용 명시"
+      "블록 이동 후 이전 규칙 비계승·새 위치 기준 적용 명시",
+      "빈 그룹의 활동 삭제 버튼 미표시·현재 그룹 하위 활동 생성 정정"
     ],
     "source_updated": false,
     "service_reference": {
