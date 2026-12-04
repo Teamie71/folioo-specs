@@ -12,7 +12,7 @@
 
 | 관리 단위 | 경로 | 담는 내용 |
 | --- | --- | --- |
-| 업데이트별 계획 | `updates/<UPD-ID>/` | 해당 업데이트의 PRD·IA·최종본 참조 |
+| 업데이트별 계획 | `updates/<UPD-ID>/` | PRD·IA, 적용 기능·개별 변경 이력, 최종본 참조 |
 | 기능별 상세 | `features/<FEAT-ID>/` | 기능명세·화면 설명·Figma 와이어프레임 연결·기능 전용 정책 |
 | 공통 정책 | `policies/` | 여러 기능에 공통으로 적용되는 정책 |
 | 결정 근거 | `decisions/` | Notion 의사결정 기록과 관련 기능·화면·문서 연결 |
@@ -36,7 +36,7 @@ folioo-specs/
 │   └── <UPD-ID>/
 │       ├── PRD.md                      # 업데이트 전체 기획
 │       ├── IA.md                       # IA 구조와 Figma 연결
-│       ├── manifest.json               # 원문·수집 정보
+│       ├── manifest.json               # 원문·기능 적용·변경 이력
 │       └── release.json                # 업데이트 최종본 참조
 ├── features/                           # 기능별 상세 문서
 │   └── <FEAT-ID>/
@@ -45,7 +45,7 @@ folioo-specs/
 │       ├── screen-description.md       # 화면 설명·정책·예외
 │       ├── wireframe.json              # Figma 위치와 선택 버전
 │       ├── elements.json               # 화면요소 ID 연결
-│       ├── manifest.json               # 원문·버전·관련 파일
+│       ├── manifest.json               # 원문·선택 버전·상위 기획 연결
 │       ├── policies/
 │       │   └── <policy-name>.md        # 기능 전용 정책
 │       └── assets/                     # 첨부자료
@@ -75,8 +75,8 @@ folioo-specs/
 ## 다음 업데이트와 과거 문서
 
 - 새 업데이트: `updates/<새 UPD-ID>/`에 독립 PRD·IA 보관. 이전 업데이트의 계획 문서도 같은 위치에 보존.
-- 같은 기능의 유지·수정: `features/<같은 FEAT-ID>/`의 문서 계승·갱신. PRD의 적용 범위와 기능 문서·원문·선택 버전을 함께 확인.
-- 과거 최종본: 업데이트 완료 시 `release.json`에 확정한 참조와 고정 태그·승인 커밋으로 당시 기능·정책 조회.
+- 같은 기능의 유지·수정: `features/<같은 FEAT-ID>/`의 문서 계승·갱신. 업데이트 manifest에 적용 기능·계승 출처와 개별 변경의 대상 문서·변경 전후 버전·PR 연결. 같은 기능의 여러 변경도 해당 업데이트에서 조회.
+- 과거 최종본: 업데이트 완료 시 `release.json`에 기능별 선택 문서·버전·계승 출처와 고정 참조 보관. 해당 참조에서 당시 기능·정책 조회.
 
 문서·버전·계승·승인·PR 작성의 상세 기준은 [AGENTS.md](AGENTS.md) 참조.
 
@@ -89,7 +89,7 @@ folioo-specs/
 | --- | --- |
 | `PRD.md` | 업데이트 전체 기획 |
 | `IA.md` | IA 텍스트 구조와 Figma 원문 연결 |
-| `manifest.json` | 업데이트 문서의 원문·수집 정보 |
+| `manifest.json` | 원문·수집 정보와 적용 기능·계승 출처·개별 변경·관련 PR |
 | `release.json` | 완료 시 확정한 문서·버전·계승 출처·고정 참조 |
 
 ### 기능 폴더: features/&lt;FEAT-ID&gt;/
@@ -101,7 +101,7 @@ folioo-specs/
 | `screen-description.md` | 화면 설명·정책·예외와 화면요소 ID 참조 |
 | `wireframe.json` | 선택한 Figma 파일·페이지·기능 Section·화면 Frame·버전과 이미지 경로 |
 | `elements.json` | 화면 설명에서 참조하는 요소 ID와 Figma 요소 연결 |
-| `manifest.json` | 원문 URL·내용 해시·마지막 변경 업데이트·관련 파일 위치 |
+| `manifest.json` | 원문·내용 해시·선택 버전·관련 파일과 상위 PRD·IA·공통 정책 연결 |
 | `policies/<policy-name>.md` | 기능 전용 정책 |
 | `assets/data/` | 스프레드시트·CSV 등 참고 데이터 |
 | `assets/wireframes/` | 화면·보조 상태·Section의 PNG |
