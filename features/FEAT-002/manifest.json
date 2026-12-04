@@ -29,7 +29,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "be788077cead3aebe530456a019c73891d47c334520d1c12ad92ea0fc7361e4d",
+      "repository_content_sha256": "e4e06defdd9fd286be5487988da407f3a52da031256d0497d5540212755dbbe3",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -41,7 +41,13 @@
       "source_file_version_id": null,
       "source_content_sha256": "c226ea226d1ad296e6b3ae5b953b665fae70db3eeb15a89514be82b245faa969",
       "source_content_basis": "지정 세 Section의 화면 설명 [id, name, texts(id,text)]와 자식 Frame 목록 JSON",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결"
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "local_revision": {
+        "status": "local-draft",
+        "date": "2026-12-05",
+        "source_updated": false,
+        "version_note": "선택 레거시 원문 버전 유지. 후속 원문 버전 미지정 상태의 로컬 수정안"
+      }
     },
     {
       "document_id": "DOC-009",
@@ -295,5 +301,13 @@
       "sha256": "85451b5084f98cd51749e9df661b691f70bb9b038f9b3270d029da39b71d7b94",
       "capture_note": "Figma get_screenshot 직접 PNG 수집"
     }
-  ]
+  ],
+  "local_revision": {
+    "status": "local-draft",
+    "base_commit": "3aec2496c1c2539a53aa8f64285e0ee30dbea07e",
+    "summaries": [
+      "활동 50개 계정 로그인 시 기존 데이터 유지·비로그인 데이터 폐기"
+    ],
+    "source_updated": false
+  }
 }
