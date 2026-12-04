@@ -127,7 +127,7 @@
           "path": "assets/data/interest-questions.csv",
           "bytes": 1538,
           "source_content_sha256": "9e1427602cfaeb2d34aa4d5b8134d94b8a092e6df2447232b43cfceab8b803f0",
-          "repository_content_sha256": "9e1427602cfaeb2d34aa4d5b8134d94b8a092e6df2447232b43cfceab8b803f0"
+          "repository_content_sha256": "5c7b753d2d0593da8256b534fedab5f01a42a95d0d529bc72449f0dbd726f084"
         },
         {
           "sheet_name": "가치관 문항",
