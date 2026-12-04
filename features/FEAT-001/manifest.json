@@ -27,7 +27,7 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "source_content_sha256": "f149ae31a71a6884bab901cc1a62c5ef5fc87a85e0b46e0cd33e208fa0bb6d48",
       "source_content_basis": "Notion 페이지 하위 블록 138개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
-      "repository_content_sha256": "eaec19edf128acf390b0a116d3e07f0992c104a8423579df3bfa28357e5edf7e",
+      "repository_content_sha256": "dd37e18b6aec599d52f2fd2191aaf041bf8cf9bddc86cf1e9c6e87451cb3520d",
       "unstored_source_attachments": [
         {
           "block": "토글 「경기도일자리포털 직업선호도 검사 예시」",
@@ -56,7 +56,7 @@
       "collected_at": "2026-12-04T10:30:34Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "79ef4352f84bb489985ebd73fc0b476cab6deb1abf3d10cb2d7863db52b9b067"
+      "repository_content_sha256": "ffc2beb5828e99b16e82d98d1f8a13f33b15e83c0aa22d8ddbcdddb35f5d1648"
     },
     {
       "document_id": "DOC-004",
