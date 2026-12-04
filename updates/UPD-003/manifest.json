@@ -25,7 +25,7 @@
       "inherited_from": null,
       "changes": [
         {
-          "summary": "v.3 직무 찾기 기능명세·화면 설명·와이어프레임·직무 찾기 DB 레거시 최초 등록",
+          "summary": "v.3 직무 찾기 레거시 기획 최초 등록, 기획 문서 간 충돌 해소, 결과 저장 기능 정책 추가",
           "pull_request": null,
           "base_commit": "a6a68c60045ba6fde1c2518487d7d498335c7004",
           "documents": [

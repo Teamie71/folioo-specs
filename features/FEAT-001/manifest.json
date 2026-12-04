@@ -23,19 +23,20 @@
       "previous_source_url": null,
       "source_page_id": "1a366be5-909b-8281-8f3a-01b2f2da4d84",
       "source_title": "직무 찾기",
-      "source_last_edited_at": "2026-10-05T05:31:14.018Z",
-      "collected_at": "2026-12-04T10:30:34Z",
-      "source_content_sha256": "f149ae31a71a6884bab901cc1a62c5ef5fc87a85e0b46e0cd33e208fa0bb6d48",
-      "source_content_basis": "Notion 페이지 하위 블록 138개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
+      "source_last_edited_at": "2026-12-04T11:59:47.939Z",
+      "collected_at": "2026-12-04T12:29:44Z",
+      "source_content_sha256": "5139d5c43f135d9f7f8b268c96f36ab57a33df337c6c520e4e15c507c64d9a71",
+      "source_content_basis": "Notion 페이지 하위 블록 146개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
       "repository_content_sha256": "651e4ee9b57c78aa280cef336484a7fe89e1524fbb117c3c8b6ba6b1fdfcd359",
       "unstored_source_attachments": [
         {
           "block": "토글 「경기도일자리포털 직업선호도 검사 예시」",
           "count": 7,
-          "note": "참고 스크린샷. 레포 보관 예정 (원본 파일 확보 대기)"
+          "note": "참고 스크린샷. 레포 미보관"
         }
       ],
-      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)"
+      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)",
+      "source_change_note": "2026-12-04 원문 정정: 기획 문서 간 충돌 해소(기업 형태 1순위, 흥미 응답 6단계, 기타 전공, 6-8문항, 가치관·성향 예시 기준명, 직무명 DB 표기), ROC 사용처 명시, 6. 결과 저장 정책 추가"
     },
     {
       "document_id": "DOC-003",
@@ -53,10 +54,11 @@
       "source_page_name": "v.3.9 (26.09.23)",
       "source_section_node_id": "1677:4112",
       "source_file_version_id": null,
-      "collected_at": "2026-12-04T10:30:34Z",
+      "collected_at": "2026-12-04T12:29:44Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "35a8b7e53d23f41ac4a7c0ae27e4e561649f65224ba2702add07c8b5c61c46e2"
+      "repository_content_sha256": "35a8b7e53d23f41ac4a7c0ae27e4e561649f65224ba2702add07c8b5c61c46e2",
+      "source_change_note": "2026-12-04 원문 정정: 화면요소 번호 참조·마킹 정정, 흥미 응답 6단계, 전공·흥미 유형·선호 근무 조건 표시 기준, 이전 결과 연결 해제 시점, 결과 저장 항목 기능 정책으로 이동"
     },
     {
       "document_id": "DOC-004",
@@ -71,9 +73,10 @@
       "source_page_node_id": "1677:1132",
       "source_section_node_id": "1677:4112",
       "source_file_version_id": null,
-      "collected_at": "2026-12-04T10:30:34Z",
+      "collected_at": "2026-12-04T12:29:44Z",
       "repository_content_sha256": "80d2a4240d822813d5bfcf25d919569e83a5f43ff114b3a0910bea45bac3d0e4",
-      "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영"
+      "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영",
+      "source_change_note": "2026-12-04 원문 정정: 결과·결과 공유 화면의 선호 근무 조건을 1~3위로 수정"
     },
     {
       "document_id": "DOC-006",
@@ -87,12 +90,12 @@
       "source_section": "6. 결과 저장 정책",
       "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4845",
       "previous_source_note": "Figma v.3.9 직무 찾기 결과 화면 설명 「결과 저장」. 2026-12-04 기능 정책으로 이동하며 Notion에 추가, Figma에서 삭제",
-      "collected_at": null,
+      "collected_at": "2026-12-04T12:29:44Z",
       "repository_content_sha256": "0d0db609255f6368c666a4e59400492b14dcaa4ad910d63f6b9d8b57fbd2747f",
-      "source_last_edited_at": null,
-      "source_content_sha256": null,
-      "source_content_basis": null,
-      "source_page_id": null
+      "source_last_edited_at": "2026-12-04T11:59:47.939Z",
+      "source_content_sha256": "5139d5c43f135d9f7f8b268c96f36ab57a33df337c6c520e4e15c507c64d9a71",
+      "source_content_basis": "Notion 페이지 하위 블록 146개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
+      "source_page_id": "1a366be5-909b-8281-8f3a-01b2f2da4d84"
     },
     {
       "document_id": "DOC-005",
@@ -105,23 +108,23 @@
       "source_url": "https://docs.google.com/spreadsheets/d/1S3-wFH48P2mxUO8HgXDJP6RVoCuzPa-6pcjPwwyxj3Y/edit?gid=0#gid=0",
       "previous_source_url": null,
       "source_spreadsheet_id": "1S3-wFH48P2mxUO8HgXDJP6RVoCuzPa-6pcjPwwyxj3Y",
-      "collected_at": "2026-12-04T10:30:34Z",
+      "collected_at": "2026-12-04T12:02:04Z",
       "collection_method": "시트별 CSV 내보내기 원본 그대로 보관",
       "files": [
         {
           "sheet_name": "직무 배점표",
           "gid": "0",
           "path": "assets/data/job-scores.csv",
-          "bytes": 2933,
-          "source_content_sha256": "9cd86fd86a7ee8843cc9f4df0751cc5fe552e82e179b55006ec10236b26463ca",
+          "bytes": 2928,
+          "source_content_sha256": "e1262182508e544efda78d98b4ef97be5ad54166d7a3089f25d3c95324d26de3",
           "repository_content_sha256": "e1262182508e544efda78d98b4ef97be5ad54166d7a3089f25d3c95324d26de3"
         },
         {
           "sheet_name": "직무 결과표",
           "gid": "1509671270",
           "path": "assets/data/job-results.csv",
-          "bytes": 31859,
-          "source_content_sha256": "d2b87ccc7f111050a25d14e69279d0023883d89f0551182c4f6e6ce35995ed4f",
+          "bytes": 31854,
+          "source_content_sha256": "8bc3fcb89056ae81e7f4e850d6c23ffa4d83e202f50928c6bba9256e6288bda2",
           "repository_content_sha256": "8bc3fcb89056ae81e7f4e850d6c23ffa4d83e202f50928c6bba9256e6288bda2"
         },
         {
@@ -144,9 +147,10 @@
           "sheet_name": "성향 문항",
           "gid": "2128224225",
           "path": "assets/data/interest-questions.csv",
-          "bytes": 1538,
-          "source_content_sha256": "9e1427602cfaeb2d34aa4d5b8134d94b8a092e6df2447232b43cfceab8b803f0",
-          "repository_content_sha256": "5c7b753d2d0593da8256b534fedab5f01a42a95d0d529bc72449f0dbd726f084"
+          "bytes": 1548,
+          "source_content_sha256": "5c7b753d2d0593da8256b534fedab5f01a42a95d0d529bc72449f0dbd726f084",
+          "repository_content_sha256": "5c7b753d2d0593da8256b534fedab5f01a42a95d0d529bc72449f0dbd726f084",
+          "repository_note": "공감형·체계형 각 1문항을 운영 서비스 문구로 정정 (2026-12-04). 원문 해시와 다름"
         },
         {
           "sheet_name": "가치관 문항",
@@ -157,7 +161,8 @@
           "repository_content_sha256": "647e93064b6c6319e3595328a2f26bbbb349505451a42747b79f2f9fed611fb6"
         }
       ],
-      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)"
+      "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)",
+      "source_change_note": "2026-12-04 원문 정정: 직무명 앞 탭 제거 10칸, 성향 문항 2개를 와이어프레임 문구와 일치"
     }
   ],
   "related_files": {
