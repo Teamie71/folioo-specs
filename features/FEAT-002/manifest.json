@@ -60,7 +60,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-04T19:04:35Z",
-      "repository_content_sha256": "e3f546c293f6f7b348bcbc6d34875dddddcf730ff360fdab7875a0221bdd06ed",
+      "repository_content_sha256": "340ff21e59ad67bf774bde5c307f1e74f272909aacc00520294fef7334c538d0",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -319,8 +319,14 @@
     "base_commit": "3aec2496c1c2539a53aa8f64285e0ee30dbea07e",
     "summaries": [
       "활동 50개 계정 로그인 시 기존 데이터 유지·비로그인 데이터 폐기",
-      "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정"
+      "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정",
+      "서비스 기준 5단계 템플릿 메뉴의 중복 적용 조건 정정"
     ],
-    "source_updated": false
+    "source_updated": false,
+    "service_reference": {
+      "url": "https://folioo.ai.kr/experience/workspace?view=list",
+      "checked_on": "2026-12-05",
+      "scope": "담당업무·문제해결 하위 5단계 블록의 아래에 추가 메뉴"
+    }
   }
 }
