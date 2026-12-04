@@ -9,6 +9,7 @@ source_version: "v.3"
 
 - 원문: [Notion v.3 PRD](https://app.notion.com/p/v-3-PRD-04a66be5909b83dcbdc20121449d4705)
 - 원문 수집 정보: [manifest.json](manifest.json)
+- 상세 기획: [경험 정리](../../features/FEAT-002/spec.md)
 
 ## 1️⃣ 문제 정의 및 해결 방안
 

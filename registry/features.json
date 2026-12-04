@@ -7,6 +7,13 @@
       "status": "active",
       "path": "features/FEAT-001/spec.md",
       "manifest_path": "features/FEAT-001/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-002",
+      "title": "경험 정리",
+      "status": "active",
+      "path": "features/FEAT-002/spec.md",
+      "manifest_path": "features/FEAT-002/manifest.json"
     }
   ]
 }

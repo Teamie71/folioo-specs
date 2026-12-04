@@ -15,7 +15,7 @@
       "source_last_edited_at": "2026-11-20T20:26:57.935Z",
       "collected_at": "2026-11-20T20:26:57.935Z",
       "source_content_sha256": "256aa4b31ead5ca4335b7d492b3979500b320f2d80045c957e0c6e720df0b4ad",
-      "repository_content_sha256": "c1d5f1a319329e7e596a71b0eb024c066ad5f81bd5029c0e16d5b3aeef5714c8"
+      "repository_content_sha256": "b24406dddbb893835da11e2373dbd705fbfe04541bef82b799b64103a7b1d727"
     },
     {
       "document_id": "DOC-007",
@@ -93,6 +93,44 @@
               "path": "features/FEAT-001/spec.md",
               "version_before": "v.1",
               "version_after": "v.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "feature_id": "FEAT-002",
+      "change_type": "전면 개편",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "경험 정리 v.3 레거시 맵 뷰·리스트 뷰·대기 화면과 Notion 템플릿 최초 등록",
+          "pull_request": null,
+          "base_commit": "90712ae47f3388713e11662e02f8c7971a652d8e",
+          "documents": [
+            {
+              "document_id": "DOC-008",
+              "path": "features/FEAT-002/spec.md",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-009",
+              "path": "features/FEAT-002/screen-description.md",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-010",
+              "path": "features/FEAT-002/wireframe.json",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-011",
+              "path": "features/FEAT-002/policies/block-templates.md",
+              "version_before": null,
+              "version_after": null
             }
           ]
         }

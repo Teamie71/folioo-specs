@@ -42,6 +42,18 @@
       "feature_id": "FEAT-001",
       "name": "직무 찾기 - 결과 공유",
       "path": "features/FEAT-001/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-008",
+      "feature_id": "FEAT-002",
+      "name": "경험 정리 - 맵 뷰",
+      "path": "features/FEAT-002/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-009",
+      "feature_id": "FEAT-002",
+      "name": "경험 정리 - 리스트 뷰",
+      "path": "features/FEAT-002/screen-description.md"
     }
   ]
 }
