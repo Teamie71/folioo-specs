@@ -22,20 +22,21 @@
       "type": "ia",
       "path": "IA.md",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=1-137",
+      "source_url": "https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=4-195",
       "previous_source_url": null,
       "source_file_key": "AAYZkVCC4agWvx9VH88zFL",
       "source_page_node_id": "1:137",
       "source_page_name": "v.3",
-      "source_node_id": "1:138",
+      "source_node_id": "4:195",
       "source_title": "IA",
       "source_version": "v.3",
       "source_file_version_id": null,
-      "collected_at": "2026-12-04T15:26:24Z",
-      "source_content_sha256": "959e235c75b80e496797ce54cd3b0f3c874592960cb6dd0def5b42d91004f52c",
-      "source_content_basis": "v.3 페이지 그룹 1:138의 도형 35개 [node ID, 텍스트, x, y, 상자 형태]와 연결선 18개 [node ID, x, y, 길이, 회전] 배열 JSON",
-      "repository_content_sha256": "298070b9838f270c4e150c246dff8e28d117534f4eb028f5c3f6c9e0eb0a9bac",
-      "source_note": "원문 파일의 v.1 페이지(0:1)는 수집 범위 외. IA 이미지는 레포 미보관"
+      "collected_at": "2026-12-04T15:37:51Z",
+      "source_content_sha256": "63c899845df257075b689b8926bb06b3946232cd055df6b5340c7ee0becb59fa",
+      "source_content_basis": "v.3 페이지 프레임 4:195의 IA 도형 35개 [node ID, 텍스트, x, y, 상자 형태], 연결선 18개 [node ID, x, y, 길이, 회전], 범례 4개 [node ID, 상자 형태, 텍스트] 배열 JSON",
+      "repository_content_sha256": "5a808a098dca9e7acd006fb13534d751eaf7b1cc5530b14176c28213b0d34fa0",
+      "source_note": "원문 파일의 v.1 페이지(0:1)는 수집 범위 외",
+      "source_change_note": "2026-12-05 원문 정정: 범례(최상위메뉴·상위메뉴·하위메뉴·컨텐츠) 추가, 「성향 테스트」를 「흥미 유형 테스트」로 명칭 변경, IA와 범례를 프레임 4:195로 묶음"
     }
   ],
   "features": [
