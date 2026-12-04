@@ -23,10 +23,10 @@
       "previous_source_url": null,
       "source_page_id": "1a366be5-909b-8281-8f3a-01b2f2da4d84",
       "source_title": "직무 찾기",
-      "source_last_edited_at": "2026-12-04T11:59:47.939Z",
-      "collected_at": "2026-12-04T12:29:44Z",
-      "source_content_sha256": "5139d5c43f135d9f7f8b268c96f36ab57a33df337c6c520e4e15c507c64d9a71",
-      "source_content_basis": "Notion 페이지 하위 블록 146개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
+      "source_last_edited_at": "2026-12-04T13:19:03.890Z",
+      "collected_at": "2026-12-04T13:21:00Z",
+      "source_content_sha256": "fc37618ed026599a35b579e5dd817760b041e9367125bc9ee00e5921c1941b86",
+      "source_content_basis": "Notion 페이지 하위 블록 147개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
       "repository_content_sha256": "651e4ee9b57c78aa280cef336484a7fe89e1524fbb117c3c8b6ba6b1fdfcd359",
       "unstored_source_attachments": [
         {
@@ -36,7 +36,7 @@
         }
       ],
       "version_note": "원문 버전 표기 없음. 표기 없는 레거시 원문은 v.1 적용 (기획 담당자 결정, 2026-12-04)",
-      "source_change_note": "2026-12-04 원문 정정: 기획 문서 간 충돌 해소(기업 형태 1순위, 흥미 응답 6단계, 기타 전공, 6-8문항, 가치관·성향 예시 기준명, 직무명 DB 표기), ROC 사용처 명시, 6. 결과 저장 정책 추가"
+      "source_change_note": "2026-12-04 원문 정정: 기획 문서 간 충돌 해소(기업 형태 1순위, 흥미 응답 6단계, 기타 전공, 6-8문항, 가치관·성향 예시 기준명, 직무명 DB 표기), ROC 사용처 명시, 6. 결과 저장 정책 추가, 결과 저장 정책에 계정당 결과 1개 연결과 비로그인 결과 연결 시 이전 결과 해제 추가"
     },
     {
       "document_id": "DOC-003",
@@ -90,11 +90,11 @@
       "source_section": "6. 결과 저장 정책",
       "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4845",
       "previous_source_note": "Figma v.3.9 직무 찾기 결과 화면 설명 「결과 저장」. 2026-12-04 기능 정책으로 이동하며 Notion에 추가, Figma에서 삭제",
-      "collected_at": "2026-12-04T12:29:44Z",
-      "repository_content_sha256": "0d0db609255f6368c666a4e59400492b14dcaa4ad910d63f6b9d8b57fbd2747f",
-      "source_last_edited_at": "2026-12-04T11:59:47.939Z",
-      "source_content_sha256": "5139d5c43f135d9f7f8b268c96f36ab57a33df337c6c520e4e15c507c64d9a71",
-      "source_content_basis": "Notion 페이지 하위 블록 146개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
+      "collected_at": "2026-12-04T13:21:00Z",
+      "repository_content_sha256": "c4f3363286f9f30f2bd3b6707b5b1fbd1fd4f2e1db0e0337068e06df99b92123",
+      "source_last_edited_at": "2026-12-04T13:19:03.890Z",
+      "source_content_sha256": "fc37618ed026599a35b579e5dd817760b041e9367125bc9ee00e5921c1941b86",
+      "source_content_basis": "Notion 페이지 하위 블록 147개의 [깊이, 유형, properties, 표 열 순서, 외부 연결 URL] 배열 JSON",
       "source_page_id": "1a366be5-909b-8281-8f3a-01b2f2da4d84"
     },
     {
