@@ -18,5 +18,50 @@
       "repository_content_sha256": "c1d5f1a319329e7e596a71b0eb024c066ad5f81bd5029c0e16d5b3aeef5714c8"
     }
   ],
-  "features": []
+  "features": [
+    {
+      "feature_id": "FEAT-001",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.3 직무 찾기 레거시 기획 최초 등록, 기획 문서 간 충돌 해소, 결과 저장 기능 정책 추가",
+          "pull_request": 8,
+          "base_commit": "a6a68c60045ba6fde1c2518487d7d498335c7004",
+          "documents": [
+            {
+              "document_id": "DOC-002",
+              "path": "features/FEAT-001/spec.md",
+              "version_before": null,
+              "version_after": "v.1"
+            },
+            {
+              "document_id": "DOC-003",
+              "path": "features/FEAT-001/screen-description.md",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-004",
+              "path": "features/FEAT-001/wireframe.json",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-005",
+              "path": "features/FEAT-001/assets/data/",
+              "version_before": null,
+              "version_after": "v.1"
+            },
+            {
+              "document_id": "DOC-006",
+              "path": "features/FEAT-001/policies/result-storage.md",
+              "version_before": null,
+              "version_after": "v.1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

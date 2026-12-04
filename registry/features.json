@@ -1,4 +1,12 @@
 {
   "schema_version": 1,
-  "features": []
+  "features": [
+    {
+      "feature_id": "FEAT-001",
+      "title": "직무 찾기",
+      "status": "active",
+      "path": "features/FEAT-001/spec.md",
+      "manifest_path": "features/FEAT-001/manifest.json"
+    }
+  ]
 }
