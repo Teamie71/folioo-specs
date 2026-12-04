@@ -153,5 +153,14 @@
     "맵 뷰 기본 Frame 1677:1633의 원문 레이어명은 「경험 정리 - 리스트 뷰 (사이드바 O)」. 소속 Section과 실제 맵 콘텐츠를 기준으로 SCR-008에 연결",
     "맵 뷰 7-1·7-2는 확대/축소 상태의 원문 마킹. 독립 화면 ID 없이 보조 상태 연결",
     "경험 정리 - 대기 Section에는 별도 화면 설명 없음"
-  ]
+  ],
+  "local_revision": {
+    "status": "local-draft",
+    "date": "2026-12-05",
+    "source_updated": false,
+    "description_overrides": [
+      "외부 경험 정리 진입 경로의 리스트 뷰 통일"
+    ],
+    "image_note": "이미지는 최초 등록한 v.3.9 원문 유지. 로컬 설명의 동작 변경은 Figma 원문·이미지에 미반영"
+  }
 }

@@ -63,8 +63,14 @@
       "collected_at": "2026-12-04T12:29:44Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "2a6007154eeba029b4512d4aa48aa7326518d4dd9268c26ea1ece1663fd3ed38",
-      "source_change_note": "2026-12-04 원문 정정: 화면요소 번호 참조·마킹 정정, 흥미 응답 6단계, 전공·흥미 유형·선호 근무 조건 표시 기준, 이전 결과 연결 해제 시점, 결과 저장 항목 기능 정책으로 이동"
+      "repository_content_sha256": "643fa5c4372bb695cba7ef6d7f23eedd2c7fef48e54425dcd13260af9a8d869b",
+      "source_change_note": "2026-12-04 원문 정정: 화면요소 번호 참조·마킹 정정, 흥미 응답 6단계, 전공·흥미 유형·선호 근무 조건 표시 기준, 이전 결과 연결 해제 시점, 결과 저장 항목 기능 정책으로 이동",
+      "local_revision": {
+        "status": "local-draft",
+        "date": "2026-12-05",
+        "source_updated": false,
+        "summary": "경험 정리 기본 진입 뷰를 리스트 뷰로 통일하여 결과 화면 #10 연결 수정"
+      }
     },
     {
       "document_id": "DOC-004",
