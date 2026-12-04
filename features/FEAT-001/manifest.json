@@ -57,7 +57,7 @@
       "collected_at": "2026-12-04T12:29:44Z",
       "source_content_sha256": null,
       "source_content_basis": "Figma 내용 해시 미산출",
-      "repository_content_sha256": "35a8b7e53d23f41ac4a7c0ae27e4e561649f65224ba2702add07c8b5c61c46e2",
+      "repository_content_sha256": "2a6007154eeba029b4512d4aa48aa7326518d4dd9268c26ea1ece1663fd3ed38",
       "source_change_note": "2026-12-04 원문 정정: 화면요소 번호 참조·마킹 정정, 흥미 응답 6단계, 전공·흥미 유형·선호 근무 조건 표시 기준, 이전 결과 연결 해제 시점, 결과 저장 항목 기능 정책으로 이동"
     },
     {
@@ -74,7 +74,7 @@
       "source_section_node_id": "1677:4112",
       "source_file_version_id": null,
       "collected_at": "2026-12-04T12:29:44Z",
-      "repository_content_sha256": "80d2a4240d822813d5bfcf25d919569e83a5f43ff114b3a0910bea45bac3d0e4",
+      "repository_content_sha256": "1c64e200939653cc6b995052b7ee425f3c63cfd7bee50ed8c02fc3abc7815349",
       "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영",
       "source_change_note": "2026-12-04 원문 정정: 결과·결과 공유 화면의 선호 근무 조건을 1~3위로 수정"
     },
@@ -168,5 +168,126 @@
   "related_files": {
     "elements": "elements.json"
   },
-  "assets": []
+  "assets": [
+    {
+      "path": "assets/wireframes/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112",
+      "source_node_id": "1677:4112",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 2434,
+      "height": 6676,
+      "sha256": "352d826fce84461dc66c9b8b152b29941b41694b98d26961d50606e138f690fc",
+      "capture_note": "Section 1x 렌더"
+    },
+    {
+      "path": "assets/wireframes/SCR-001.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4410",
+      "source_node_id": "1677:4410",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 400,
+      "height": 840,
+      "sha256": "eb5faa1c5e9963ca8749b4816b3d02825a9e23156b9a1f42584c93b9fa933bba",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-002.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113",
+      "source_node_id": "1677:4113",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 428,
+      "height": 840,
+      "sha256": "ef34c512d0c1e0cc236bd320576e86a6faef7d131beeeb0abd064fb3ee7019bb",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-003.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4235",
+      "source_node_id": "1677:4235",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 412,
+      "height": 1764,
+      "sha256": "cf7cd519afc143474b59f53203dbcac2e91509902c1917a8a868460e14121724",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-004.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4184",
+      "source_node_id": "1677:4184",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 433,
+      "height": 840,
+      "sha256": "d34f8a8b98a9514f420f24a3080c2ebe63285a534494bc373d4441a043344bd9",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-005.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4213",
+      "source_node_id": "1677:4213",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 400,
+      "height": 840,
+      "sha256": "a1a5d55d68e729a78dfb9a882bcb563c1913a76d57a030f67d29d2327b173aa4",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-006.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4436",
+      "source_node_id": "1677:4436",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 426,
+      "height": 1596,
+      "sha256": "07761249693c622f36b80dca7a13bb1474b19d1123fc8468ebd9d0c3c67565d8",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-006-all-types-modal.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5004",
+      "source_node_id": "1677:5004",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 714,
+      "height": 557,
+      "sha256": "80e2a60bf2f86eb0239471d200fb9ec4edc240a391d029bbfb37831a274d1878",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-006-guest-job-card.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1138",
+      "source_node_id": "2138:1138",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 424,
+      "height": 484,
+      "sha256": "87763c6666cc2b2ee93b754dee6747a823310f8c7b5268d0a3e109c57e90f4b4",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-006-guest-company-card.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1139",
+      "source_node_id": "2138:1139",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 423,
+      "height": 225,
+      "sha256": "eee63f047161a5b2c881031fe0900b5aca12b1ef89331f540e8f9579688c3519",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-006-link-copied-toast.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4974",
+      "source_node_id": "1677:4974",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 320,
+      "height": 96,
+      "sha256": "1cb2004c3296ce4c8f6d8fb9f794c0d958b7ae3a72899a3de4d2ae77bfdd7fad",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-007.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4700",
+      "source_node_id": "1677:4700",
+      "captured_at": "2026-12-04T12:58:09Z",
+      "width": 449,
+      "height": 1596,
+      "sha256": "66906f3fe7c27b29ceb55bcd09acb8922475bd3907e17c58d0fe9eeb684782b4",
+      "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
+    }
+  ]
 }

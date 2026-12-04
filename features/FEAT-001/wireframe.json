@@ -20,7 +20,7 @@
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112"
     }
   },
-  "section_image_path": null,
+  "section_image_path": "assets/wireframes/overview.png",
   "screens": [
     {
       "screen_id": "SCR-001",
@@ -28,7 +28,7 @@
       "frame_node_id": "1677:4410",
       "description_node_id": "1677:4604",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4410",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-001.png",
       "auxiliary_nodes": []
     },
     {
@@ -37,7 +37,7 @@
       "frame_node_id": "1677:4113",
       "description_node_id": "1677:4619",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-002.png",
       "auxiliary_nodes": []
     },
     {
@@ -46,7 +46,7 @@
       "frame_node_id": "1677:4235",
       "description_node_id": "1677:4650",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4235",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-003.png",
       "auxiliary_nodes": []
     },
     {
@@ -55,7 +55,7 @@
       "frame_node_id": "1677:4184",
       "description_node_id": "1677:4635",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4184",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-004.png",
       "auxiliary_nodes": []
     },
     {
@@ -64,7 +64,7 @@
       "frame_node_id": "1677:4213",
       "description_node_id": "1677:4667",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4213",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-005.png",
       "auxiliary_nodes": []
     },
     {
@@ -73,35 +73,35 @@
       "frame_node_id": "1677:4436",
       "description_node_id": "1677:4844",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4436",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-006.png",
       "auxiliary_nodes": [
         {
           "state_name": "all-types-modal",
           "name": "전체 유형 모달",
           "node_id": "1677:5004",
           "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5004",
-          "image_path": null
+          "image_path": "assets/wireframes/SCR-006-all-types-modal.png"
         },
         {
           "state_name": "guest-job-card",
           "name": "비로그인 직무 카드",
           "node_id": "2138:1138",
           "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1138",
-          "image_path": null
+          "image_path": "assets/wireframes/SCR-006-guest-job-card.png"
         },
         {
           "state_name": "guest-company-card",
           "name": "비로그인 기업 형태 카드",
           "node_id": "2138:1139",
           "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1139",
-          "image_path": null
+          "image_path": "assets/wireframes/SCR-006-guest-company-card.png"
         },
         {
           "state_name": "link-copied-toast",
           "name": "링크 복사 토스트 메세지",
           "node_id": "1677:4974",
           "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4974",
-          "image_path": null
+          "image_path": "assets/wireframes/SCR-006-link-copied-toast.png"
         }
       ]
     },
@@ -111,7 +111,7 @@
       "frame_node_id": "1677:4700",
       "description_node_id": null,
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4700",
-      "image_path": null,
+      "image_path": "assets/wireframes/SCR-007.png",
       "auxiliary_nodes": []
     }
   ],

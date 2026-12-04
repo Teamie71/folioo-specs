@@ -13,7 +13,7 @@ wireframe_version: "v.3.9"
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
 - 원문: [Figma 화면설계서 v.3 · v.3.9 (26.09.23) · 직무 찾기 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112) · 원문 수집 정보: [manifest.json](manifest.json)
-- 화면 이미지: 레포 미보관. 각 화면의 Figma 링크에서 확인
+- 화면 이미지: 화면별 이미지는 각 화면 항목, Section 전체는 [overview.png](assets/wireframes/overview.png). 원문 Frame 밖 번호 마킹 포함
 
 원문 Section의 화면 옆 「화면 설명」 프레임 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 「컴포넌트 + 액션」과 「시나리오 : 예상 결과」는 원문 문구 그대로 유지.
 
@@ -30,6 +30,8 @@ wireframe_version: "v.3.9"
 - Figma: [직무 찾기 - 메인](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4410)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4604)
 
+![SCR-001 직무 찾기 - 메인](assets/wireframes/SCR-001.png)
+
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
 | 0 | 기능 진입 시 표시할 페이지 | 저장된 테스트 결과가 있는 로그인 상태의 사용자 : [직무 찾기 - 결과]<br>비로그인 또는 저장된 테스트 결과가 없는 로그인 상태의 사용자 : [직무 찾기 - 메인] |
@@ -42,6 +44,8 @@ wireframe_version: "v.3.9"
 - Figma: [직무 찾기 - 전공](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4619)
 
+![SCR-002 직무 찾기 - 전공](assets/wireframes/SCR-002.png)
+
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
 | 1 | 전공 태그 | 클릭 시 해당 태그가 선택 상태로 전환되며,<br>선택된 태그를 다시 클릭하면 해당 태그가 미선택 상태로 전환된다.<br>선택된 태그가 있는 상태로 다른 태그를 클릭하면 기존에 선택된 태그는 미선택 상태로 전환되고, 새로 선택된 태그가 선택 상태로 전환된다.<br>최대 1개의 태그를 선택할 수 있다. |
@@ -51,6 +55,8 @@ wireframe_version: "v.3.9"
 
 - Figma: [직무 찾기 - 흥미](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4235)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4650)
+
+![SCR-003 직무 찾기 - 흥미](assets/wireframes/SCR-003.png)
 
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
@@ -62,6 +68,8 @@ wireframe_version: "v.3.9"
 - Figma: [직무 찾기 - 가치관](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4184)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4635)
 
+![SCR-004 직무 찾기 - 가치관](assets/wireframes/SCR-004.png)
+
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
 | 1 | 가치관 밸런스게임 카드 | 클릭 시 해당 카드가 선택되며, 다음 문항을 표시한다.<br>마지막 문항의 카드 클릭 시 [직무 찾기 - 대기] 페이지로 이동한다. |
@@ -71,6 +79,8 @@ wireframe_version: "v.3.9"
 
 - Figma: [직무 찾기 - 대기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4213)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4667)
+
+![SCR-005 직무 찾기 - 대기](assets/wireframes/SCR-005.png)
 
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
@@ -83,6 +93,16 @@ wireframe_version: "v.3.9"
 - Figma: [직무 찾기 - 결과](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4436)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4844)
 - 보조 요소: [전체 유형 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5004) · [비로그인 직무 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1138) · [비로그인 기업 형태 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1139) · [링크 복사 토스트 메세지](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4974)
+
+![SCR-006 직무 찾기 - 결과](assets/wireframes/SCR-006.png)
+
+![전체 유형 모달](assets/wireframes/SCR-006-all-types-modal.png)
+
+![비로그인 직무 카드](assets/wireframes/SCR-006-guest-job-card.png)
+
+![비로그인 기업 형태 카드](assets/wireframes/SCR-006-guest-company-card.png)
+
+![링크 복사 토스트 메세지](assets/wireframes/SCR-006-link-copied-toast.png)
 
 | 번호 | 컴포넌트 + 액션 | 시나리오 : 예상 결과 |
 | --- | --- | --- |
@@ -114,3 +134,5 @@ wireframe_version: "v.3.9"
 
 - Figma: [직무 찾기 - 결과 공유](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4700)
 - 원문 설명 위치: 별도 화면 설명 프레임 없음. [SCR-006](#scr-006-직무-찾기---결과)의 11·11-2·11-3 설명에 포함
+
+![SCR-007 직무 찾기 - 결과 공유](assets/wireframes/SCR-007.png)
