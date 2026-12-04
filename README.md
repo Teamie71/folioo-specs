@@ -4,7 +4,7 @@
 
 원문 작성은 Notion·Figma·Markdown, 문서별 최신 승인본과 변경 이력은 GitHub에서 관리. 각 문서는 main에 반영된 최신본을 현재 확정 기획으로 사용하고 이후 변경도 PR로 계속 갱신.
 
-[v.3 PRD](updates/UPD-003/PRD.md)
+[v.3 PRD](updates/UPD-003/PRD.md) · [v.3 IA](updates/UPD-003/IA.md)
 
 ## 기획 문서 읽는 순서
 
@@ -75,7 +75,9 @@ folioo-specs/
 │   └── <UPD-ID>/
 │       ├── PRD.md                      # 업데이트 전체 기획
 │       ├── IA.md                       # IA 구조와 Figma 연결
-│       └── manifest.json               # 원문·기능 적용·변경 이력
+│       ├── manifest.json               # 원문·기능 적용·변경 이력
+│       └── assets/
+│           └── ia.png                  # IA 전체 이미지
 ├── features/                           # 기능별 상세 문서
 │   └── <FEAT-ID>/
 │       ├── spec.md                     # 기능 개요·관련 문서·기능명세
@@ -127,6 +129,7 @@ folioo-specs/
 | `PRD.md` | 업데이트 전체 기획 |
 | `IA.md` | IA 텍스트 구조와 Figma 원문 연결 |
 | `manifest.json` | 원문·수집 정보와 적용 기능·계승 출처·개별 변경·관련 PR |
+| `assets/ia.png` | Figma IA 전체 이미지 |
 
 ### 기능 폴더: features/&lt;FEAT-ID&gt;/
 
