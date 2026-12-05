@@ -66,6 +66,18 @@
       "type": "feature-policy",
       "feature_id": "FEAT-002",
       "path": "features/FEAT-002/policies/block-templates.md"
+    },
+    {
+      "document_id": "DOC-012",
+      "type": "prd",
+      "update_id": "UPD-003A",
+      "path": "updates/UPD-003A/PRD.md"
+    },
+    {
+      "document_id": "DOC-013",
+      "type": "feature-spec",
+      "feature_id": "FEAT-003",
+      "path": "features/FEAT-003/spec.md"
     }
   ]
 }
