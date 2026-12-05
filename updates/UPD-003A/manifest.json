@@ -40,7 +40,7 @@
       "changes": [
         {
           "summary": "경험정리 에이전트 요구사항 최초 등록",
-          "pull_request": null,
+          "pull_request": 12,
           "base_commit": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5",
           "documents": [
             {
