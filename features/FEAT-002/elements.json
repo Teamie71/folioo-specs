@@ -1,0 +1,935 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-002",
+  "source_version": "v.3.9",
+  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
+  "elements": [
+    {
+      "element_ref": "SCR-008#0-1",
+      "screen_id": "SCR-008",
+      "source_label": "0-1",
+      "name": "로그인 안내 스낵바",
+      "description_text_node_id": "1677:2968",
+      "description_number_node_id": "1677:2971",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3180"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#0-2",
+      "screen_id": "SCR-008",
+      "source_label": "0-2",
+      "name": "이탈 방지 모달",
+      "description_text_node_id": "1677:2973",
+      "description_number_node_id": "1677:2976",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3228"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#0",
+      "screen_id": "SCR-008",
+      "source_label": "0",
+      "name": "초기 생성 데이터",
+      "description_text_node_id": "1677:2988",
+      "description_number_node_id": "1677:2991",
+      "scenario_text_node_ids": [
+        "1677:2987"
+      ],
+      "marker_node_ids": [
+        "1677:3231"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#1",
+      "screen_id": "SCR-008",
+      "source_label": "1",
+      "name": "뷰 전환 세그먼트 컨트롤",
+      "description_text_node_id": "1677:2997",
+      "description_number_node_id": "1677:3000",
+      "scenario_text_node_ids": [
+        "1677:2995",
+        "1677:2996"
+      ],
+      "marker_node_ids": [
+        "1677:2389"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#2",
+      "screen_id": "SCR-008",
+      "source_label": "2",
+      "name": "‘실행 취소’, ‘다시 실행’ 버튼",
+      "description_text_node_id": "1677:3006",
+      "description_number_node_id": "1677:3009",
+      "scenario_text_node_ids": [
+        "1677:3003",
+        "1677:3004",
+        "1677:3005"
+      ],
+      "marker_node_ids": [
+        "1677:2392"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3",
+      "screen_id": "SCR-008",
+      "source_label": "3",
+      "name": "‘블록 선택 삭제’ 버튼",
+      "description_text_node_id": "1677:3013",
+      "description_number_node_id": "1677:3016",
+      "scenario_text_node_ids": [
+        "1677:3012"
+      ],
+      "marker_node_ids": [
+        "1677:2395"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-1",
+      "screen_id": "SCR-008",
+      "source_label": "3-1",
+      "name": "선택 삭제 상태 - 미선택",
+      "description_text_node_id": "1677:3018",
+      "description_number_node_id": "1677:3021",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3189"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-2",
+      "screen_id": "SCR-008",
+      "source_label": "3-2",
+      "name": "선택 삭제 상태 - 선택",
+      "description_text_node_id": "1677:3023",
+      "description_number_node_id": "1677:3026",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3225"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-3",
+      "screen_id": "SCR-008",
+      "source_label": "3-3",
+      "name": "‘선택한 {N}개의 블록 삭제’ 버튼",
+      "description_text_node_id": "1677:3028",
+      "description_number_node_id": "1677:3031",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3213"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-4",
+      "screen_id": "SCR-008",
+      "source_label": "3-4",
+      "name": "‘삭제 취소’ 버튼",
+      "description_text_node_id": "1677:3033",
+      "description_number_node_id": "1677:3036",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3216"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-5",
+      "screen_id": "SCR-008",
+      "source_label": "3-5",
+      "name": "선택 삭제 확인 모달",
+      "description_text_node_id": "1677:3038",
+      "description_number_node_id": "1677:3041",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3219"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-6",
+      "screen_id": "SCR-008",
+      "source_label": "3-6",
+      "name": "그룹 포함 선택 삭제 확인 모달",
+      "description_text_node_id": "1677:3043",
+      "description_number_node_id": "1677:3046",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3222"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4",
+      "screen_id": "SCR-008",
+      "source_label": "4",
+      "name": "에이전트 탭 아이콘",
+      "description_text_node_id": "1677:3054",
+      "description_number_node_id": "1677:3057",
+      "scenario_text_node_ids": [
+        "1677:3050",
+        "1677:3052",
+        "1677:3053"
+      ],
+      "marker_node_ids": [
+        "1677:2398"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-1",
+      "screen_id": "SCR-008",
+      "source_label": "4-1",
+      "name": "준비 중 안내",
+      "description_text_node_id": "1677:3059",
+      "description_number_node_id": "1677:3062",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3210"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-2",
+      "screen_id": "SCR-008",
+      "source_label": "4-2",
+      "name": "‘피드백’ 텍스트 링크",
+      "description_text_node_id": "1677:3064",
+      "description_number_node_id": "1677:3067",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:2180"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-3",
+      "screen_id": "SCR-008",
+      "source_label": "4-3",
+      "name": "맵 뷰 (사이드바 탭 X)",
+      "description_text_node_id": "1677:3069",
+      "description_number_node_id": "1677:3072",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:2404"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5",
+      "screen_id": "SCR-008",
+      "source_label": "5",
+      "name": "맵 뷰 블록",
+      "description_text_node_id": "1677:3079",
+      "description_number_node_id": "1677:3082",
+      "scenario_text_node_ids": [
+        "1677:3076",
+        "1677:3077",
+        "1677:3078"
+      ],
+      "marker_node_ids": [
+        "1677:3234"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-1",
+      "name": "맵 뷰 블록 클릭 시",
+      "description_text_node_id": "1677:3084",
+      "description_number_node_id": "1677:3087",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3192"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-1",
+      "name": "개별 삭제 아이콘",
+      "description_text_node_id": "1677:3091",
+      "description_number_node_id": "1677:3094",
+      "scenario_text_node_ids": [
+        "1677:3090"
+      ],
+      "marker_node_ids": [
+        "1677:3239"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-2",
+      "name": "활동 삭제 확인 모달",
+      "description_text_node_id": "1677:3098",
+      "description_number_node_id": "1677:3101",
+      "scenario_text_node_ids": [
+        "1677:3097"
+      ],
+      "marker_node_ids": [
+        "1677:3242"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-3",
+      "name": "그룹 삭제 확인 모달",
+      "description_text_node_id": "1677:3105",
+      "description_number_node_id": "1677:3108",
+      "scenario_text_node_ids": [
+        "1677:3104"
+      ],
+      "marker_node_ids": [
+        "1677:3245"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-2",
+      "name": "맵 뷰 블록 호버 시",
+      "description_text_node_id": "1677:3110",
+      "description_number_node_id": "1677:3113",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3207"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-1",
+      "name": "블록 추가 아이콘",
+      "description_text_node_id": "1677:3117",
+      "description_number_node_id": "1677:3120",
+      "scenario_text_node_ids": [
+        "1677:3116"
+      ],
+      "marker_node_ids": [
+        "1677:3248"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-2",
+      "name": "3단계 템플릿 드롭다운",
+      "description_text_node_id": "1677:3122",
+      "description_number_node_id": "1677:3125",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3251"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-3",
+      "name": "담당업무 템플릿 드롭다운",
+      "description_text_node_id": "1677:3127",
+      "description_number_node_id": "1677:3130",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3254"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-4",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-4",
+      "name": "문제해결 템플릿 드롭다운",
+      "description_text_node_id": "1677:3132",
+      "description_number_node_id": "1677:3135",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3257"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-3",
+      "name": "활동 개수 제한 안내 모달",
+      "description_text_node_id": "1677:3137",
+      "description_number_node_id": "1677:3140",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3183"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-4",
+      "screen_id": "SCR-008",
+      "source_label": "5-4",
+      "name": "맵 뷰 드래그 앤 드롭",
+      "description_text_node_id": "1677:3142",
+      "description_number_node_id": "1677:3145",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3186"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6",
+      "screen_id": "SCR-008",
+      "source_label": "6",
+      "name": "‘리스트로 확인하기’ 버튼",
+      "description_text_node_id": "1677:3150",
+      "description_number_node_id": "1677:3153",
+      "scenario_text_node_ids": [
+        "1677:3149"
+      ],
+      "marker_node_ids": [
+        "2169:1146"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6-1",
+      "screen_id": "SCR-008",
+      "source_label": "6-1",
+      "name": "활동 미리보기 모달",
+      "description_text_node_id": "1677:3155",
+      "description_number_node_id": "1677:3158",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3195"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6-2",
+      "screen_id": "SCR-008",
+      "source_label": "6-2",
+      "name": "활동 미리보기 모달 (에이전트 X)",
+      "description_text_node_id": "1677:3160",
+      "description_number_node_id": "1677:3163",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3204"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#7",
+      "screen_id": "SCR-008",
+      "source_label": "7",
+      "name": "맵 뷰 확대/ 축소",
+      "description_text_node_id": "1677:3168",
+      "description_number_node_id": "1677:3171",
+      "scenario_text_node_ids": [
+        "1677:3167"
+      ],
+      "marker_node_ids": [
+        "1677:2401"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1",
+      "screen_id": "SCR-009",
+      "source_label": "1",
+      "name": "나의 경험 탭 아이콘",
+      "description_text_node_id": "1677:3619",
+      "description_number_node_id": "1677:3622",
+      "scenario_text_node_ids": [
+        "1677:3614",
+        "1677:3616",
+        "1677:3617",
+        "1677:3618"
+      ],
+      "marker_node_ids": [
+        "1677:3965"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-1",
+      "name": "아코디언",
+      "description_text_node_id": "1677:3624",
+      "description_number_node_id": "1677:3627",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3948"
+      ],
+      "marker_scope": "frame",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-2",
+      "screen_id": "SCR-009",
+      "source_label": "1-2",
+      "name": "케밥 메뉴 아이콘",
+      "description_text_node_id": "1677:3631",
+      "description_number_node_id": "1677:3634",
+      "scenario_text_node_ids": [
+        "1677:3630"
+      ],
+      "marker_node_ids": [
+        "1677:3803"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-3",
+      "screen_id": "SCR-009",
+      "source_label": "1-3",
+      "name": "1단계 블록 드롭다운",
+      "description_text_node_id": "1677:3636",
+      "description_number_node_id": "1677:3639",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3334"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-3-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-3-1",
+      "name": "그룹 삭제 확인 모달",
+      "description_text_node_id": "1677:3643",
+      "description_number_node_id": "1677:3646",
+      "scenario_text_node_ids": [
+        "1677:3642"
+      ],
+      "marker_node_ids": [
+        "1677:3806"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-4",
+      "screen_id": "SCR-009",
+      "source_label": "1-4",
+      "name": "그룹 추가 아이콘",
+      "description_text_node_id": "1677:3648",
+      "description_number_node_id": "1677:3651",
+      "scenario_text_node_ids": [
+        "1677:3653"
+      ],
+      "marker_node_ids": [
+        "1677:3340"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-5",
+      "screen_id": "SCR-009",
+      "source_label": "1-5",
+      "name": "그룹 개수 제한 안내 모달",
+      "description_text_node_id": "1677:3655",
+      "description_number_node_id": "1677:3658",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3355"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-6",
+      "screen_id": "SCR-009",
+      "source_label": "1-6",
+      "name": "나의 경험 드래그 앤 드롭",
+      "description_text_node_id": "1677:3660",
+      "description_number_node_id": "1677:3663",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3358"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7",
+      "screen_id": "SCR-009",
+      "source_label": "1-7",
+      "name": "2단계 블록 드롭다운",
+      "description_text_node_id": "1677:3665",
+      "description_number_node_id": "1677:3668",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3343"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-7-1",
+      "name": "그룹 드롭다운",
+      "description_text_node_id": "1677:3670",
+      "description_number_node_id": "1677:3673",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3812"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7-2",
+      "screen_id": "SCR-009",
+      "source_label": "1-7-2",
+      "name": "활동 삭제 확인 모달",
+      "description_text_node_id": "1677:3675",
+      "description_number_node_id": "1677:3678",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3809"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-8",
+      "screen_id": "SCR-009",
+      "source_label": "1-8",
+      "name": "활동 추가 아이콘",
+      "description_text_node_id": "1677:3680",
+      "description_number_node_id": "1677:3683",
+      "scenario_text_node_ids": [
+        "1677:3685"
+      ],
+      "marker_node_ids": [
+        "1677:3337"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-9",
+      "screen_id": "SCR-009",
+      "source_label": "1-9",
+      "name": "활동 개수 제한 안내 모달",
+      "description_text_node_id": "1677:3687",
+      "description_number_node_id": "1677:3690",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3978"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#2",
+      "screen_id": "SCR-009",
+      "source_label": "2",
+      "name": "‘이 활동 삭제’ 버튼",
+      "description_text_node_id": "1677:3695",
+      "description_number_node_id": "1677:3698",
+      "scenario_text_node_ids": [
+        "1677:3694",
+        "1679:1139"
+      ],
+      "marker_node_ids": [
+        "1677:3962"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3",
+      "screen_id": "SCR-009",
+      "source_label": "3",
+      "name": "리스트 뷰 블록",
+      "description_text_node_id": "1677:3705",
+      "description_number_node_id": "1677:3708",
+      "scenario_text_node_ids": [
+        "1677:3702",
+        "1677:3703",
+        "1677:3704"
+      ],
+      "marker_node_ids": [
+        "1677:3361"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-1",
+      "screen_id": "SCR-009",
+      "source_label": "3-1",
+      "name": "케밥 메뉴 아이콘",
+      "description_text_node_id": "1677:3712",
+      "description_number_node_id": "1677:3715",
+      "scenario_text_node_ids": [
+        "1677:3711"
+      ],
+      "marker_node_ids": [
+        "1677:3331"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2",
+      "screen_id": "SCR-009",
+      "source_label": "3-2",
+      "name": "템플릿 블록 드롭다운",
+      "description_text_node_id": "1677:3717",
+      "description_number_node_id": "1677:3720",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3346"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-1",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-1",
+      "name": "3단계 템플릿 드롭다운",
+      "description_text_node_id": "1677:3722",
+      "description_number_node_id": "1677:3725",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3815"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-2",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-2",
+      "name": "담당업무 템플릿 드롭다운",
+      "description_text_node_id": "1677:3727",
+      "description_number_node_id": "1677:3730",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3827"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-3",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-3",
+      "name": "문제해결 템플릿 드롭다운",
+      "description_text_node_id": "1677:3732",
+      "description_number_node_id": "1677:3735",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3818"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-3",
+      "screen_id": "SCR-009",
+      "source_label": "3-3",
+      "name": "자유 블록 드롭다운",
+      "description_text_node_id": "1677:3737",
+      "description_number_node_id": "1677:3740",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3349"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-4",
+      "screen_id": "SCR-009",
+      "source_label": "3-4",
+      "name": "리스트뷰 드래그 앤 드롭",
+      "description_text_node_id": "1677:3742",
+      "description_number_node_id": "1677:3745",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3352"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#4",
+      "screen_id": "SCR-009",
+      "source_label": "4",
+      "name": "리스트 뷰 (에이전트 탭 X)",
+      "description_text_node_id": "1677:3747",
+      "description_number_node_id": "1677:3750",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3364"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#5",
+      "screen_id": "SCR-009",
+      "source_label": "5",
+      "name": "하위에 활동이 없는 그룹을 표시하는 경우",
+      "description_text_node_id": "1677:3752",
+      "description_number_node_id": "1677:3755",
+      "scenario_text_node_ids": [
+        "2169:1145"
+      ],
+      "marker_node_ids": [
+        "1677:3367"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#6",
+      "screen_id": "SCR-009",
+      "source_label": "6",
+      "name": "하위에 3단계 블록이 없는 활동을 표시하는 경우",
+      "description_text_node_id": "1677:3757",
+      "description_number_node_id": "1677:3760",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3370"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#6-1",
+      "screen_id": "SCR-009",
+      "source_label": "6-1",
+      "name": "‘새로운 블록 추가’ 버튼",
+      "description_text_node_id": "1677:3764",
+      "description_number_node_id": "1677:3767",
+      "scenario_text_node_ids": [
+        "1677:3763"
+      ],
+      "marker_node_ids": [
+        "1677:3507"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#7",
+      "screen_id": "SCR-009",
+      "source_label": "7",
+      "name": "하위에 4단계 블록이 없는 3단계 블록을 표시하는 경우",
+      "description_text_node_id": "1677:3769",
+      "description_number_node_id": "1677:3772",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:3510"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#7-1",
+      "screen_id": "SCR-009",
+      "source_label": "7-1",
+      "name": "‘새로운 블록 추가’ 버튼",
+      "description_text_node_id": "1677:3776",
+      "description_number_node_id": "1677:3779",
+      "scenario_text_node_ids": [
+        "1677:3775"
+      ],
+      "marker_node_ids": [
+        "1677:3561"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
+    }
+  ],
+  "unmarked_descriptions": [
+    {
+      "name": "페이지 권한",
+      "description_node_id": "1677:2959",
+      "status": "description_only"
+    },
+    {
+      "name": "블록 정책",
+      "description_node_id": "1677:2977",
+      "status": "description_only"
+    }
+  ],
+  "auxiliary_markers": [
+    {
+      "screen_id": "SCR-008",
+      "source_label": "7-1",
+      "marker_node_ids": [
+        "1677:3198"
+      ]
+    },
+    {
+      "screen_id": "SCR-008",
+      "source_label": "7-2",
+      "marker_node_ids": [
+        "1677:3201"
+      ]
+    }
+  ]
+}

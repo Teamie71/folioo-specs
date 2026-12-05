@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-002",
+  "title": "경험 정리",
+  "version_policy": "legacy",
+  "last_changed_update_id": "UPD-003",
+  "planning_refs": [
+    {
+      "document_id": "DOC-001",
+      "type": "prd",
+      "update_id": "UPD-003",
+      "path": "updates/UPD-003/PRD.md"
+    },
+    {
+      "document_id": "DOC-007",
+      "type": "ia",
+      "update_id": "UPD-003",
+      "path": "updates/UPD-003/IA.md"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-008",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "version": "v.3.9",
+      "source_version": "v.3.9",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
+      "previous_source_url": null,
+      "collected_at": "2026-12-05T07:58:08.486535Z",
+      "repository_content_sha256": "d52237df29c20bc49d5d850ff54c0878e26c2fb040aa2075e8eeb023393c9e68",
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v.3.9 (26.09.23)",
+      "source_section_node_ids": [
+        "1677:1632",
+        "1677:3326",
+        "1677:3981"
+      ],
+      "source_file_version_id": null,
+      "source_content_sha256": "0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb",
+      "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-05",
+        "source_updated": true,
+        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
+      },
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+    },
+    {
+      "document_id": "DOC-009",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "version": "v.3.9",
+      "source_version": "v.3.9",
+      "wireframe_version": "v.3.9",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
+      "previous_source_url": null,
+      "collected_at": "2026-12-05T07:58:08.486535Z",
+      "repository_content_sha256": "38396b35a980ba13bec6921d70dcec31816e25a3f5f242c02e06e3d91300a982",
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v.3.9 (26.09.23)",
+      "source_section_node_ids": [
+        "1677:1632",
+        "1677:3326",
+        "1677:3981"
+      ],
+      "source_file_version_id": null,
+      "source_content_sha256": "0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb",
+      "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-05",
+        "source_updated": true,
+        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
+      },
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+    },
+    {
+      "document_id": "DOC-010",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "version": "v.3.9",
+      "source_version": "v.3.9",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "previous_source_url": null,
+      "collected_at": "2026-12-05T07:58:08.486535Z",
+      "repository_content_sha256": "aa04b800be69839e3de801e0540d956628c671d7793f59f1331cae25ce41b12e",
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v.3.9 (26.09.23)",
+      "source_section_node_ids": [
+        "1677:1632",
+        "1677:3326",
+        "1677:3981"
+      ],
+      "source_file_version_id": null,
+      "source_content_sha256": "0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb",
+      "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-05",
+        "source_updated": true,
+        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
+      },
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+    },
+    {
+      "document_id": "DOC-011",
+      "type": "feature-policy",
+      "path": "policies/block-templates.md",
+      "version": null,
+      "source_version": null,
+      "source_type": "notion",
+      "source_url": "https://app.notion.com/p/47966be5909b831298fd8184a483ef24",
+      "previous_source_url": null,
+      "collected_at": "2026-12-05T06:20:56.616164Z",
+      "repository_content_sha256": "e7d1d38c87de6768a5435c1213178b2dfe682930250b3f7c786a0458f864eba2",
+      "source_page_id": "47966be5909b831298fd8184a483ef24",
+      "source_title": "경험정리 템플릿",
+      "source_last_edited_at": "2026-12-05T06:19:42.425Z",
+      "source_content_sha256": "0a494d7b8094645672780b8051b06195526e1899aa66a30e7aa68421703a42d1",
+      "source_content_basis": "Notion fetch 반환 text 전문 UTF-8",
+      "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-05",
+        "source_updated": true,
+        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
+      },
+      "source_change_note": "2026-12-05 원문 정정: 문제해결 기본 구조의 상위 블록 반복 셀 정리, 4단계 1개 아래 5단계 질문 4개 생성 명시; 모든 활동 생성 경로에 동일한 활동 템플릿 적용 명시"
+    }
+  ],
+  "related_files": {
+    "elements": "elements.json"
+  },
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-008.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1633",
+      "source_node_id": "1677:1633",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "20232a5f525edbb402298b9166a43252f3f0bf03e70c88d18387f4814a55dcaa",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-no-sidebar.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2184",
+      "source_node_id": "1677:2184",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "49580cd3fbada6bea9e9839bb692e8871e690533ea6b421ef5eb18fe8d393a9e",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-selection.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2407",
+      "source_node_id": "1677:2407",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e5862b3376dce9fa17dcdc53a829cf1f475587720b1e8b4f6c713242b8688299",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-drag-drop.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2513",
+      "source_node_id": "1677:2513",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4fab156e49a36ad365768931f3478d92a585aab6baed8d4b2d6b70fb08a1b93e",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-minimized.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2614",
+      "source_node_id": "1677:2614",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "0323c2322843e805b5f3b12c0f7dc6f971fd7b8fca6378f59517a8cb0851221e",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-preview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1865",
+      "source_node_id": "1677:1865",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "169d067b061415abbcde10af16a991ebdc5f69516d188ddf7425a2d0109ac45e",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-preview-no-agent.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2657",
+      "source_node_id": "1677:2657",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f7b9741927baeda1da1dadd9c68dace80b9c7d536ee1e1a16defa643f9ee5de5",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-mid-zoom.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3260",
+      "source_node_id": "1677:3260",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "700d3812909a4318e68099e2f7db86ba27b9b1cd721a273b67e6c708b09994c8",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3859",
+      "source_node_id": "1677:3859",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6cf136daee7002b15bec0980413d1a1d3ace087d1ed1d43cfd503a2d4ddd4675",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-no-sidebar.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3384",
+      "source_node_id": "1677:3384",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "0146be01df927ac3e64faddbd0f91b6082ed6ef52ac401c68826b86a473079d6",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-group.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3444",
+      "source_node_id": "1677:3444",
+      "captured_at": "2026-12-04T23:05:18.887Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9b07c19a343f6927ebadb31100116e0559c01bc5bfedfdf7934d9e92cbf6ea79",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 수정한 빈 그룹 화면 1920×1080 렌더"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-activity.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3475",
+      "source_node_id": "1677:3475",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "40e82b898d26f0fe491f6eeb3222be54a636ec42763bb905861746144afeb5a9",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-category.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3513",
+      "source_node_id": "1677:3513",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "90d02d4b333819576e478defe8d7cd563ceba487513a4d421238fb3ee253b20d",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-loading.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3982",
+      "source_node_id": "1677:3982",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "27555ee2bf252255c5ed5b8477ead07dae96ba6b1aca15c09eb008e1d4a334a8",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-skeleton.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4033",
+      "source_node_id": "1677:4033",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "1937fd78bc404d76b457ee806908293f3681ee3af15007bb04406f376a6cb968",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/map/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
+      "source_node_id": "1677:1632",
+      "captured_at": "2026-12-05T07:58:08.486535Z",
+      "width": 1001,
+      "height": 4096,
+      "sha256": "c548c7bba2d98072eb40d4232c96e72ab1bd616a8ea5f6218bd04e04a97a30d7",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 원문 주석·마킹 정정 반영, 긴 변 4096px 렌더"
+    },
+    {
+      "path": "assets/wireframes/list/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3326",
+      "source_node_id": "1677:3326",
+      "captured_at": "2026-12-04T23:05:18.887Z",
+      "width": 1490,
+      "height": 4096,
+      "sha256": "f95689190d9d73c18cf6e0b2d67c1b71b210b5311f7c080cbe242f2cd00afcc6",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 원문 주석·마킹 정정 반영, 긴 변 4096px 렌더"
+    },
+    {
+      "path": "assets/wireframes/wait/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3981",
+      "source_node_id": "1677:3981",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 2135,
+      "height": 2508,
+      "sha256": "85451b5084f98cd51749e9df661b691f70bb9b038f9b3270d029da39b71d7b94",
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    }
+  ],
+  "local_revision": {
+    "status": "source-synced",
+    "base_commit": "7c73888ffb61c992e1dd4c492bc9cdf134c1d366",
+    "summaries": [
+      "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정",
+      "서비스 기준 5단계 템플릿 메뉴의 중복 적용 조건 정정",
+      "블록 이동 후 이전 규칙 비계승·새 위치 기준 적용 명시",
+      "빈 그룹의 활동 삭제 버튼 미표시·현재 그룹 하위 활동 생성 정정",
+      "맵 뷰 확대 설명의 6-1 참조를 5-1로 정정",
+      "문제해결 템플릿의 4단계 1개·5단계 4개 구조 명확화",
+      "선택 삭제의 상하위 선택 동기화·표시 개수와 삭제 범위 일치 명시",
+      "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분",
+      "외부 진입 대상과 경험 정리 페이지의 기본 뷰 정의 분리",
+      "확정 수정 사항의 Notion·Figma 원문 동기화와 마킹 연결·PNG 정정",
+      "모든 활동 생성 경로에 활동 템플릿 적용",
+      "로그인 합산 50개 초과 시 생성 시각 최신 순으로 초과분 폐기, 별도 안내 없음",
+      "로그인 합산 50개 초과 그룹은 최신 생성 순으로 해제, 하위 활동은 미분류 이동"
+    ],
+    "source_updated": true,
+    "service_reference": {
+      "url": "https://folioo.ai.kr/experience/workspace?view=list",
+      "checked_on": "2026-12-05",
+      "scope": "담당업무·문제해결 하위 5단계 블록의 아래에 추가 메뉴"
+    }
+  }
+}

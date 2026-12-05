@@ -93,7 +93,9 @@ folioo-specs/
 │           └── wireframes/             # 화면·보조 상태·Section PNG
 │               ├── <SCR-ID>.png
 │               ├── <SCR-ID>-<state-name>.png
-│               └── overview.png
+│               ├── overview.png
+│               └── <section-name>/
+│                   └── overview.png  # 여러 Section을 사용하는 기능의 전체 이미지
 ├── policies/                           # 공통 정책
 │   └── <policy-name>.md
 ├── decisions/                          # 결정 내용과 근거

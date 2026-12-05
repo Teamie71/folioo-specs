@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-010",
+  "feature_id": "FEAT-002",
+  "version_policy": "legacy",
+  "version": "v.3.9",
+  "source_version": "v.3.9",
+  "figma": {
+    "file_key": "190ub4CA8flVwOniEWAXRd",
+    "file_name": "화면설계서 v.3",
+    "file_version_id": null,
+    "page": {
+      "node_id": "1677:1132",
+      "name": "v.3.9 (26.09.23)",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+    },
+    "sections": [
+      {
+        "node_id": "1677:1632",
+        "name": "경험 정리 - 맵 뷰",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
+        "section_image_path": "assets/wireframes/map/overview.png"
+      },
+      {
+        "node_id": "1677:3326",
+        "name": "경험 정리 - 리스트 뷰",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3326",
+        "section_image_path": "assets/wireframes/list/overview.png"
+      },
+      {
+        "node_id": "1677:3981",
+        "name": "경험 정리 - 대기",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3981",
+        "section_image_path": "assets/wireframes/wait/overview.png"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "screen_id": "SCR-008",
+      "name": "경험 정리 - 맵 뷰",
+      "section_node_id": "1677:1632",
+      "frame_node_id": "1677:1633",
+      "description_node_id": "1677:2958",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1633",
+      "image_path": "assets/wireframes/SCR-008.png",
+      "auxiliary_nodes": [
+        {
+          "name": "no-sidebar",
+          "node_id": "1677:2184",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2184",
+          "image_path": "assets/wireframes/SCR-008-no-sidebar.png"
+        },
+        {
+          "name": "selection",
+          "node_id": "1677:2407",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2407",
+          "image_path": "assets/wireframes/SCR-008-selection.png"
+        },
+        {
+          "name": "drag-drop",
+          "node_id": "1677:2513",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2513",
+          "image_path": "assets/wireframes/SCR-008-drag-drop.png"
+        },
+        {
+          "name": "minimized",
+          "node_id": "1677:2614",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2614",
+          "image_path": "assets/wireframes/SCR-008-minimized.png"
+        },
+        {
+          "name": "preview",
+          "node_id": "1677:1865",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1865",
+          "image_path": "assets/wireframes/SCR-008-preview.png"
+        },
+        {
+          "name": "preview-no-agent",
+          "node_id": "1677:2657",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2657",
+          "image_path": "assets/wireframes/SCR-008-preview-no-agent.png"
+        },
+        {
+          "name": "mid-zoom",
+          "node_id": "1677:3260",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3260",
+          "image_path": "assets/wireframes/SCR-008-mid-zoom.png"
+        },
+        {
+          "name": "loading",
+          "node_id": "1677:3982",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3982",
+          "image_path": "assets/wireframes/SCR-008-loading.png"
+        }
+      ]
+    },
+    {
+      "screen_id": "SCR-009",
+      "name": "경험 정리 - 리스트 뷰",
+      "section_node_id": "1677:3326",
+      "frame_node_id": "1677:3859",
+      "description_node_id": "1677:3611",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3859",
+      "image_path": "assets/wireframes/SCR-009.png",
+      "auxiliary_nodes": [
+        {
+          "name": "no-sidebar",
+          "node_id": "1677:3384",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3384",
+          "image_path": "assets/wireframes/SCR-009-no-sidebar.png"
+        },
+        {
+          "name": "empty-group",
+          "node_id": "1677:3444",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3444",
+          "image_path": "assets/wireframes/SCR-009-empty-group.png"
+        },
+        {
+          "name": "empty-activity",
+          "node_id": "1677:3475",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3475",
+          "image_path": "assets/wireframes/SCR-009-empty-activity.png"
+        },
+        {
+          "name": "empty-category",
+          "node_id": "1677:3513",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3513",
+          "image_path": "assets/wireframes/SCR-009-empty-category.png"
+        },
+        {
+          "name": "skeleton",
+          "node_id": "1677:4033",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4033",
+          "image_path": "assets/wireframes/SCR-009-skeleton.png"
+        }
+      ]
+    }
+  ],
+  "common_dependencies": [
+    {
+      "node_id": "1677:1133",
+      "name": "공통",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133",
+      "uses": [
+        "모달",
+        "네비게이션",
+        "안내 툴팁"
+      ]
+    }
+  ],
+  "source_notes": [
+    "맵 뷰 기본 Frame 1677:1633의 원문 레이어명은 「경험 정리 - 리스트 뷰 (사이드바 O)」. 소속 Section과 실제 맵 콘텐츠를 기준으로 SCR-008에 연결",
+    "맵 뷰 7-1·7-2는 확대/축소 상태의 원문 마킹. 독립 화면 ID 없이 보조 상태 연결",
+    "경험 정리 - 대기 Section에는 별도 화면 설명 없음",
+    "2026-12-05 원문 정정: 드래그 앤 드롭 마킹 6-4를 5-4로 정정하고 리스트로 확인하기 버튼의 6 마킹 추가"
+  ],
+  "local_revision": {
+    "status": "source-synced",
+    "date": "2026-12-05",
+    "source_updated": true,
+    "description_overrides": [
+      "외부 진입 대상은 경험 정리 페이지, 기본 뷰는 해당 페이지에서 리스트 뷰로 정의",
+      "빈 그룹 화면의 이 활동 삭제 버튼 미표시"
+    ],
+    "image_note": "수정한 Figma 원문에서 빈 그룹 화면과 맵·리스트 Section PNG 재수집. Section 전체는 긴 변 4096px 렌더, 빈 그룹 화면은 1920×1080 렌더"
+  }
+}

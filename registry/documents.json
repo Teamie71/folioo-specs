@@ -42,6 +42,30 @@
       "type": "feature-policy",
       "feature_id": "FEAT-001",
       "path": "features/FEAT-001/policies/result-storage.md"
+    },
+    {
+      "document_id": "DOC-008",
+      "type": "feature-spec",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/spec.md"
+    },
+    {
+      "document_id": "DOC-009",
+      "type": "screen-description",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/screen-description.md"
+    },
+    {
+      "document_id": "DOC-010",
+      "type": "wireframe",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/wireframe.json"
+    },
+    {
+      "document_id": "DOC-011",
+      "type": "feature-policy",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/policies/block-templates.md"
     }
   ]
 }
