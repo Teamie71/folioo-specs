@@ -14,6 +14,13 @@
       "status": "active",
       "path": "features/FEAT-002/spec.md",
       "manifest_path": "features/FEAT-002/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-003",
+      "title": "경험정리 에이전트",
+      "status": "active",
+      "path": "features/FEAT-003/spec.md",
+      "manifest_path": "features/FEAT-003/manifest.json"
     }
   ]
 }

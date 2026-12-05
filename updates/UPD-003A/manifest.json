@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "update_id": "UPD-003A",
+  "documents": [
+    {
+      "document_id": "DOC-012",
+      "type": "prd",
+      "path": "PRD.md",
+      "source_type": "repository",
+      "source_url": null,
+      "previous_source_url": null,
+      "source_note": "레포 직접 작성. 별도 원문 없음",
+      "version": null,
+      "repository_content_sha256": "e8126f22e20cb2614d3c5945b49f760451c00e7b4dc828168488ea38654797e1"
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "FEAT-001",
+      "change_type": "유지",
+      "inherited_from": {
+        "update_id": "UPD-003",
+        "ref": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5"
+      },
+      "changes": []
+    },
+    {
+      "feature_id": "FEAT-002",
+      "change_type": "유지",
+      "inherited_from": {
+        "update_id": "UPD-003",
+        "ref": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5"
+      },
+      "changes": []
+    },
+    {
+      "feature_id": "FEAT-003",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "경험정리 에이전트 요구사항 최초 등록",
+          "pull_request": null,
+          "base_commit": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5",
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": null,
+              "version_after": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assets": []
+}

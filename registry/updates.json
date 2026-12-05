@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_update_id": "UPD-003",
+  "current_update_id": "UPD-003A",
   "updates": [
     {
       "update_id": "UPD-003",
@@ -9,6 +9,14 @@
       "prd_document_id": "DOC-001",
       "ia_path": "updates/UPD-003/IA.md",
       "ia_document_id": "DOC-007"
+    },
+    {
+      "update_id": "UPD-003A",
+      "title": "v.3A",
+      "path": "updates/UPD-003A/PRD.md",
+      "prd_document_id": "DOC-012",
+      "ia_path": null,
+      "ia_document_id": null
     }
   ]
 }
