@@ -28,8 +28,8 @@
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
-      "collected_at": "2026-12-04T23:05:18.887Z",
-      "repository_content_sha256": "0d68a30d55ef25d67be5abec32d125d3df856ed9a4583e305c4d301c5fc3157f",
+      "collected_at": "2026-12-05T06:20:56.616164Z",
+      "repository_content_sha256": "78ed56e617974c17622d9bec113bd95b716308f71a603d9bf3bbfb17125fbd81",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -39,7 +39,7 @@
         "1677:3981"
       ],
       "source_file_version_id": null,
-      "source_content_sha256": "6da158962fcc1167ed10937805ce93278aa5582d7eda3922ba27560adf8665b7",
+      "source_content_sha256": "54e3846b209c32a1cc958d99b51ecc45ad06e668c48f14c772cf6da00b3786dc",
       "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
       "local_revision": {
@@ -48,7 +48,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-009",
@@ -60,7 +60,7 @@
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
-      "collected_at": "2026-12-04T23:05:18.887Z",
+      "collected_at": "2026-12-05T06:20:56.616164Z",
       "repository_content_sha256": "a5d44b196deebcbcc390d301544068fe51b366f606fbe8de81dd15618eec35aa",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
@@ -71,7 +71,7 @@
         "1677:3981"
       ],
       "source_file_version_id": null,
-      "source_content_sha256": "6da158962fcc1167ed10937805ce93278aa5582d7eda3922ba27560adf8665b7",
+      "source_content_sha256": "54e3846b209c32a1cc958d99b51ecc45ad06e668c48f14c772cf6da00b3786dc",
       "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
       "local_revision": {
@@ -80,7 +80,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-010",
@@ -91,7 +91,7 @@
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "previous_source_url": null,
-      "collected_at": "2026-12-04T23:05:18.887Z",
+      "collected_at": "2026-12-05T06:20:56.616164Z",
       "repository_content_sha256": "aa04b800be69839e3de801e0540d956628c671d7793f59f1331cae25ce41b12e",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
@@ -102,7 +102,7 @@
         "1677:3981"
       ],
       "source_file_version_id": null,
-      "source_content_sha256": "6da158962fcc1167ed10937805ce93278aa5582d7eda3922ba27560adf8665b7",
+      "source_content_sha256": "54e3846b209c32a1cc958d99b51ecc45ad06e668c48f14c772cf6da00b3786dc",
       "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
       "local_revision": {
@@ -111,7 +111,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-011",
@@ -297,10 +297,10 @@
       "path": "assets/wireframes/map/overview.png",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "source_node_id": "1677:1632",
-      "captured_at": "2026-12-04T23:05:18.887Z",
+      "captured_at": "2026-12-05T06:20:56.616164Z",
       "width": 1001,
       "height": 4096,
-      "sha256": "b2f8ee5a0f4d396cf736c196b3b8bdeceb3b4d020c8a1773a0eb7aff752d9db3",
+      "sha256": "b7234a567e1d33ca13090c81cc5e366ffaee0d83a9aab6dd02b6c324d0a8b165",
       "capture_note": "Figma get_screenshot 직접 PNG 수집, 원문 주석·마킹 정정 반영, 긴 변 4096px 렌더"
     },
     {
@@ -338,7 +338,8 @@
       "선택 삭제의 상하위 선택 동기화·표시 개수와 삭제 범위 일치 명시",
       "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분",
       "외부 진입 대상과 경험 정리 페이지의 기본 뷰 정의 분리",
-      "확정 수정 사항의 Notion·Figma 원문 동기화와 마킹 연결·PNG 정정"
+      "확정 수정 사항의 Notion·Figma 원문 동기화와 마킹 연결·PNG 정정",
+      "로그인 합산 50개 초과 시 생성 시각 최신 순으로 초과분 폐기, 별도 안내 없음"
     ],
     "source_updated": true,
     "service_reference": {
