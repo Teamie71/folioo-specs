@@ -29,7 +29,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-05T06:20:56.616164Z",
-      "repository_content_sha256": "78ed56e617974c17622d9bec113bd95b716308f71a603d9bf3bbfb17125fbd81",
+      "repository_content_sha256": "116ca5ba1ad0982c680e79ec12b76b070c336dede503b68aed573c61a4b913de",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -48,7 +48,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-009",
@@ -61,7 +61,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
       "previous_source_url": null,
       "collected_at": "2026-12-05T06:20:56.616164Z",
-      "repository_content_sha256": "a5d44b196deebcbcc390d301544068fe51b366f606fbe8de81dd15618eec35aa",
+      "repository_content_sha256": "38396b35a980ba13bec6921d70dcec31816e25a3f5f242c02e06e3d91300a982",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
       "source_page_name": "v.3.9 (26.09.23)",
@@ -80,7 +80,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-010",
@@ -111,7 +111,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시"
     },
     {
       "document_id": "DOC-011",
@@ -122,12 +122,12 @@
       "source_type": "notion",
       "source_url": "https://app.notion.com/p/47966be5909b831298fd8184a483ef24",
       "previous_source_url": null,
-      "collected_at": "2026-12-04T23:05:18.887Z",
-      "repository_content_sha256": "846e17b8f4e887dc69f9dcbfa4c47d9272d17ce9470b0e9b646d25dc03b9c68d",
+      "collected_at": "2026-12-05T06:20:56.616164Z",
+      "repository_content_sha256": "e7d1d38c87de6768a5435c1213178b2dfe682930250b3f7c786a0458f864eba2",
       "source_page_id": "47966be5909b831298fd8184a483ef24",
       "source_title": "경험정리 템플릿",
-      "source_last_edited_at": "2026-12-04T20:54:19.559Z",
-      "source_content_sha256": "c352f8d9ffc97c16512eeea1d2dd0c4af8528f6e1bd8a936c31dc3eaa85c5dbf",
+      "source_last_edited_at": "2026-12-05T06:19:42.425Z",
+      "source_content_sha256": "0a494d7b8094645672780b8051b06195526e1899aa66a30e7aa68421703a42d1",
       "source_content_basis": "Notion fetch 반환 text 전문 UTF-8",
       "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
       "local_revision": {
@@ -136,7 +136,7 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 정정: 문제해결 기본 구조의 상위 블록 반복 셀 정리, 4단계 1개 아래 5단계 질문 4개 생성 명시"
+      "source_change_note": "2026-12-05 원문 정정: 문제해결 기본 구조의 상위 블록 반복 셀 정리, 4단계 1개 아래 5단계 질문 4개 생성 명시; 모든 활동 생성 경로에 동일한 활동 템플릿 적용 명시"
     }
   ],
   "related_files": {
@@ -339,6 +339,7 @@
       "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분",
       "외부 진입 대상과 경험 정리 페이지의 기본 뷰 정의 분리",
       "확정 수정 사항의 Notion·Figma 원문 동기화와 마킹 연결·PNG 정정",
+      "모든 활동 생성 경로에 활동 템플릿 적용",
       "로그인 합산 50개 초과 시 생성 시각 최신 순으로 초과분 폐기, 별도 안내 없음"
     ],
     "source_updated": true,
