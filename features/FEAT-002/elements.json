@@ -417,9 +417,11 @@
       "description_text_node_id": "1677:3142",
       "description_number_node_id": "1677:3145",
       "scenario_text_node_ids": [],
-      "marker_node_ids": [],
-      "marker_scope": null,
-      "status": "description_only"
+      "marker_node_ids": [
+        "1677:3186"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
     },
     {
       "element_ref": "SCR-008#6",
@@ -431,9 +433,11 @@
       "scenario_text_node_ids": [
         "1677:3149"
       ],
-      "marker_node_ids": [],
-      "marker_scope": null,
-      "status": "description_only"
+      "marker_node_ids": [
+        "2169:1146"
+      ],
+      "marker_scope": "section",
+      "status": "matched"
     },
     {
       "element_ref": "SCR-008#6-1",
@@ -830,7 +834,9 @@
       "name": "하위에 활동이 없는 그룹을 표시하는 경우",
       "description_text_node_id": "1677:3752",
       "description_number_node_id": "1677:3755",
-      "scenario_text_node_ids": [],
+      "scenario_text_node_ids": [
+        "2169:1145"
+      ],
       "marker_node_ids": [
         "1677:3367"
       ],
@@ -911,13 +917,6 @@
     }
   ],
   "auxiliary_markers": [
-    {
-      "screen_id": "SCR-008",
-      "source_label": "6-4",
-      "marker_node_ids": [
-        "1677:3186"
-      ]
-    },
     {
       "screen_id": "SCR-008",
       "source_label": "7-1",

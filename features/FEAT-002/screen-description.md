@@ -6,13 +6,13 @@ update_id: UPD-003
 version_policy: legacy
 version: "v.3.9"
 source_version: "v.3.9"
-revision_status: local-draft
+revision_status: source-synced
 wireframe_version: "v.3.9"
 ---
 
 # 경험 정리 화면 설명
 
-Figma 선택 페이지 v.3.9의 화면 옆 설명. 원문 마킹 번호 유지. 기획 확정 사항과 현재 서비스 확인 내용을 반영한 로컬 수정안. 페이지 권한·블록 정책·초기 생성 데이터의 전문은 [기능명세](spec.md)에 연결.
+Figma 선택 페이지 v.3.9의 화면 옆 설명. 원문 마킹 번호 유지. 기획 확정 사항과 현재 서비스 확인 내용을 Notion·Figma 원문과 함께 반영. 페이지 권한·블록 정책·초기 생성 데이터의 전문은 [기능명세](spec.md)에 연결.
 
 ## SCR-008 경험 정리 - 맵 뷰
 
@@ -119,7 +119,7 @@ Figma 선택 페이지 v.3.9의 화면 옆 설명. 원문 마킹 번호 유지. 
 
 - 현재 서비스의 [리스트 뷰](https://folioo.ai.kr/experience/workspace?view=list) 메뉴 확인 기준 (2026-12-05)
 - 템플릿 선택 시 같은 4단계 부모 아래에 해당 템플릿의 5단계 블록 생성. 자유 블록 선택 시 동위의 빈 5단계 블록 1개 생성
-- 원문 Figma PNG는 레거시 참고 이미지. 빈 그룹의 삭제 버튼 숨김은 본 로컬 화면 설명의 적용 기준
+- 빈 그룹의 삭제 버튼 숨김을 Figma 원문과 해당 화면 PNG에 반영
 
 ## 보조 화면·상태
 

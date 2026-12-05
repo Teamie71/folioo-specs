@@ -152,16 +152,17 @@
   "source_notes": [
     "맵 뷰 기본 Frame 1677:1633의 원문 레이어명은 「경험 정리 - 리스트 뷰 (사이드바 O)」. 소속 Section과 실제 맵 콘텐츠를 기준으로 SCR-008에 연결",
     "맵 뷰 7-1·7-2는 확대/축소 상태의 원문 마킹. 독립 화면 ID 없이 보조 상태 연결",
-    "경험 정리 - 대기 Section에는 별도 화면 설명 없음"
+    "경험 정리 - 대기 Section에는 별도 화면 설명 없음",
+    "2026-12-05 원문 정정: 드래그 앤 드롭 마킹 6-4를 5-4로 정정하고 리스트로 확인하기 버튼의 6 마킹 추가"
   ],
   "local_revision": {
-    "status": "local-draft",
+    "status": "source-synced",
     "date": "2026-12-05",
-    "source_updated": false,
+    "source_updated": true,
     "description_overrides": [
       "외부 진입 대상은 경험 정리 페이지, 기본 뷰는 해당 페이지에서 리스트 뷰로 정의",
       "빈 그룹 화면의 이 활동 삭제 버튼 미표시"
     ],
-    "image_note": "이미지는 최초 등록한 v.3.9 원문 유지. 로컬 설명의 동작 변경은 Figma 원문·이미지에 미반영"
+    "image_note": "수정한 Figma 원문에서 빈 그룹 화면과 맵·리스트 Section PNG 재수집. Section 전체는 긴 변 4096px 렌더, 빈 그룹 화면은 1920×1080 렌더"
   }
 }

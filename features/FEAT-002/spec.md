@@ -6,7 +6,7 @@ update_id: UPD-003
 version_policy: legacy
 version: "v.3.9"
 source_version: "v.3.9"
-revision_status: local-draft
+revision_status: source-synced
 ---
 
 # 경험 정리 기능명세

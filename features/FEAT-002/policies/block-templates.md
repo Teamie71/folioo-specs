@@ -6,7 +6,7 @@ update_id: UPD-003
 version_policy: legacy
 version: null
 source_version: null
-revision_status: local-draft
+revision_status: source-synced
 ---
 
 # 경험정리 템플릿
