@@ -4,7 +4,7 @@
 
 원문 작성은 Notion·Figma·Markdown, 문서별 최신 승인본과 변경 이력은 GitHub에서 관리. 각 문서는 main에 반영된 최신본을 현재 확정 기획으로 사용하고 이후 변경도 PR로 계속 갱신.
 
-[v.3 PRD](updates/UPD-003/PRD.md) · [v.3 IA](updates/UPD-003/IA.md)
+[v.3A PRD](updates/UPD-003A/PRD.md) · [v.3 PRD](updates/UPD-003/PRD.md) · [v.3 IA](updates/UPD-003/IA.md)
 
 ## 기획 문서 읽는 순서
 

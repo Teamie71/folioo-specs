@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-003",
+  "title": "경험정리 에이전트",
+  "version_policy": "one",
+  "last_changed_update_id": "UPD-003A",
+  "planning_refs": [
+    {
+      "document_id": "DOC-012",
+      "type": "prd",
+      "update_id": "UPD-003A",
+      "path": "updates/UPD-003A/PRD.md"
+    },
+    {
+      "document_id": "DOC-008",
+      "type": "feature-spec",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/spec.md"
+    },
+    {
+      "document_id": "DOC-011",
+      "type": "feature-policy",
+      "feature_id": "FEAT-002",
+      "path": "features/FEAT-002/policies/block-templates.md"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-013",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "version": null,
+      "source_version": null,
+      "source_type": "notion",
+      "source_url": "https://app.notion.com/p/41f66be5909b80bcb8d6d1c0b5e51cad",
+      "previous_source_url": null,
+      "source_page_id": "41f66be5-909b-80bc-b8d6-d1c0b5e51cad",
+      "source_title": "에이전트 요구사항",
+      "source_last_edited_at": "2026-12-06T11:26:06.483Z",
+      "collected_at": "2026-12-06T11:26:21.774Z",
+      "source_content_sha256": "ca09c7094b4eb7f3f49eb551bcac6ff493fc03cd471d2df269b9ca57403f59e6",
+      "source_content_basis": "Notion 페이지 블록 트리를 Markdown 형태 텍스트로 변환한 UTF-8 전문. 표는 열 순서대로 「| 셀 |」 행, 코드 블록은 언어명 포함",
+      "repository_content_sha256": "07cec464d8ce5075fd6572396cdc753ad9921faab51e96dcd52fbf6ea4f366b6",
+      "version_note": "새 체계 적용. 와이어프레임 미등록으로 버전 미부여 (기획 담당자 결정, 2026-12-06)",
+      "transform_note": "FEAT-002 블록 정책과 중복되는 글자 수·위계·기본 카테고리 이름 규칙은 FEAT-002 링크로 대체. 원문 「[에이전트X]」 표기는 「백엔드 처리」로 표기. 템플릿 Notion 링크는 레포 경로로 연결. Notion 열 배치의 Tool 명세는 순서대로 나열"
+    }
+  ],
+  "related_files": {},
+  "assets": []
+}
