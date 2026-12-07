@@ -67,6 +67,13 @@
       "manifest_path": "features/FEAT-008/manifest.json",
       "deprecated_in": "UPD-003",
       "replaced_by": null
+    },
+    {
+      "feature_id": "FEAT-009",
+      "title": "랜딩페이지",
+      "status": "active",
+      "path": "features/FEAT-009/spec.md",
+      "manifest_path": "features/FEAT-009/manifest.json"
     }
   ]
 }

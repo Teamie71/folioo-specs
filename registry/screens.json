@@ -178,6 +178,12 @@
       "path": "features/FEAT-008/screen-description.md",
       "status": "deprecated",
       "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-027",
+      "feature_id": "FEAT-009",
+      "name": "랜딩페이지",
+      "path": "features/FEAT-009/screen-description.md"
     }
   ]
 }
