@@ -37,7 +37,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "9c51bba1ef611acec6c92c7138ac000874d2b0ba241e325e2d70bafc04d7b201",
+      "repository_content_sha256": "621c9420b34273cf96da39cc14ca5dd0e2223cfc68b5dd20302850c3fd50bd59",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
