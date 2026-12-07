@@ -2,7 +2,6 @@
 document_id: DOC-012
 document_type: prd
 update_id: UPD-003A
-version_policy: one
 ---
 
 # v.3A PRD

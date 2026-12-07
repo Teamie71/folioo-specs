@@ -3,7 +3,7 @@ document_id: DOC-003
 document_type: screen-description
 feature_id: FEAT-001
 update_id: UPD-003
-version_policy: legacy
+version: "v.3.9"
 source_version: "v.3.9"
 wireframe_version: "v.3.9"
 ---

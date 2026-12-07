@@ -2,7 +2,6 @@
   "schema_version": 1,
   "document_id": "DOC-024",
   "feature_id": "FEAT-006",
-  "version_policy": "legacy",
   "version": "v.1.16",
   "source_version": "v.1.16",
   "figma": {

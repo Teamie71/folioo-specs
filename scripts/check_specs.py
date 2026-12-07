@@ -42,6 +42,9 @@ def front_matter(path):
     return {k: v.strip().strip('"') for k, v in re.findall(r"^(\w+):\s*(.*)$", block, re.M)}
 
 
+SCREEN_VERSION = re.compile(r"v\.\d+[A-Z]?\.\d+")
+
+
 def is_commit(ref):
     out = subprocess.run(["git", "cat-file", "-t", ref], capture_output=True, text=True)
     return out.stdout.strip() == "commit"
@@ -100,13 +103,13 @@ for path in sorted(glob.glob("updates/*/manifest.json")):
         if "sha256" in asset:
             err(f"{path}: assets[]에 삭제된 레포 파일 해시 기록 ({asset.get('path')})")
 
-# 5. 기능 manifest·문서별 version_policy·이미지 기록
+# 5. 기능 manifest·문서 버전·이미지 기록
 for path in sorted(glob.glob("features/*/manifest.json")):
     data = load_json(path) or {}
     base = os.path.dirname(path)
     fid = data.get("feature_id")
     if "version_policy" in data:
-        err(f"{path}: version_policy는 문서별(documents[])로 기록")
+        err(f"{path}: 삭제된 version_policy 기록")
     if not data.get("last_changed_update_id"):
         err(f"{path}: last_changed_update_id 없음")
     for doc in data.get("documents", []):
@@ -117,17 +120,32 @@ for path in sorted(glob.glob("features/*/manifest.json")):
             continue
         if "repository_content_sha256" in doc:
             err(f"{path}: {did}에 삭제된 레포 파일 해시 기록")
-        policy = doc.get("version_policy")
-        if policy not in ("legacy", "one"):
-            err(f"{path}: {did} version_policy 없음 또는 잘못된 값")
+        if "version_policy" in doc:
+            err(f"{path}: {did}에 삭제된 version_policy 기록")
         if doc_path.endswith(".md"):
-            fm_policy = front_matter(doc_path).get("version_policy")
+            doc_version = front_matter(doc_path).get("version", "__none__")
         elif doc_path.endswith(".json"):
-            fm_policy = (load_json(doc_path) or {}).get("version_policy")
+            doc_version = (load_json(doc_path) or {}).get("version", "__none__")
         else:
-            fm_policy = policy
-        if fm_policy != policy:
-            err(f"{path}: {did} version_policy 불일치 (manifest {policy}, 문서 {fm_policy})")
+            doc_version = "__none__"
+        if doc_version == "null":
+            doc_version = None
+        if doc_version != "__none__" and doc_version != doc.get("version"):
+            err(f"{path}: {did} version 불일치 (manifest {doc.get('version')}, 문서 {doc_version})")
+        if doc.get("type") in ("screen-description", "wireframe"):
+            ver = doc.get("version")
+            if ver is not None and not SCREEN_VERSION.fullmatch(ver):
+                err(f"{path}: {did} 화면설계서 버전 형식 오류 ({ver}, v.<업데이트>.<순번>)")
+    sd_path, wf_path = os.path.join(base, "screen-description.md"), os.path.join(base, "wireframe.json")
+    if os.path.exists(sd_path) and os.path.exists(wf_path):
+        sd_fm = front_matter(sd_path)
+        wf_data = load_json(wf_path) or {}
+        if "version_policy" in wf_data:
+            err(f"{wf_path}: 삭제된 version_policy 기록")
+        wf_version = wf_data.get("version")
+        for key in ("version", "wireframe_version"):
+            if sd_fm.get(key) and sd_fm.get(key) != wf_version:
+                err(f"{sd_path}: {key} {sd_fm.get(key)}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
     recorded = set()
     for asset in data.get("assets", []):
         recorded.add(asset.get("path"))
@@ -143,6 +161,8 @@ for path in sorted(glob.glob("features/*/manifest.json")):
 # 6. 문서 front matter update_id·도입 표기
 for md in sorted(glob.glob("features/*/*.md") + glob.glob("features/*/policies/*.md") + glob.glob("policies/*.md")):
     fm = front_matter(md)
+    if "version_policy" in fm:
+        err(f"{md}: front matter에 삭제된 version_policy 기록")
     uid = fm.get("update_id")
     if uid and uid not in registry_updates:
         err(f"{md}: front matter update_id가 색인에 없음 ({uid})")
