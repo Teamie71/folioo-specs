@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-003",
   "source_version": "v.3.9",
-  "reference_rule": "element_ref는 <SCR-ID>#<요소 키>. 요소 키는 처음 등록한 원문(v.3.9)의 마킹 번호. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "section": "Section 위 화면 Frame 밖 마킹"

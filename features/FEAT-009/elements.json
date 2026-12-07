@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-009",
   "source_version": "v.3.9",
-  "reference_rule": "element_ref는 <SCR-ID>#<요소 키>. 요소 키는 처음 등록한 원문의 마킹 번호로 고정하고 이후 버전의 번호는 labels에 기록. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
@@ -547,6 +546,5 @@
   "source_versions": [
     "v.1.16",
     "v.3.9"
-  ],
-  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소"
+  ]
 }

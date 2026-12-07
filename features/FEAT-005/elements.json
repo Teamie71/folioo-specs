@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-005",
   "source_version": "v.3.9",
-  "reference_rule": "element_ref는 <SCR-ID>#<요소 키>. 요소 키는 처음 등록한 원문의 마킹 번호로 고정하고 이후 버전의 번호는 labels에 기록. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
@@ -13,72 +12,70 @@
       "screen_id": "SCR-015",
       "source_label": "1",
       "name": "‘새로운 포트폴리오 첨삭 시작하기’ 버튼",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:8122",
-      "description_number_node_id": "3132:8125",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5218",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:8120",
-        "3132:8121"
+        "1677:5216",
+        "1677:5217"
       ],
       "marker_node_ids": [
-        "3132:8265"
+        "1677:5561"
       ],
-      "marker_scope": "page",
+      "marker_scope": "frame",
       "status": "matched",
       "labels": {
         "v.1.16": "1",
         "v.3.9": "1"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1",
-          "description_text_node_id": "1677:5218",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:8122",
+          "description_number_node_id": "3132:8125",
           "scenario_text_node_ids": [
-            "1677:5216",
-            "1677:5217"
+            "3132:8120",
+            "3132:8121"
           ],
           "marker_node_ids": [
-            "1677:5561"
+            "3132:8265"
           ],
-          "marker_scope": "frame"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-015#1-1",
       "screen_id": "SCR-015",
       "source_label": "1-1",
       "name": "첨삭 개수 제한 안내 모달",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:8127",
-      "description_number_node_id": "3132:8130",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5223",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "3132:8277"
+        "1677:5785"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "1-1",
         "v.3.9": "1-1"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1-1",
-          "description_text_node_id": "1677:5223",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:8127",
+          "description_number_node_id": "3132:8130",
           "scenario_text_node_ids": [],
           "marker_node_ids": [
-            "1677:5785"
+            "3132:8277"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-015#2",
@@ -296,37 +293,36 @@
       "screen_id": "SCR-016",
       "source_label": "4-1",
       "name": "JD 텍스트 에어리어",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:10854",
-      "description_number_node_id": "3132:10857",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5231",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:10853"
+        "1677:5230"
       ],
       "marker_node_ids": [
-        "3132:11123"
+        "1677:5587"
       ],
-      "marker_scope": "page",
+      "marker_scope": "frame",
       "status": "matched",
       "labels": {
         "v.1.16": "4-1",
         "v.3.9": "1"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1",
-          "description_text_node_id": "1677:5231",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:10854",
+          "description_number_node_id": "3132:10857",
           "scenario_text_node_ids": [
-            "1677:5230"
+            "3132:10853"
           ],
           "marker_node_ids": [
-            "1677:5587"
+            "3132:11123"
           ],
-          "marker_scope": "frame"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-016#4-2",
@@ -415,41 +411,40 @@
       "screen_id": "SCR-016",
       "source_label": "5",
       "name": "‘첨삭 시작하기’ 버튼",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:10891",
-      "description_number_node_id": "3132:10894",
+      "source_page": "v.3.9",
+      "description_text_node_id": "2210:1147",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:10886",
-        "3132:10887",
-        "3132:10888",
-        "3132:10889",
-        "3132:10890"
+        "2210:1146"
       ],
       "marker_node_ids": [
-        "3132:11120"
+        "2210:1180"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "5",
         "v.3.9": "2"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "2",
-          "description_text_node_id": "2210:1147",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:10891",
+          "description_number_node_id": "3132:10894",
           "scenario_text_node_ids": [
-            "2210:1146"
+            "3132:10886",
+            "3132:10887",
+            "3132:10888",
+            "3132:10889",
+            "3132:10890"
           ],
           "marker_node_ids": [
-            "2210:1180"
+            "3132:11120"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-016#5-1",
@@ -714,40 +709,39 @@
       "screen_id": "SCR-017",
       "source_label": "5",
       "name": "‘다음으로’ 버튼",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13086",
-      "description_number_node_id": "3132:13089",
+      "source_page": "v.3.9",
+      "description_text_node_id": "2210:1154",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:13082",
-        "3132:13083",
-        "3132:13084",
-        "3132:13085"
+        "2210:1153"
       ],
       "marker_node_ids": [
-        "3132:13555"
+        "2210:1183"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "5",
         "v.3.9": "3"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "3",
-          "description_text_node_id": "2210:1154",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13086",
+          "description_number_node_id": "3132:13089",
           "scenario_text_node_ids": [
-            "2210:1153"
+            "3132:13082",
+            "3132:13083",
+            "3132:13084",
+            "3132:13085"
           ],
           "marker_node_ids": [
-            "2210:1183"
+            "3132:13555"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#5-1",
@@ -854,218 +848,212 @@
       "screen_id": "SCR-017",
       "source_label": "7",
       "name": "‘텍스트 추출하기’ 버튼",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13124",
-      "description_number_node_id": "3132:13127",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5251",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:13122",
-        "3132:13123"
+        "1677:5247",
+        "1677:5248",
+        "1677:5249",
+        "1677:5250"
       ],
       "marker_node_ids": [
-        "3132:13561"
+        "1677:5355"
       ],
-      "marker_scope": "page",
+      "marker_scope": "frame",
       "status": "matched",
       "labels": {
         "v.1.16": "7",
         "v.3.9": "1"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1",
-          "description_text_node_id": "1677:5251",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13124",
+          "description_number_node_id": "3132:13127",
           "scenario_text_node_ids": [
-            "1677:5247",
-            "1677:5248",
-            "1677:5249",
-            "1677:5250"
+            "3132:13122",
+            "3132:13123"
           ],
           "marker_node_ids": [
-            "1677:5355"
+            "3132:13561"
           ],
-          "marker_scope": "frame"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#7-1",
       "screen_id": "SCR-017",
       "source_label": "7-1",
       "name": "텍스트 추출 확인 모달",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13129",
-      "description_number_node_id": "3132:13132",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5256",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "3170:4220"
+        "1677:5788"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "7-1",
         "v.3.9": "1-1"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1-1",
-          "description_text_node_id": "1677:5256",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13129",
+          "description_number_node_id": "3132:13132",
           "scenario_text_node_ids": [],
           "marker_node_ids": [
-            "1677:5788"
+            "3170:4220"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#7-2",
       "screen_id": "SCR-017",
       "source_label": "7-2",
       "name": "텍스트 추출 대기",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3170:4215",
-      "description_number_node_id": "3170:4218",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5261",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "3132:13588"
+        "1677:5791"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "7-2",
         "v.3.9": "1-2"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1-2",
-          "description_text_node_id": "1677:5261",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3170:4215",
+          "description_number_node_id": "3170:4218",
           "scenario_text_node_ids": [],
           "marker_node_ids": [
-            "1677:5791"
+            "3132:13588"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#7-3",
       "screen_id": "SCR-017",
       "source_label": "7-3",
       "name": "텍스트 추출 실패 시",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13134",
-      "description_number_node_id": "3132:13137",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5266",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "3132:13591"
+        "1677:5794"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "7-3",
         "v.3.9": "1-3"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1-3",
-          "description_text_node_id": "1677:5266",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13134",
+          "description_number_node_id": "3132:13137",
           "scenario_text_node_ids": [],
           "marker_node_ids": [
-            "1677:5794"
+            "3132:13591"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#7-4",
       "screen_id": "SCR-017",
       "source_label": "7-4",
       "name": "텍스트 추출 스트리밍",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13139",
-      "description_number_node_id": "3132:13142",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5271",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "3132:13594"
+        "1677:5797"
       ],
-      "marker_scope": "page",
+      "marker_scope": "section",
       "status": "matched",
       "labels": {
         "v.1.16": "7-4",
         "v.3.9": "1-4"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "1-4",
-          "description_text_node_id": "1677:5271",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13139",
+          "description_number_node_id": "3132:13142",
           "scenario_text_node_ids": [],
           "marker_node_ids": [
-            "1677:5797"
+            "3132:13594"
           ],
-          "marker_scope": "section"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#8",
       "screen_id": "SCR-017",
       "source_label": "8",
       "name": "텍스트 정리 블록",
-      "source_page": "v.1.16",
-      "description_text_node_id": "3132:13152",
-      "description_number_node_id": "3132:13155",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5280",
+      "description_number_node_id": null,
       "scenario_text_node_ids": [
-        "3132:13145",
-        "3132:13146",
-        "3132:13147",
-        "3132:13148",
-        "3132:13149",
-        "3132:13150",
-        "3132:13151"
+        "1677:5277",
+        "1677:5278",
+        "1677:5279"
       ],
       "marker_node_ids": [
-        "3132:13564"
+        "1677:5358"
       ],
-      "marker_scope": "page",
+      "marker_scope": "frame",
       "status": "matched",
       "labels": {
         "v.1.16": "8",
         "v.3.9": "2"
       },
-      "revisions": [
+      "description_source": "v.3.9",
+      "previous_versions": [
         {
-          "version": "v.3.9",
-          "label": "2",
-          "description_text_node_id": "1677:5280",
-          "description_number_node_id": null,
+          "version": "v.1.16",
+          "description_text_node_id": "3132:13152",
+          "description_number_node_id": "3132:13155",
           "scenario_text_node_ids": [
-            "1677:5277",
-            "1677:5278",
-            "1677:5279"
+            "3132:13145",
+            "3132:13146",
+            "3132:13147",
+            "3132:13148",
+            "3132:13149",
+            "3132:13150",
+            "3132:13151"
           ],
           "marker_node_ids": [
-            "1677:5358"
+            "3132:13564"
           ],
-          "marker_scope": "frame"
+          "marker_scope": "page"
         }
-      ],
-      "description_source": "v.3.9"
+      ]
     },
     {
       "element_ref": "SCR-017#8-1",
@@ -1540,7 +1528,6 @@
       "labels": {
         "v.1.16": "5"
       },
-      "description_source": "v.1.16",
       "removed_in": "v.3.9",
       "replaced_by": "SCR-032#7"
     },
@@ -1785,6 +1772,5 @@
     "v.1.16",
     "v.1.17",
     "v.3.9"
-  ],
-  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소. replaced_by는 삭제 요소를 대체한 다른 화면의 요소"
+  ]
 }

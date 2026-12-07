@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-002",
   "source_version": "v.3.9",
-  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
   "elements": [
     {
       "element_ref": "SCR-008#0-1",

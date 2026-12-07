@@ -154,6 +154,11 @@ for path in sorted(glob.glob("features/*/manifest.json")):
         if "version_policy" in wf_data:
             err(f"{wf_path}: 삭제된 version_policy 기록")
         wf_version = wf_data.get("version")
+        m = SCREEN_VERSION.fullmatch(sd_fm.get("version") or "")
+        if m:
+            expected = f"UPD-{int(m.group(1)):03d}{m.group(2)}"
+            if sd_fm.get("update_id") != expected:
+                err(f"{sd_path}: update_id {sd_fm.get('update_id')}가 화면설계서 버전 {sd_fm.get('version')}의 업데이트 {expected}와 다름")
         if sd_fm.get("version") != wf_version:
             err(f"{sd_path}: version {sd_fm.get('version')}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
         if "revisions" in wf_data:
@@ -256,6 +261,30 @@ for sd in sorted(glob.glob("features/*/screen-description.md")):
             m = re.fullmatch(re.escape(scr) + r"-v(\d+[A-Z]?\.\d+)\.png", image)
             if m and f"v.{m.group(1)}" not in versions_in_rows:
                 err(f"{sd}: {image} 해당 버전 번호를 쓰는 행이 없음 (삭제 대상)")
+
+for path in glob.glob("features/*/elements.json"):
+    data = load_json(path) or {}
+    for key in ("reference_rule", "label_rule"):
+        if key in data:
+            err(f"{path}: 규칙 설명문 {key}는 AGENTS에만 기록")
+    for item in data.get("elements", []):
+        ref = item.get("element_ref")
+        if "revisions" in item:
+            err(f"{path}: {ref} revisions[] 대신 previous_versions[] 사용")
+        source = item.get("description_source")
+        if item.get("status") != "removed" and source and item.get("source_page") and source != item.get("source_page"):
+            err(f"{path}: {ref} 기본 칸 노드 버전 {item.get('source_page')}와 설명 출처 {source} 불일치")
+        keys = []
+        for prev in item.get("previous_versions", []):
+            pv = prev.get("version")
+            if not version_key(pv):
+                err(f"{path}: {ref} previous_versions 버전 형식 오류 ({pv})")
+                continue
+            if version_key(item.get("source_page")) and version_key(pv) >= version_key(item.get("source_page")):
+                err(f"{path}: {ref} previous_versions {pv}가 기본 칸 버전보다 이전이 아님")
+            keys.append(version_key(pv))
+        if keys != sorted(keys, reverse=True):
+            err(f"{path}: {ref} previous_versions[]는 최신 순으로 기록")
 
 for ref, item in all_elements.items():
     target = item.get("replaced_by")
