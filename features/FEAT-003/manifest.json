@@ -42,14 +42,15 @@
       "sources": [
         {
           "source_url": "https://app.notion.com/p/a2866be5909b837eb36481911d9703b0",
-          "previous_source_url": null,
+          "previous_source_url": "https://app.notion.com/p/41f66be5909b80bcb8d6d1c0b5e51cad",
           "source_page_id": "a2866be5-909b-837e-b364-81911d9703b0",
           "source_title": "에이전트",
           "source_label": "에이전트 요구사항 (v.3)",
           "source_last_edited_at": "2026-11-13T15:21:30.421Z",
           "collected_at": "2026-12-07T13:15:00Z",
           "source_content_sha256": "a023bbf00206d0821df968fb415ed111c74488db8921bfb87567041fd325a4ff",
-          "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
+          "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)",
+          "previous_source_note": "v.3A 명세 원문(Notion 「에이전트 요구사항」, 페이지 41f66be5-909b-80bc-b8d6-d1c0b5e51cad). 현재 본문은 v.3 원문 기준이며 v.3A 원문은 후속 변경에서 복원"
         },
         {
           "source_type": "figjam",
