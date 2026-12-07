@@ -90,6 +90,150 @@
       "type": "feature-spec",
       "feature_id": "FEAT-003",
       "path": "features/FEAT-003/spec.md"
+    },
+    {
+      "document_id": "DOC-016",
+      "type": "feature-spec",
+      "feature_id": "FEAT-004",
+      "path": "features/FEAT-004/spec.md"
+    },
+    {
+      "document_id": "DOC-017",
+      "type": "screen-description",
+      "feature_id": "FEAT-004",
+      "path": "features/FEAT-004/screen-description.md"
+    },
+    {
+      "document_id": "DOC-018",
+      "type": "wireframe",
+      "feature_id": "FEAT-004",
+      "path": "features/FEAT-004/wireframe.json"
+    },
+    {
+      "document_id": "DOC-019",
+      "type": "feature-spec",
+      "feature_id": "FEAT-005",
+      "path": "features/FEAT-005/spec.md"
+    },
+    {
+      "document_id": "DOC-020",
+      "type": "screen-description",
+      "feature_id": "FEAT-005",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "document_id": "DOC-021",
+      "type": "wireframe",
+      "feature_id": "FEAT-005",
+      "path": "features/FEAT-005/wireframe.json"
+    },
+    {
+      "document_id": "DOC-022",
+      "type": "feature-spec",
+      "feature_id": "FEAT-006",
+      "path": "features/FEAT-006/spec.md"
+    },
+    {
+      "document_id": "DOC-023",
+      "type": "screen-description",
+      "feature_id": "FEAT-006",
+      "path": "features/FEAT-006/screen-description.md"
+    },
+    {
+      "document_id": "DOC-024",
+      "type": "wireframe",
+      "feature_id": "FEAT-006",
+      "path": "features/FEAT-006/wireframe.json"
+    },
+    {
+      "document_id": "DOC-025",
+      "type": "feature-spec",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/spec.md"
+    },
+    {
+      "document_id": "DOC-026",
+      "type": "screen-description",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/screen-description.md"
+    },
+    {
+      "document_id": "DOC-027",
+      "type": "wireframe",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/wireframe.json"
+    },
+    {
+      "document_id": "DOC-028",
+      "type": "feature-spec",
+      "feature_id": "FEAT-008",
+      "path": "features/FEAT-008/spec.md"
+    },
+    {
+      "document_id": "DOC-029",
+      "type": "screen-description",
+      "feature_id": "FEAT-008",
+      "path": "features/FEAT-008/screen-description.md"
+    },
+    {
+      "document_id": "DOC-030",
+      "type": "wireframe",
+      "feature_id": "FEAT-008",
+      "path": "features/FEAT-008/wireframe.json"
+    },
+    {
+      "document_id": "DOC-031",
+      "type": "feature-spec",
+      "feature_id": "FEAT-009",
+      "path": "features/FEAT-009/spec.md"
+    },
+    {
+      "document_id": "DOC-032",
+      "type": "screen-description",
+      "feature_id": "FEAT-009",
+      "path": "features/FEAT-009/screen-description.md"
+    },
+    {
+      "document_id": "DOC-033",
+      "type": "wireframe",
+      "feature_id": "FEAT-009",
+      "path": "features/FEAT-009/wireframe.json"
+    },
+    {
+      "document_id": "DOC-034",
+      "type": "feature-spec",
+      "feature_id": "FEAT-010",
+      "path": "features/FEAT-010/spec.md"
+    },
+    {
+      "document_id": "DOC-035",
+      "type": "screen-description",
+      "feature_id": "FEAT-010",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "document_id": "DOC-036",
+      "type": "wireframe",
+      "feature_id": "FEAT-010",
+      "path": "features/FEAT-010/wireframe.json"
+    },
+    {
+      "document_id": "DOC-037",
+      "type": "feature-spec",
+      "feature_id": "FEAT-011",
+      "path": "features/FEAT-011/spec.md"
+    },
+    {
+      "document_id": "DOC-038",
+      "type": "screen-description",
+      "feature_id": "FEAT-011",
+      "path": "features/FEAT-011/screen-description.md"
+    },
+    {
+      "document_id": "DOC-039",
+      "type": "wireframe",
+      "feature_id": "FEAT-011",
+      "path": "features/FEAT-011/wireframe.json"
     }
   ]
 }

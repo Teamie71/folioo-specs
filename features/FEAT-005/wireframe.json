@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-021",
+  "feature_id": "FEAT-005",
+  "version_policy": "legacy",
+  "version": "v.1.17",
+  "source_version": "v.1.17",
+  "figma": {
+    "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+    "file_name": "화면설계서 v.1",
+    "file_version_id": null,
+    "pages": [
+      {
+        "node_id": "3132:4255",
+        "name": "v.1.16 (2026.03.01)",
+        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
+      },
+      {
+        "node_id": "3308:6437",
+        "name": "v.1.17",
+        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "screen_id": "SCR-015",
+      "name": "포트폴리오 첨삭 - 메인",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:8086",
+      "frame_node_id": "3132:8161",
+      "description_node_id": "3132:8117",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-8086",
+      "image_path": "assets/wireframes/SCR-015.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2834
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-016",
+      "name": "포트폴리오 첨삭 - 지원 정보",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:10777",
+      "frame_node_id": "3132:10920",
+      "description_node_id": "3132:10808",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-10777",
+      "image_path": "assets/wireframes/SCR-016.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 6223
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-017",
+      "name": "포트폴리오 첨삭 - 포트폴리오 선택",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:12996",
+      "frame_node_id": "3132:13161",
+      "description_node_id": "3132:13027",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-12996",
+      "image_path": "assets/wireframes/SCR-017.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 9681
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-018",
+      "name": "포트폴리오 첨삭 - 기업 분석",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:9357",
+      "frame_node_id": "3132:9455",
+      "description_node_id": "3132:9388",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-9357",
+      "image_path": "assets/wireframes/SCR-018.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 3876
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-019",
+      "name": "포트폴리오 첨삭 - 첨삭 생성 대기",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:11410",
+      "frame_node_id": "3132:11475",
+      "description_node_id": "3132:11441",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11410",
+      "image_path": "assets/wireframes/SCR-019.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2059
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-020",
+      "name": "포트폴리오 첨삭 - 첨삭 결과",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:10351",
+      "frame_node_id": "3132:10490",
+      "description_node_id": "3132:10382",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-10351",
+      "image_path": "assets/wireframes/SCR-020.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 6226
+      },
+      "auxiliary_nodes": [
+        {
+          "name": "guide-empty",
+          "page_node_id": "3308:6437",
+          "node_id": "3308:6438",
+          "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6438",
+          "image_path": "assets/wireframes/SCR-020-guide-empty.png"
+        }
+      ]
+    }
+  ],
+  "source_notes": [
+    "v.1 화면설계서는 기능 Section 없이 페이지별 「화면 설명 Frame」(프로젝트명·페이지 경로·화면 설명 열 포함)으로 구성. 화면 이미지는 해당 Frame 안 화면 영역을 번호 마킹과 함께 추출",
+    "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용",
+    "v.1.17 페이지는 변경·추가 화면만 포함. v.1.16 페이지 기준에 병합"
+  ]
+}

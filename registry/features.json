@@ -13,7 +13,10 @@
       "title": "경험 정리",
       "status": "active",
       "path": "features/FEAT-002/spec.md",
-      "manifest_path": "features/FEAT-002/manifest.json"
+      "manifest_path": "features/FEAT-002/manifest.json",
+      "replaces": [
+        "FEAT-004"
+      ]
     },
     {
       "feature_id": "FEAT-003",
@@ -21,6 +24,70 @@
       "status": "active",
       "path": "features/FEAT-003/spec.md",
       "manifest_path": "features/FEAT-003/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-004",
+      "title": "경험 정리 (v.1)",
+      "status": "deprecated",
+      "path": "features/FEAT-004/spec.md",
+      "manifest_path": "features/FEAT-004/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": "FEAT-002"
+    },
+    {
+      "feature_id": "FEAT-005",
+      "title": "포트폴리오 첨삭",
+      "status": "active",
+      "path": "features/FEAT-005/spec.md",
+      "manifest_path": "features/FEAT-005/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-006",
+      "title": "인사이트 로그",
+      "status": "deprecated",
+      "path": "features/FEAT-006/spec.md",
+      "manifest_path": "features/FEAT-006/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": null
+    },
+    {
+      "feature_id": "FEAT-007",
+      "title": "이용권",
+      "status": "deprecated",
+      "path": "features/FEAT-007/spec.md",
+      "manifest_path": "features/FEAT-007/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": null
+    },
+    {
+      "feature_id": "FEAT-008",
+      "title": "공통 (v.1)",
+      "status": "deprecated",
+      "path": "features/FEAT-008/spec.md",
+      "manifest_path": "features/FEAT-008/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": null
+    },
+    {
+      "feature_id": "FEAT-009",
+      "title": "랜딩페이지",
+      "status": "active",
+      "path": "features/FEAT-009/spec.md",
+      "manifest_path": "features/FEAT-009/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-010",
+      "title": "계정",
+      "status": "active",
+      "path": "features/FEAT-010/spec.md",
+      "manifest_path": "features/FEAT-010/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-011",
+      "title": "피드백",
+      "status": "active",
+      "path": "features/FEAT-011/spec.md",
+      "manifest_path": "features/FEAT-011/manifest.json"
     }
   ]
 }

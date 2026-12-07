@@ -54,6 +54,160 @@
       "feature_id": "FEAT-002",
       "name": "경험 정리 - 리스트 뷰",
       "path": "features/FEAT-002/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-010",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 메인",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-011",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 설정",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-012",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - AI 대화",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-013",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 포트폴리오 생성 대기",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-014",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 포트폴리오",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-015",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 메인",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-016",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 지원 정보",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-017",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 포트폴리오 선택",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-018",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 기업 분석",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-019",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 첨삭 생성 대기",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-020",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 첨삭 결과",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-021",
+      "feature_id": "FEAT-006",
+      "name": "인사이트 로그 - 메인",
+      "path": "features/FEAT-006/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-022",
+      "feature_id": "FEAT-006",
+      "name": "(이벤트) 인사이트 로그 작성 챌린지",
+      "path": "features/FEAT-006/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-023",
+      "feature_id": "FEAT-007",
+      "name": "이용권 구매",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-024",
+      "feature_id": "FEAT-007",
+      "name": "이용권 거래 내역",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-025",
+      "feature_id": "FEAT-007",
+      "name": "환불 신청",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-026",
+      "feature_id": "FEAT-008",
+      "name": "공통",
+      "path": "features/FEAT-008/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-027",
+      "feature_id": "FEAT-009",
+      "name": "랜딩페이지",
+      "path": "features/FEAT-009/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-028",
+      "feature_id": "FEAT-010",
+      "name": "로그인",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-029",
+      "feature_id": "FEAT-010",
+      "name": "약관",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-030",
+      "feature_id": "FEAT-010",
+      "name": "회원 탈퇴",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-031",
+      "feature_id": "FEAT-011",
+      "name": "피드백",
+      "path": "features/FEAT-011/screen-description.md"
     }
   ]
 }
