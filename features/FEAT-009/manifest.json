@@ -37,7 +37,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "621c9420b34273cf96da39cc14ca5dd0e2223cfc68b5dd20302850c3fd50bd59",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -48,7 +47,6 @@
       "path": "screen-description.md",
       "version": "v.3.9",
       "wireframe_version": "v.3.9",
-      "repository_content_sha256": "3ee018ee833e3bb5ac94be231bdecda175894b734b0423a3daad12dd8c60ba2a",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -129,7 +127,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.3.9",
-      "repository_content_sha256": "ead6aebb304f4693e54a77bc0598fdd028c5f74e1c46324ea8b85f3f5ad96efb",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -210,7 +207,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 16649,
-      "sha256": "3092905bb21afc0b1f483c9c7e110def8dbb9468bf104ab113672a949767b30c",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-027.png → SCR-027-v1.16.png)"
     },
     {
@@ -220,7 +216,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 15993,
-      "sha256": "6ee503f1f5575a2b0bb18e39605657aafbf1e147b5760cb68732b1bc72ac14ac",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5800 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2060, y 60–16053)을 화면요소 번호 마킹과 함께 추출"
     }
   ]

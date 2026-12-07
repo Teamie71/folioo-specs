@@ -30,7 +30,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "a842997d135de38139744c4d06be7fac544c85c86cf3f171f0fdb6499488931b",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -41,7 +40,6 @@
       "path": "screen-description.md",
       "version": "v.1.17",
       "wireframe_version": "v.1.17",
-      "repository_content_sha256": "0d94496c693aeb9a9af8eae5f8e7b0d1a9a5671d23eb94ecd507e663b8e3aa4d",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -74,7 +72,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.1.17",
-      "repository_content_sha256": "74bc275d33c2fb2e72a59d00233edc7d0488bb71e9d22ffa183ad70172608b91",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -112,7 +109,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 4598,
-      "sha256": "5c3bcc2c64b2157e9e0e60c68f46fc06782d2436db97969df81647af6acce82c",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -122,7 +118,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2023,
       "height": 120,
-      "sha256": "cd4c5e2e065f59e295efe9cf0a53ed6dba49ec6e096f195e71fb6c823b6c966d",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. v.1.17 후기 요청 배너 Frame과 페이지 위 번호 마킹 노드 3346:146을 원문 좌표대로 합성"
     }
   ]

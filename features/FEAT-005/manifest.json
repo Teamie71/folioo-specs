@@ -37,7 +37,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "20bd87747927f01d9a37c162702ee7c8cf992e8317e80de2146d05525b0b3905",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -85,7 +84,6 @@
       "path": "screen-description.md",
       "version": "v.3.9",
       "wireframe_version": "v.3.9",
-      "repository_content_sha256": "576b2456b07dae58ee823092ce1878d7cde9fe541c8cb4a1998fb9780ea6da3a",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -173,7 +171,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.3.9",
-      "repository_content_sha256": "e51252f23cbfd7b0d24c46c4235c8e8c138eb78cf640dac12ec0b79ff6ae6de2",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -261,7 +258,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2834,
-      "sha256": "5ebd325a41e797526092ec4c00ab219d6fedcfce8b878a3e7819a18e58dbc880",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-015.png → SCR-015-v1.16.png)"
     },
     {
@@ -271,7 +267,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 6223,
-      "sha256": "e7652b57c4cdbfc8919ecc2817932d446370513e82bc1eedbf8385bda100c6ff",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-016.png → SCR-016-v1.16.png)"
     },
     {
@@ -281,7 +276,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 9681,
-      "sha256": "49439265dcb10a945b3c2198fc4a95408e4045b6cf90d4270b20ade025c8ccf6",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-017.png → SCR-017-v1.16.png)"
     },
     {
@@ -291,7 +285,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 3876,
-      "sha256": "762b74e692c1747c6a9b458e0a6f7d4aa599442605674fb341ab918f1723ded0",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-018.png → SCR-018-v1.16.png)"
     },
     {
@@ -301,7 +294,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2059,
-      "sha256": "7f74951cf6261999c3807b41c4e8203fd2ab4da097b2f6721f10fc2cb98007df",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-019.png → SCR-019-v1.16.png)"
     },
     {
@@ -311,7 +303,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 6226,
-      "sha256": "a9ab0636349becebf74938732022b8bcb327830cfa9916b351839d00bb6b16d7",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-020.png → SCR-020-v1.16.png)"
     },
     {
@@ -321,7 +312,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 1920,
       "height": 1852,
-      "sha256": "605d11e0d927c81cbbbedf674ec44b88dd5fc885f28b2aaa8914d9ccdf5a49be",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. v.1.17 Frame과 내부 화면요소 번호 마킹(11) 포함"
     },
     {
@@ -331,7 +321,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 3394,
-      "sha256": "6b5c19e5fccce011b6e47fc9d18ddd07165bc47cdeef270e81b01dae7022fb6a",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2060, y 396–3790)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -341,7 +330,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 1498,
-      "sha256": "19f591214182828e0bb49129b59c3d2db16e0c3a44352b0c61831d667f517082",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 2827–4827, y 396–1894)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -351,7 +339,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 6468,
-      "sha256": "1cfea42af1023584987edffa1f5bd6e71d2750f1612e66132a62cf1f88237a14",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 5594–7594, y 396–6864)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -361,7 +348,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 3927,
-      "sha256": "f0a7d2c9222b5cd442140e744dce291ee7bea4ec513281fd04857a145211a59b",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 8361–10361, y 396–4323)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -371,7 +357,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 2546,
-      "sha256": "523a5f9019a014f81c18616d7ed13f4897ccf81fc5af5001c32e691873c216d3",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 10481–12481, y 396–2942)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -381,7 +366,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 5435,
-      "sha256": "57fb331350693e58f53662fde38642a51fb28c46461fa9a0b74ba5868374cbc4",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5205 전체를 렌더한 뒤 화면 영역(Section 기준 x 12601–14601, y 396–5831)을 화면요소 번호 마킹과 함께 추출"
     }
   ]
