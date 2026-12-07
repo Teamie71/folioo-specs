@@ -30,7 +30,7 @@ PRD는 목적·범위, IA는 구조, 공통 정책은 적용 원칙의 기준. �
 | 업데이트별 계획 | `updates/<UPD-ID>/` | PRD·IA, 적용 기능·계승 출처·개별 변경과 PR 연결 |
 | 기능별 상세 | `features/<FEAT-ID>/` | 기능명세·화면 설명·Figma 와이어프레임 연결·기능 전용 정책 |
 | 공통 정책 | `policies/` | 여러 기능에 공통으로 적용되는 정책 |
-| 결정 근거 | `decisions/` | Notion 의사결정 기록과 관련 기능·화면·문서 연결 |
+| 결정 근거 | `decisions/<FEAT-ID>.md` | 기능 ID 하나당 문서 하나에 해당 기능의 결정 내용과 근거 누적. 업데이트 문서와는 연결하지 않음 |
 | 문서 색인 | `registry/` | 업데이트·기능·화면·문서 ID와 실제 파일 위치 |
 
 ```mermaid
@@ -96,8 +96,8 @@ folioo-specs/
 │                   └── overview.png  # 여러 Section을 사용하는 기능의 전체 이미지
 ├── policies/                           # 공통 정책
 │   └── <policy-name>.md
-├── decisions/                          # 결정 내용과 근거
-│   └── <DEC-ID>.md
+├── decisions/                          # 기능별 결정 내용과 근거
+│   └── <FEAT-ID>.md
 ├── registry/                           # ID와 파일 위치 색인
 │   ├── updates.json                    # 업데이트와 문서 위치
 │   ├── documents.json                  # 문서 ID와 위치
@@ -149,6 +149,6 @@ folioo-specs/
 | 경로 | 내용 |
 | --- | --- |
 | `policies/<policy-name>.md` | 여러 기능이 함께 참조하는 공통 정책 |
-| `decisions/<DEC-ID>.md` | 결정 내용·이유·근거 자료·적용 대상·대체 관계 |
+| `decisions/<FEAT-ID>.md` | 해당 기능의 결정별 내용·이유·근거 자료·적용 대상·대안·결정일·대체 관계 |
 
 </details>
