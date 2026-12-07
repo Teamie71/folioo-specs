@@ -12,7 +12,7 @@ wireframe_version: "v.1.17"
 
 # 공통 (v.1) 화면 설명
 
-> **폐기** · v.3([UPD-003](../../updates/UPD-003/PRD.md))에서 v.3 공통으로 대체. 대체 대상: [Figma 화면설계서 v.3 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) (레포 미등록). 본문은 v.1 레거시 기준으로 유지
+> **폐기** · v.3([UPD-003](../../updates/UPD-003/PRD.md))에서 v.3 공통으로 대체. 대체 기능: [FEAT-012 공통 (v.3)](../FEAT-012/spec.md). 본문은 v.1 레거시 기준으로 유지
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)

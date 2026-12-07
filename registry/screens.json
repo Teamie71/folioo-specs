@@ -208,6 +208,12 @@
       "feature_id": "FEAT-011",
       "name": "피드백",
       "path": "features/FEAT-011/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-032",
+      "feature_id": "FEAT-012",
+      "name": "공통",
+      "path": "features/FEAT-012/screen-description.md"
     }
   ]
 }

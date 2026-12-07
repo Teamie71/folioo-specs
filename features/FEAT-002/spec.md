@@ -14,7 +14,7 @@ revision_status: source-synced
 - 기능: FEAT-002 경험 정리
 - 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md) — 1.1 기존 경험 정리 문제, 2.1 경험 정리 개편, 2.2 타깃·페르소나, 3.1 단계별 릴리즈
 - IA: [v.3 IA](../../updates/UPD-003/IA.md) — 경험 정리의 맵 뷰·리스트 뷰
-- 공통 화면: [Figma 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) — 네비게이션·모달·툴팁
+- 공통 화면: [FEAT-012 공통 (v.3)](../FEAT-012/spec.md) — 네비게이션·모달·툴팁 · [Figma 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)
 - 기능 정책: [블록 기본 데이터·템플릿·placeholder](policies/block-templates.md)
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)

@@ -88,6 +88,15 @@
         "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
+    },
+    {
+      "feature_id": "FEAT-012",
+      "change_type": "유지",
+      "inherited_from": {
+        "update_id": "UPD-003",
+        "ref": null
+      },
+      "changes": []
     }
   ],
   "assets": []

@@ -110,6 +110,19 @@
               "version_after": "v.3.9"
             }
           ]
+        },
+        {
+          "summary": "로그인 안내 모달 (공통 5) 참조를 레포에 등록한 v.3 공통(FEAT-012)으로 연결",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-003",
+              "path": "features/FEAT-001/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
+            }
+          ]
         }
       ]
     },
@@ -146,6 +159,25 @@
               "path": "features/FEAT-002/policies/block-templates.md",
               "version_before": null,
               "version_after": null
+            }
+          ]
+        },
+        {
+          "summary": "공통 화면 참조를 레포에 등록한 v.3 공통(FEAT-012)으로 연결",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-008",
+              "path": "features/FEAT-002/spec.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-009",
+              "path": "features/FEAT-002/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
             }
           ]
         }
@@ -297,6 +329,25 @@
               "version_after": "v.1.17"
             }
           ]
+        },
+        {
+          "summary": "폐기 표시의 대체 대상을 레포에 등록한 FEAT-012 공통 (v.3)으로 연결",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-028",
+              "path": "features/FEAT-008/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-029",
+              "path": "features/FEAT-008/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            }
+          ]
         }
       ]
     },
@@ -326,6 +377,38 @@
         "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
+    },
+    {
+      "feature_id": "FEAT-012",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.3 공통 레거시 최초 등록. Figma 화면설계서 v.3.9 공통 Section 반영, 확정 정정 사항의 원문 동기화, FEAT-008 대체 관계 연결",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-040",
+              "path": "features/FEAT-012/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-041",
+              "path": "features/FEAT-012/screen-description.md",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-042",
+              "path": "features/FEAT-012/wireframe.json",
+              "version_before": null,
+              "version_after": "v.3.9"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

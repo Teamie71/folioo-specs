@@ -1,0 +1,33 @@
+---
+document_id: DOC-040
+document_type: feature-spec
+feature_id: FEAT-012
+update_id: UPD-003
+version_policy: legacy
+version: null
+source_version: null
+---
+
+# 공통 (v.3) 기능명세
+
+- 기능: FEAT-012 공통 (v.3)
+- 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md)
+- IA: [v.3 IA](../../updates/UPD-003/IA.md) — 전 메뉴 공통 영역(네비게이션·프로필·피드백)
+- 대체 관계: [FEAT-008 공통 (v.1)](../FEAT-008/spec.md)을 대체
+- 화면 설명: [screen-description.md](screen-description.md)
+- 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
+- 원문: [Figma 화면설계서 v.3 · 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)
+- 원문 수집 정보: [manifest.json](manifest.json)
+
+## 1. 기능 개요
+
+- 목적
+  - 서비스 전 화면에 공통으로 적용하는 인터랙션(드롭다운·모달·툴팁·카드 페이징)과 공통 영역 정의
+  - 사이드바 네비게이션·랜딩페이지 네비게이션, 피드백 요청 배너·피드백 플로팅 버튼, 프로필 모달, 로그아웃·로그인 안내 모달, 안내 툴팁, 공통 오류 페이지, Footer
+- 상세 범위: SCR-032 공통
+- 선택 원문: Figma 화면설계서 v.3 v.3.9
+- 다른 기능의 화면 설명에서 「(공통 N)」은 이 문서 SCR-032의 N번 요소
+
+## 2. 상세 기획
+
+- 별도 요구사항 원문 없음. 화면별 동작은 [화면 설명](screen-description.md) 기준
