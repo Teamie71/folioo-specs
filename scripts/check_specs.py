@@ -42,7 +42,15 @@ def front_matter(path):
     return {k: v.strip().strip('"') for k, v in re.findall(r"^(\w+):\s*(.*)$", block, re.M)}
 
 
-SCREEN_VERSION = re.compile(r"v\.\d+[A-Z]?\.\d+")
+SCREEN_VERSION = re.compile(r"v\.(\d+)([A-Z]?)\.(\d+)")
+
+
+def version_key(value):
+    """업데이트 순서(숫자 → 접미사 없음·A·B …) 다음 순번 순으로 비교할 키."""
+    m = SCREEN_VERSION.fullmatch(value or "")
+    if not m:
+        return None
+    return (int(m.group(1)), m.group(2), int(m.group(3)))
 
 
 def is_commit(ref):
@@ -148,6 +156,33 @@ for path in sorted(glob.glob("features/*/manifest.json")):
         wf_version = wf_data.get("version")
         if sd_fm.get("version") != wf_version:
             err(f"{sd_path}: version {sd_fm.get('version')}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
+        if "revisions" in wf_data:
+            err(f"{wf_path}: revisions[] 대신 previous_versions[] 사용")
+        prev_keys = []
+        for prev in wf_data.get("previous_versions", []):
+            pv = prev.get("version")
+            if not version_key(pv):
+                err(f"{wf_path}: previous_versions 버전 형식 오류 ({pv})")
+                continue
+            if version_key(wf_version) and version_key(pv) >= version_key(wf_version):
+                err(f"{wf_path}: previous_versions {pv}가 현재 버전 {wf_version}보다 이전이 아님")
+            prev_keys.append(version_key(pv))
+        if prev_keys != sorted(prev_keys, reverse=True):
+            err(f"{wf_path}: previous_versions[]는 최신 순으로 기록")
+        screen_sets = [wf_data.get("screens", [])] + [prev.get("screens", []) for prev in wf_data.get("previous_versions", [])]
+        for screens in screen_sets:
+            for screen in screens:
+                paths = [screen.get("image_path")] + [a.get("image_path") for a in screen.get("auxiliary_nodes", [])]
+                for img in filter(None, paths):
+                    if not os.path.exists(os.path.join(base, img)):
+                        err(f"{wf_path}: 이미지 경로 없음 ({img})")
+        if wf_data.get("section_image_path") and not os.path.exists(os.path.join(base, wf_data["section_image_path"])):
+            err(f"{wf_path}: Section 이미지 경로 없음 ({wf_data['section_image_path']})")
+        el_path = os.path.join(base, "elements.json")
+        if os.path.exists(el_path):
+            el_version = (load_json(el_path) or {}).get("source_version")
+            if el_version and el_version != wf_version:
+                err(f"{el_path}: source_version {el_version}와 wireframe.json version {wf_version} 불일치")
         for key in ("source_version", "wireframe_version"):
             if key in sd_fm:
                 err(f"{sd_path}: 화면설계서 버전을 {key}로 반복 기록 (version 하나만 사용)")
@@ -188,6 +223,7 @@ for sd in sorted(glob.glob("features/*/screen-description.md")):
     base = os.path.dirname(sd)
     text = open(sd, encoding="utf-8").read()
     has_elements = os.path.exists(os.path.join(base, "elements.json"))
+    current = (load_json(os.path.join(base, "wireframe.json")) or {}).get("version") if os.path.exists(os.path.join(base, "wireframe.json")) else None
     images = set(os.listdir(os.path.join(base, "assets", "wireframes"))) if os.path.isdir(os.path.join(base, "assets", "wireframes")) else set()
     for section in re.split(r"\n(?=## SCR-)", text)[1:]:
         scr = section[3:10]
@@ -197,7 +233,7 @@ for sd in sorted(glob.glob("features/*/screen-description.md")):
             cells = [c.strip() for c in row.split("|")]
             if len(cells) == 4 and re.fullmatch(r"[\d]+(?:-\d+)*", cells[1]):
                 label, key = cells[0], cells[1]
-                m = re.match(r"(v\.[\d.]+) ", label)
+                m = re.match(r"(v\.\d+[A-Z]?\.\d+) ", label)
                 if m:
                     versions_in_rows.add(m.group(1))
                 ref = f"{scr}#{key}"
@@ -213,8 +249,11 @@ for sd in sorted(glob.glob("features/*/screen-description.md")):
                 item = all_elements.get(ref)
                 if not item or item.get("status") != "removed" or not item.get("removed_in"):
                     err(f"{sd}: {ref} 삭제 표와 elements.json 상태 불일치")
+        for ver in versions_in_rows:
+            if current and version_key(ver) and version_key(current) and version_key(ver) >= version_key(current):
+                err(f"{sd}: {scr} 번호 열의 이전 버전 표기 {ver}가 현재 버전 {current}보다 이전이 아님")
         for image in images:
-            m = re.fullmatch(re.escape(scr) + r"-v([\d.]+)\.png", image)
+            m = re.fullmatch(re.escape(scr) + r"-v(\d+[A-Z]?\.\d+)\.png", image)
             if m and f"v.{m.group(1)}" not in versions_in_rows:
                 err(f"{sd}: {image} 해당 버전 번호를 쓰는 행이 없음 (삭제 대상)")
 
