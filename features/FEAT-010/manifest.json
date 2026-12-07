@@ -25,7 +25,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "30539246b519ae9ec2e86c5d422089a642c764e22d3a84ec953e7620abbaaaf9",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -36,7 +35,6 @@
       "path": "screen-description.md",
       "version": "v.1.16",
       "wireframe_version": "v.1.16",
-      "repository_content_sha256": "9e4ddb5649451492eddab9cd533325a364be4bbecfefa09cacdc1e69f8faf03f",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -69,7 +67,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.1.16",
-      "repository_content_sha256": "fc6146c3e9d5657ec5a87564040646474b361e2972d7eb0d9c2c674ecab9f805",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -107,7 +104,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 1244,
-      "sha256": "9908d0baa6f8636e80a03fa8a83be1a05f7da414c6c58b94af2f6354c6a19162",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -117,7 +113,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 1224,
-      "sha256": "a8018b5d1e53c37c2bf181aad8160cc25c689acb9877a27e41f2d2e58e41c145",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -127,7 +122,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 5657,
-      "sha256": "257a0422b1442632117858a37ebb2cd4ab90de718d8e9da3a1afaefbd2c6444b",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     }
   ]

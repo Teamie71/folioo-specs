@@ -16,7 +16,7 @@
 - 기능 진입점은 `spec.md`. 상단에 원문에서 확인한 기능 목적·상위 PRD·IA·정책·관련 화면과 문서 링크 배치. 같은 기획 요약을 별도 파일에 중복 작성하지 않음.
 - README에는 레포 목적·구조·파일 역할·탐색 방법 작성. 하위 파일까지 포함한 전체 트리는 `text` 코드 블록으로 표현하며 문서 수집 현황표나 작업 메모 추가 금지.
 - README의 「기획 문서 읽는 순서」 위에는 링크 배치 금지. PRD·IA·기능 문서의 바로가기 링크도 추가하지 않음.
-- `manifest.json`에는 현재·이전 원문 URL, 수집 시점·내용 해시·마지막 변경 업데이트·관련 파일 위치 기록. `registry/`에는 업데이트·기능·화면·문서의 ID와 실제 위치 기록. 원문 계보·Figma 연결 전체를 색인에 중복 저장하지 않음.
+- `manifest.json`에는 현재·이전 원문 URL, 수집 시점·원문 내용 해시(`source_content_sha256`)·마지막 변경 업데이트·관련 파일 위치 기록. `registry/`에는 업데이트·기능·화면·문서의 ID와 실제 위치 기록. 원문 계보·Figma 연결 전체를 색인에 중복 저장하지 않음. 레포 파일 내용은 git으로 관리하므로 레포 문서·이미지의 별도 해시 기록 금지.
 - 버전은 문서·메타데이터에 기록하고 파일명에 붙여 복제하지 않음.
 
 ## 업데이트·기능·상위 기획 연결
@@ -27,13 +27,13 @@
 | 기록 위치 | 연결 항목 |
 | --- | --- |
 | 업데이트 `manifest.json`의 `features[]` | `feature_id`·`change_type`·`inherited_from`·`changes[]`. 변경 유형은 신규·유지·일부 수정·전면 개편·폐기. 계승 출처는 해당 기능을 이어받은 당시의 `update_id`·커밋 `ref`, 신규 또는 출발점 미확인은 `null` |
-| `features[].changes[]` | `summary`·`pull_request`·`base_commit`·`documents[]`. 문서별 `document_id`·`path`·`version_before`·`version_after` 기록. 버전 미기록과 신규 문서의 이전 버전은 `null` |
+| `features[].changes[]` | `summary`·`pull_request`·`documents[]`. 문서별 `document_id`·`path`·`version_before`·`version_after` 기록. 버전 미기록과 신규 문서의 이전 버전은 `null` |
 | 기능 `manifest.json`의 `documents[]`·`planning_refs[]` | `documents[]`에 현재 문서의 `document_id`·`path`·관리 `version`과 원문 정보 유지. `planning_refs[]`에 상위 문서의 `document_id`·`path` 연결. 업데이트 문서는 해당 `update_id`도 기록. 상위 기획은 해당 경로의 main 최신본 적용 |
 
 - `features[]`는 해당 업데이트에서 적용되는 확인된 기능 목록. 변경 없는 기능도 유지·계승 관계로 포함하고 `changes: []` 사용. 알 수 없는 기존 기능을 만들거나 목록 누락만으로 폐기 판단 금지.
-- 한 기능의 서로 다른 PR 변경은 `changes[]`에 각각 기록. 같은 열린 PR을 갱신할 때는 해당 기록을 갱신하고 중복 추가하지 않음. `base_commit`과 변경 전 버전은 해당 PR 시작 기준으로 유지하고 변경 후 버전·요약은 최신 변경안에 맞춰 갱신.
-- 신규 PR의 `pull_request`는 번호가 생기기 전 `null` 허용. PR 생성 후 실제 번호로 보완. 해당 PR이 병합되면 수정된 각 문서의 최신본을 현재 확정 기획으로 사용.
-- 위 기능·변경·상위 참조의 `path`는 레포 루트 기준, 원문 관리용 `documents[].path`는 각 manifest 위치 기준으로 구분. 과거 기준을 기록하는 `ref`·`base_commit`은 실제 확인한 커밋 SHA 사용. 미확인 버전·미래 커밋 추정 금지.
+- 한 기능의 서로 다른 PR 변경은 `changes[]`에 각각 기록. 같은 열린 PR을 갱신할 때는 해당 기록을 갱신하고 중복 추가하지 않음. 변경 전 버전은 해당 PR 시작 기준으로 유지하고 변경 후 버전·요약은 최신 변경안에 맞춰 갱신.
+- 신규 PR의 `pull_request`는 번호가 생기기 전 `null` 허용. PR 생성 직후 같은 PR에서 실제 번호로 보완. 해당 PR이 병합되면 수정된 각 문서의 최신본을 현재 확정 기획으로 사용.
+- 위 기능·변경·상위 참조의 `path`는 레포 루트 기준, 원문 관리용 `documents[].path`는 각 manifest 위치 기준으로 구분. 과거 기준을 기록하는 `ref`는 실제 확인한 커밋 SHA 사용. 미확인 버전·미래 커밋 추정 금지.
 - 이전 내용은 문서 ID·경로와 변경 PR을 따라 실제 병합 커밋의 파일로 조회. 변경 PR의 병합 여부·커밋을 확인하고 미병합 변경이나 현재 파일을 과거 승인 내용으로 취급하지 않음. 변경 요약에는 해당 PR의 차이만 기록하며 기획 본문·별도 변경 목록을 중복 작성하지 않음.
 - 기능명세 상단에 기능이 처음 적용된 업데이트를 `도입: v.N`으로 표기. 도입 이후 업데이트에서 추가·변경된 정책·요구사항 항목 앞에 해당 업데이트 배지(예: `` `v.3` ``) 표기하고 다시 변경되면 최신 업데이트로 교체. 도입 업데이트의 항목은 배지 없음. 화면 설명은 번호 열의 원문 버전 표기로 구분.
 - 삭제된 항목은 본문에서 제거하고 해당 `changes[]` 요약에 삭제 명시. 이전 내용은 해당 PR로 조회하며 버전 이력 표 등 별도 변경 목록 작성 금지.
@@ -67,8 +67,8 @@
 - 예외: 여러 원문 버전이 반영된 화면은 `<SCR-ID>.png`에 최신 원문 화면을 두고, 최신 이미지에 번호가 없는 유지 요소의 이전 원문 번호 이미지를 `<SCR-ID>-v<원문 버전>.png`(예: `SCR-017-v1.16.png`)로 보관. 해당 버전 번호를 쓰는 행이 화면 설명에 남아 있는 동안만 보관하고, 남지 않으면 파일과 `assets[]` 기록을 삭제. 이전 이미지는 git 이력, 원문 위치는 `wireframe.json`의 Figma node 연결로 조회.
 - 화면 이미지에는 화면요소 번호 마킹 포함. Frame 밖 마킹은 Section 렌더에서 해당 화면 영역을 잘라 포함하고 수집 정보에 추출 방식 기록.
 - IA 전체 이미지는 `updates/<UPD-ID>/assets/ia.png` 사용. `IA.md`에 이미지와 Figma 원문 링크 제공, 업데이트 `manifest.json`의 `assets[]`에 화면 이미지와 같은 수집 정보 기록.
-- PRD 본문 첨부 이미지는 `updates/<UPD-ID>/assets/prd/<image-name>.png` 사용. 기능 ID와 연결하지 않고 해당 PRD의 문서 ID로 업데이트 `manifest.json`의 `assets[]`에 출처·크기·해시 기록. 기능에 속한 이미지는 `features/<FEAT-ID>/assets/`에 배치.
-- `wireframe.json`의 `screens[].image_path`·`auxiliary_nodes[].image_path`·`section_image_path`에 기능 폴더 기준 상대 경로 기록. `manifest.json`의 `assets[]`에 `path`·`source_url`·`source_node_id`·`captured_at`·`width`·`height`·`sha256` 기록.
+- PRD 본문 첨부 이미지는 `updates/<UPD-ID>/assets/prd/<image-name>.png` 사용. 기능 ID와 연결하지 않고 해당 PRD의 문서 ID로 업데이트 `manifest.json`의 `assets[]`에 출처·크기 기록. 기능에 속한 이미지는 `features/<FEAT-ID>/assets/`에 배치.
+- `wireframe.json`의 `screens[].image_path`·`auxiliary_nodes[].image_path`·`section_image_path`에 기능 폴더 기준 상대 경로 기록. `manifest.json`의 `assets[]`에 `path`·`source_url`·`source_node_id`·`captured_at`·`width`·`height` 기록.
 - 이미지 파일·연결 경로·수집 정보는 같은 커밋에 반영하고 화면 설명에서 해당 화면 이미지와 Figma 원문 링크 제공.
 - 변경된 화면 이미지만 갱신하고 과거 모습은 해당 문서의 변경 PR·병합 커밋으로 조회. 화면 설명만 수정하면 화면별 PNG 유지. Section 전체 이미지는 배치·주석 변경도 반영.
 

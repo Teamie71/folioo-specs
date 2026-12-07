@@ -37,7 +37,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "1b0697950c27d9fa5e9314b181bc21acd3e133f1c25c5f0f4d1f68a4f957e32a",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -48,7 +47,6 @@
       "path": "screen-description.md",
       "version": "v.3.9",
       "wireframe_version": "v.3.9",
-      "repository_content_sha256": "3a86801f4c28c8ec94be79d5eff8407a9f149b9f61d68f04158ce3116f2af5e6",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -133,7 +131,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.3.9",
-      "repository_content_sha256": "9c551475d9b43add34391c4902b517d3141b6399fe4ba6dd10aa4231da287292",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
@@ -218,7 +215,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 1960,
       "height": 2698,
-      "sha256": "bfb1a4aad33c6dfa63ecfe7bcf2e02f8fe6755704084cf1fdee03b65c264d9b9",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. v.1.17 피드백 Frame, 보상 지급 안내·피드백 제출 완료 모달(3423:3205·3423:3234)과 페이지 위 번호 마킹(3423:3224·3423:3230)을 원문 좌표대로 합성. v.3.9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-031.png → SCR-031-v1.17.png)"
     },
     {
@@ -228,7 +224,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2000,
       "height": 2940,
-      "sha256": "661f103ed36f7aae4ea929a5eb7f16c8b10e9ebf521d9381be1982650aeb1519",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:5059 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2060, y 60–3000)을 화면요소 번호 마킹과 함께 추출"
     }
   ]

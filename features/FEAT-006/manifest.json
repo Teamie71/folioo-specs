@@ -30,7 +30,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "8aa876bb225ba876142749ffa95a2e30241ca2be792586006b6735b37d018c5a",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -41,7 +40,6 @@
       "path": "screen-description.md",
       "version": "v.1.16",
       "wireframe_version": "v.1.16",
-      "repository_content_sha256": "6970aaa8b1b9b1ab80fd6e293dab3805dd24dedd7e421db67ba405fe263002c6",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -73,7 +71,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.1.16",
-      "repository_content_sha256": "34074c5941f841e4b6ab539fc59fa34bcc257c33adb1b87c77fa21da832d7cfd",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -110,7 +107,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 10092,
-      "sha256": "40daa7fb12009a08781635d01459a450f6aba1183e77de2e4546cae8f3e3b666",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -120,7 +116,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 1640,
-      "sha256": "16295f961b00fb0db86a06125a88581113ccff593dff9a12ecf79b77fc6a3142",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     }
   ]

@@ -36,7 +36,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "7af639cc8bb8930f15e0e2c5e1a437e85d72213bef4ed97d9aaa9e2b45ed1f2f",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -74,7 +73,6 @@
       "path": "screen-description.md",
       "version": "v.3.9",
       "wireframe_version": "v.3.9",
-      "repository_content_sha256": "c2a1f2b41b4e2dab88cd88be607ae52f91d39544f320b3542f3034e49c0aae7e",
       "previous_source_url": null,
       "source_change_note": "2026-12-07 원문 정정: 2-3 파일 업로드 아이콘의 토스트 참조를 2-3-3·2-3-4로 정정",
       "source_type": "figma",
@@ -104,7 +102,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.3.9",
-      "repository_content_sha256": "020551c918602e27338d971bf541411574a6dc5584fb3eb66aae2b0a80603919",
       "previous_source_url": null,
       "source_type": "figma",
       "source_version": "v.3.9",
@@ -138,7 +135,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 2100,
       "height": 2537,
-      "sha256": "17114007ae563f0f67b8c11edbc018872600e0760919ba34326132a8d0e86934",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:6200 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2160, y 10–2547)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -148,7 +144,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 1278,
       "height": 1190,
-      "sha256": "355049c21ec94c611bffbae80edcc7ac664bfa82688d678098cdbf5c41e6ed92",
       "capture_note": "Figma get_screenshot 1x로 Section 1677:6566 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–1338, y 50–1240)을 화면요소 번호 마킹과 함께 추출"
     },
     {
@@ -158,7 +153,6 @@
       "captured_at": "2026-12-07T13:15:00Z",
       "width": 4646,
       "height": 1540,
-      "sha256": "d64585704b13c302a06df703410cccf8e5d19778643985ca085388155aa993ae",
       "capture_note": "Figma get_screenshot 1x로 FigJam 페이지 0:1 전체 렌더"
     }
   ]

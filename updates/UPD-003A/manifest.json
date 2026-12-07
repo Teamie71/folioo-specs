@@ -10,8 +10,7 @@
       "source_url": null,
       "previous_source_url": null,
       "source_note": "레포 직접 작성. 별도 원문 없음",
-      "version": null,
-      "repository_content_sha256": "e8126f22e20cb2614d3c5945b49f760451c00e7b4dc828168488ea38654797e1"
+      "version": null
     }
   ],
   "features": [
@@ -44,7 +43,6 @@
         {
           "summary": "경험정리 에이전트 요구사항 최초 등록",
           "pull_request": 12,
-          "base_commit": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5",
           "documents": [
             {
               "document_id": "DOC-013",
@@ -57,7 +55,6 @@
         {
           "summary": "v.3 경험정리 에이전트(UPD-003) 레거시 등록에 따라 v.3A를 v.3 에이전트의 전면 개편으로 연결. 계승 커밋은 병합 후 기록하고 v.3A 명세는 후속 변경에서 복원",
           "pull_request": 20,
-          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
               "document_id": "DOC-013",

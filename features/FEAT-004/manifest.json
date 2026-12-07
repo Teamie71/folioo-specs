@@ -30,7 +30,6 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "10292876c9b9c5ccdd20b0625236d7a0fef144ae9328749f794e222ca1b52fd1",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -56,7 +55,6 @@
       "path": "screen-description.md",
       "version": "v.1.16",
       "wireframe_version": "v.1.16",
-      "repository_content_sha256": "20c8443ffa98e843a19b4cd85325fa0165b9756578a2586bbcaa078982201b28",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -91,7 +89,6 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.1.16",
-      "repository_content_sha256": "7815969be558cad193770bc0dd68e7c9b3c89a7a4028d1a7d20e9bf3068645e3",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -131,7 +128,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2834,
-      "sha256": "7ffc58186afecf12d9d33a68200d38ec1b4b28d514393a1a049c45bc46d42764",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -141,7 +137,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2668,
-      "sha256": "67f2d2d20a38c45137f14ad0f2ea434b9719c587a917ef2ff30021ba741909c4",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -151,7 +146,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 9481,
-      "sha256": "5b3e25923fd8fe83657541b838e5577dde5fc9d3daad732deffa03c942469587",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -161,7 +155,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2142,
-      "sha256": "7f896fccc94c579e56946549cfe77aeda09dbd2eb4bdfc8d4ab9d84da267086d",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     },
     {
@@ -171,7 +164,6 @@
       "captured_at": "2026-12-07T10:20:00Z",
       "width": 2114,
       "height": 2963,
-      "sha256": "3233fe05fb364c0cadade18004ce2a075a1b6aee4d0cfdd36e76a01ffb3b539c",
       "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
     }
   ]
