@@ -12,10 +12,12 @@
       "source_page_id": "04a66be5-909b-83dc-bdc2-0121449d4705",
       "source_title": "🏄 v.3 PRD",
       "source_version": "v.3",
-      "source_last_edited_at": "2026-11-20T20:26:57.935Z",
-      "collected_at": "2026-11-20T20:26:57.935Z",
-      "source_content_sha256": "256aa4b31ead5ca4335b7d492b3979500b320f2d80045c957e0c6e720df0b4ad",
-      "repository_content_sha256": "c1d5f1a319329e7e596a71b0eb024c066ad5f81bd5029c0e16d5b3aeef5714c8"
+      "source_last_edited_at": "2026-12-07T06:55:23.073Z",
+      "collected_at": "2026-12-07T06:57:00Z",
+      "source_content_sha256": "3aa5e7075d0c92a4bf2365afbacbaf770091ed657fbf32af7cdd20b9592cba3c",
+      "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, 텍스트] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)",
+      "repository_content_sha256": "3199e6aec16dcd5bc587dab58dd6faf6f9f0b78ce614ee3aa7af35c5fc0180f5",
+      "source_change_note": "2026-12-07 원문 수정: 2.1 「2. 경험 정리 → 개편」의 「텍스트형 포트폴리오」를 「단순 텍스트」로 정정, 「3. 포트폴리오 첨삭 → 유지」에 텍스트형 포트폴리오 선택 제외 추가"
     },
     {
       "document_id": "DOC-007",
@@ -31,12 +33,12 @@
       "source_title": "IA",
       "source_version": "v.3",
       "source_file_version_id": null,
-      "collected_at": "2026-12-04T15:37:51Z",
-      "source_content_sha256": "63c899845df257075b689b8926bb06b3946232cd055df6b5340c7ee0becb59fa",
-      "source_content_basis": "v.3 페이지 프레임 4:195의 IA 도형 35개 [node ID, 텍스트, x, y, 상자 형태], 연결선 18개 [node ID, x, y, 길이, 회전], 범례 4개 [node ID, 상자 형태, 텍스트] 배열 JSON",
-      "repository_content_sha256": "b5b94795eb4990d1e204605b36394a6df374b48b3b561169db8ceebec42c32da",
+      "collected_at": "2026-12-07T07:02:58Z",
+      "source_content_sha256": "b0924336b5722f5d7010e90a0991dc9a228fa87188ebf41d8f9cadcb9e1030ee",
+      "source_content_basis": "v.3 페이지 프레임 4:195의 IA 도형 33개 [node ID, 텍스트, x, y, 상자 형태], 연결선 18개 [node ID, x, y, 길이, 회전], 범례 4개 [node ID, 상자 형태, 텍스트] 배열 JSON. 좌표·길이·회전은 정수 반올림, 키 순서 shapes·lines·legend, 공백 없는 UTF-8 직렬화",
+      "repository_content_sha256": "08e67b29b22f590e6e87f6e2efc83fb60bff18b9916780441b174fc6162ada60",
       "source_note": "원문 파일의 v.1 페이지(0:1)는 수집 범위 외",
-      "source_change_note": "2026-12-05 원문 정정: 범례(최상위메뉴·상위메뉴·하위메뉴·컨텐츠) 추가, 「성향 테스트」를 「흥미 유형 테스트」로 명칭 변경, IA와 범례를 프레임 4:195로 묶음",
+      "source_change_note": "2026-12-05 원문 정정: 범례(최상위메뉴·상위메뉴·하위메뉴·컨텐츠) 추가, 「성향 테스트」를 「흥미 유형 테스트」로 명칭 변경, IA와 범례를 프레임 4:195로 묶음; 2026-12-07 원문 정정: v.3 IA 작성 오류로 포트폴리오 선택의 「내부 포트폴리오」, 프로필의 「이용권 거래 내역」 삭제, 「포트폴리오 업로드」를 「PDF 포트폴리오 업로드」로 명칭 변경",
       "interpretation_note": "같은 행 컨텐츠는 서로 같은 위계이며 배치 순서는 진행 순서가 아님 (기획 담당자 확인, 2026-12-05)"
     }
   ],
@@ -156,10 +158,10 @@
       "document_id": "DOC-007",
       "source_url": "https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=4-195",
       "source_node_id": "4:195",
-      "captured_at": "2026-12-04T15:37:51Z",
+      "captured_at": "2026-12-07T07:02:58Z",
       "width": 1141,
       "height": 1012,
-      "sha256": "8cfbd32b7ccee3f846cf955579873ea30bbdb070e3b7008bf4e965b6c36f9cf5",
+      "sha256": "455c63c5457bb189a2364aa00a5e49b6bc1c2ce1c7ebf61e7a4907678396156c",
       "capture_note": "IA·범례 프레임 1x 렌더"
     }
   ]
