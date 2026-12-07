@@ -73,7 +73,7 @@
       "path": "screen-description.md",
       "version": "v.1.17",
       "wireframe_version": "v.1.17",
-      "repository_content_sha256": "a86a8be896b7e24abd1c352a06379a8f514a8ef82836366610740326ee6281a6",
+      "repository_content_sha256": "efd309ec7a6a6d87a6e926b27f71e3626da0daed52d5e5a7b383743cc11f149d",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
@@ -95,8 +95,8 @@
         "3132:10351"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-07T10:20:00Z",
-      "source_content_sha256": "e7d2889c44875698f9fbfb40aae1e89690a47d9cc02a29e8276e30f323f4f67b",
+      "collected_at": "2026-12-07T11:09:00Z",
+      "source_content_sha256": "534fc3fb053da284539af235a56e4782dbd3174df03ae9240be32ad9654be07c",
       "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명] 배열 JSON (v.1.17 병합·정정 반영 후, 공백 없는 UTF-8 직렬화)",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
       "local_revision": {
@@ -133,7 +133,7 @@
         "3132:10351"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-07T10:20:00Z",
+      "collected_at": "2026-12-07T11:09:00Z",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
       "local_revision": {
         "status": "source-synced",

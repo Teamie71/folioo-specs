@@ -104,6 +104,19 @@
               "version_after": "v.1.17"
             }
           ]
+        },
+        {
+          "summary": "포트폴리오 선택 ‘다음으로’ 버튼(PDF)의 활성화 조건에 텍스트 추출 완료 이후 명시",
+          "pull_request": null,
+          "base_commit": "e086f6579467380c007b67a6eb188526b0ecc7d6",
+          "documents": [
+            {
+              "document_id": "DOC-020",
+              "path": "features/FEAT-005/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            }
+          ]
         }
       ]
     },
