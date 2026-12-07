@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-018",
+  "feature_id": "FEAT-004",
+  "version_policy": "legacy",
+  "version": "v.1.16",
+  "source_version": "v.1.16",
+  "figma": {
+    "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+    "file_name": "화면설계서 v.1",
+    "file_version_id": null,
+    "pages": [
+      {
+        "node_id": "3132:4255",
+        "name": "v.1.16 (2026.03.01)",
+        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "screen_id": "SCR-010",
+      "name": "경험 정리 - 메인",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:7883",
+      "frame_node_id": "3132:7957",
+      "description_node_id": "3132:7914",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-7883",
+      "image_path": "assets/wireframes/SCR-010.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2834
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-011",
+      "name": "경험 정리 - 설정",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:9105",
+      "frame_node_id": "3132:9206",
+      "description_node_id": "3132:9136",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-9105",
+      "image_path": "assets/wireframes/SCR-011.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2668
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-012",
+      "name": "경험 정리 - AI 대화",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:9544",
+      "frame_node_id": "3132:9754",
+      "description_node_id": "3132:9575",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-9544",
+      "image_path": "assets/wireframes/SCR-012.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 9481
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-013",
+      "name": "경험 정리 - 포트폴리오 생성 대기",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:11284",
+      "frame_node_id": "3132:11349",
+      "description_node_id": "3132:11315",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11284",
+      "image_path": "assets/wireframes/SCR-013.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2142
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-014",
+      "name": "경험 정리 - 포트폴리오",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:8283",
+      "frame_node_id": "3132:8404",
+      "description_node_id": "3132:8314",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-8283",
+      "image_path": "assets/wireframes/SCR-014.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 2963
+      },
+      "auxiliary_nodes": []
+    }
+  ],
+  "source_notes": [
+    "v.1 화면설계서는 기능 Section 없이 페이지별 「화면 설명 Frame」(프로젝트명·페이지 경로·화면 설명 열 포함)으로 구성. 화면 이미지는 해당 Frame 안 화면 영역을 번호 마킹과 함께 추출",
+    "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용"
+  ]
+}

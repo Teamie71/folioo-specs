@@ -54,6 +54,46 @@
       "feature_id": "FEAT-002",
       "name": "경험 정리 - 리스트 뷰",
       "path": "features/FEAT-002/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-010",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 메인",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-011",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 설정",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-012",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - AI 대화",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-013",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 포트폴리오 생성 대기",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-014",
+      "feature_id": "FEAT-004",
+      "name": "경험 정리 - 포트폴리오",
+      "path": "features/FEAT-004/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
     }
   ]
 }

@@ -42,7 +42,40 @@
       "interpretation_note": "이용권 최상위메뉴와 프로필의 이용권 거래 내역은 v.1 미출시 (기획 담당자 확인, 2026-12-07). 원문 IA에는 미출시 표시 없음"
     }
   ],
-  "features": [],
+  "features": [
+    {
+      "feature_id": "FEAT-004",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 경험 정리 레거시 최초 등록. Figma 화면설계서 v.1.16과 Notion 경험정리 요구사항(1번부터) 반영, 확정 정정 사항의 원문 동기화",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-016",
+              "path": "features/FEAT-004/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-017",
+              "path": "features/FEAT-004/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.16"
+            },
+            {
+              "document_id": "DOC-018",
+              "path": "features/FEAT-004/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "assets": [
     {
       "path": "assets/ia.png",

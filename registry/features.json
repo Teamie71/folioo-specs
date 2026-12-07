@@ -13,7 +13,10 @@
       "title": "경험 정리",
       "status": "active",
       "path": "features/FEAT-002/spec.md",
-      "manifest_path": "features/FEAT-002/manifest.json"
+      "manifest_path": "features/FEAT-002/manifest.json",
+      "replaces": [
+        "FEAT-004"
+      ]
     },
     {
       "feature_id": "FEAT-003",
@@ -21,6 +24,15 @@
       "status": "active",
       "path": "features/FEAT-003/spec.md",
       "manifest_path": "features/FEAT-003/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-004",
+      "title": "경험 정리 (v.1)",
+      "status": "deprecated",
+      "path": "features/FEAT-004/spec.md",
+      "manifest_path": "features/FEAT-004/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": "FEAT-002"
     }
   ]
 }
