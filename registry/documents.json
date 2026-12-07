@@ -2,6 +2,12 @@
   "schema_version": 1,
   "documents": [
     {
+      "document_id": "DOC-014",
+      "type": "prd",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/PRD.md"
+    },
+    {
       "document_id": "DOC-001",
       "type": "prd",
       "update_id": "UPD-003",

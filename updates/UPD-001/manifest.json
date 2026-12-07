@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "update_id": "UPD-001",
+  "documents": [
+    {
+      "document_id": "DOC-014",
+      "type": "prd",
+      "path": "PRD.md",
+      "source_type": "notion",
+      "source_url": "https://app.notion.com/p/v-1-PRD-66f66be5909b82628a5f01fc71ca874d",
+      "previous_source_url": null,
+      "source_page_id": "66f66be5-909b-8262-8a5f-01fc71ca874d",
+      "source_title": "v.1 PRD",
+      "source_version": "v.1",
+      "source_last_edited_at": "2026-12-07T07:11:41.950Z",
+      "collected_at": "2026-12-07T08:12:00Z",
+      "source_content_sha256": "0650ce8607e260bbae3e4dbb85a675406e2745d265c9955e3b0bc0c28317049d",
+      "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, 텍스트] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)",
+      "repository_content_sha256": "546a48abcc5ffa7a227c5ca8b0a57fbbce18d67acca9ebf0e58dc82936f929fc",
+      "source_note": "연결된 Notion 워크스페이스 밖의 페이지로 앱 내 브라우저에서 수집. 목차 블록 제외, 토글은 details로 변환, 링크 미리보기 제목은 80자 이내로 축약. 첨부 이미지 중 3.4 포지셔닝의 2개는 기획 담당자 제공 파일로 보관, 1.1 서비스 정의의 로고 이미지는 레포 미보관"
+    }
+  ],
+  "features": [],
+  "assets": [
+    {
+      "path": "assets/prd/positioning-map.png",
+      "document_id": "DOC-014",
+      "source_url": "https://app.notion.com/p/v-1-PRD-66f66be5909b82628a5f01fc71ca874d",
+      "source_node_id": null,
+      "captured_at": "2026-12-07T08:26:00Z",
+      "width": 1063,
+      "height": 662,
+      "sha256": "3f3d01583c6bcd3f1a0b0fdfe9adbda362349526970288330b7bd9e2323709c3",
+      "capture_note": "3.4 포지셔닝 「경쟁사 포지셔닝 맵」 원문 첨부 이미지. 기획 담당자 제공 파일"
+    },
+    {
+      "path": "assets/prd/job-prep-journey-map.png",
+      "document_id": "DOC-014",
+      "source_url": "https://app.notion.com/p/v-1-PRD-66f66be5909b82628a5f01fc71ca874d",
+      "source_node_id": null,
+      "captured_at": "2026-12-07T08:26:00Z",
+      "width": 1906,
+      "height": 694,
+      "sha256": "7f9787603bbc46f75d5339e9fc2c47326102acca94e97970dcc20f7b15d7f7f2",
+      "capture_note": "3.4 포지셔닝 「취업 준비 여정 지도」 원문 첨부 이미지. 기획 담당자 제공 파일"
+    }
+  ]
+}
