@@ -50,7 +50,7 @@
       "changes": [
         {
           "summary": "v.1 경험 정리 레거시 최초 등록. Figma 화면설계서 v.1.16과 Notion 경험정리 요구사항(1번부터) 반영, 확정 정정 사항의 원문 동기화",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -82,7 +82,7 @@
       "changes": [
         {
           "summary": "v.1 포트폴리오 첨삭 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합과 Notion 기업 분석 정보 생성·포트폴리오 구조화·포트폴리오 첨삭 요구사항(1번부터) 반영, 확정 정정 사항의 원문 동기화",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -114,7 +114,7 @@
       "changes": [
         {
           "summary": "v.1 인사이트 로그·인사이트 로그 작성 챌린지 레거시 최초 등록. Figma 화면설계서 v.1.16 반영",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -146,7 +146,7 @@
       "changes": [
         {
           "summary": "v.1 이용권 구매·거래 내역·환불 신청 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합, v.1.17 기준 화면요소 번호 정정",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -178,7 +178,7 @@
       "changes": [
         {
           "summary": "v.1 공통 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합, OBT 배너를 v.1.17 후기 요청 배너로 대체",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -210,7 +210,7 @@
       "changes": [
         {
           "summary": "v.1 랜딩페이지 레거시 최초 등록. Figma 화면설계서 v.1.16 반영",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -242,7 +242,7 @@
       "changes": [
         {
           "summary": "v.1 로그인·휴대폰 번호 인증·약관·회원 탈퇴 레거시 최초 등록. Figma 화면설계서 v.1.16 반영",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -274,7 +274,7 @@
       "changes": [
         {
           "summary": "v.1 피드백 레거시 최초 등록. Figma 화면설계서 v.1.17 신규 화면 반영",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {

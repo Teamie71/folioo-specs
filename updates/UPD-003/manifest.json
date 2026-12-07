@@ -161,7 +161,7 @@
       "changes": [
         {
           "summary": "v.3 경험 정리(FEAT-002)로 대체되어 폐기. 폐기 표시 추가, 본문은 v.1 레거시 유지",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -205,7 +205,7 @@
       "changes": [
         {
           "summary": "v.3 PRD 「인사이트 로그 → 제거」에 따라 인사이트 로그와 종속 이벤트(인사이트 로그 작성 챌린지) 폐기. 폐기 표시 추가, 본문은 v.1 레거시 유지",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -240,7 +240,7 @@
       "changes": [
         {
           "summary": "이용권 폐기에 따라 이용권 구매·거래 내역·환불 신청 폐기. 폐기 표시 추가, 본문은 v.1 레거시 유지",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
@@ -275,7 +275,7 @@
       "changes": [
         {
           "summary": "v.1 공통을 v.3 공통으로 대체하여 폐기. v.3 공통은 레포 미등록. 폐기 표시 추가, 본문은 v.1 레거시 유지",
-          "pull_request": null,
+          "pull_request": 18,
           "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
           "documents": [
             {
