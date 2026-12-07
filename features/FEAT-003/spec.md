@@ -27,7 +27,8 @@ source_version: null
   - 에이전트 리스트·채팅, 카카오톡 채널 연동
 - 상세 범위: SCR-033 에이전트, SCR-034 카카오톡 연동
 - 선택 원문: Notion 「에이전트」, FigJam 에이전트 구조, Figma 화면설계서 v.3 v.3.9
-- v.3A 적용: v.3A에서 에이전트 구조 개편. [v.3A PRD](../../updates/UPD-003A/PRD.md) 기준 명세는 이후 반영 예정. 현재 본문은 v.3 기준
+- 버전 관계: 현재 본문은 v.3(UPD-003) 기준. v.3A(UPD-003A)는 이 v.3 에이전트의 전면 개편 ([v.3A PRD](../../updates/UPD-003A/PRD.md))
+- v.3A 명세: 후속 변경에서 이 문서에 복원 예정. 복원 전 v.3A 기준은 [커밋 0c5609c 시점 기능명세](https://github.com/Teamie71/folioo-specs/blob/0c5609c5bd85cb3f7942e11c8cd1f463979b03d4/features/FEAT-003/spec.md) 참조
 
 ## 1. 개요
 

@@ -36,7 +36,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "d9fb0d390da826fde2648f9d8f9eef624effd8a8de6b5664d3a23b0243dc47a6",
+      "repository_content_sha256": "7af639cc8bb8930f15e0e2c5e1a437e85d72213bef4ed97d9aaa9e2b45ed1f2f",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -65,7 +65,7 @@
       ],
       "source_note": "연결된 Notion 워크스페이스 밖의 페이지로 앱 내 브라우저에서 수집. 목차 토글·목차 블록 제외, 1번 섹션부터 반영. 페이지 내 블록 멘션은 「절 제목」, 경험정리 템플릿 멘션은 FEAT-002 블록 템플릿 정책으로 연결. FigJam 구조도는 이미지와 Mermaid 흐름도로 함께 보관. 표의 병합 셀은 아래 칸에 〃로 표시",
       "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
-      "update_note": "v.3 레거시 등록을 위해 v.3A 명세(UPD-003A) 위치에 v.3 원문 반영. v.3A 명세는 후속 변경에서 복원"
+      "update_note": "v.3 레거시 등록을 위해 v.3A 명세(UPD-003A) 위치에 v.3 원문 반영. v.3A는 v.3의 전면 개편이며 명세는 후속 변경에서 복원. 복원 전 v.3A 기준은 커밋 0c5609c5bd85cb3f7942e11c8cd1f463979b03d4 시점 spec.md"
     },
     {
       "document_id": "DOC-043",
