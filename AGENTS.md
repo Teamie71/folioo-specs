@@ -29,7 +29,7 @@
 | --- | --- |
 | 업데이트 `manifest.json`의 `features[]` | `feature_id`·`change_type`·`inherited_from`·`changes[]`. 변경 유형은 신규·유지·일부 수정·전면 개편·폐기. 계승 출처는 해당 기능을 이어받은 당시의 `update_id`·커밋 `ref`, 신규 또는 출발점 미확인은 `null` |
 | `features[].changes[]` | `summary`·`pull_request`·`documents[]`. 문서별 `document_id`·`path`·`version_before`·`version_after` 기록. 버전 미기록과 신규 문서의 이전 버전은 `null` |
-| 기능 `manifest.json`의 `documents[]`·`planning_refs[]` | `documents[]`에 현재 문서의 `document_id`·`path`·`version_policy`·관리 `version`·`source_version`과 원문 정보 유지. 기능 단위 `last_changed_update_id`에 기능 문서가 마지막으로 변경된 업데이트 기록. `planning_refs[]`에 상위 문서의 `document_id`·`path` 연결. 업데이트 문서는 해당 `update_id`도 기록. 상위 기획은 해당 경로의 main 최신본 적용 |
+| 기능 `manifest.json`의 `documents[]`·`planning_refs[]` | `documents[]`에 현재 문서의 `document_id`·`path`·`version`·`source_version`과 원문 정보 유지. 기능 단위 `last_changed_update_id`에 기능 문서가 마지막으로 변경된 업데이트 기록. `planning_refs[]`에 상위 문서의 `document_id`·`path` 연결. 업데이트 문서는 해당 `update_id`도 기록. 상위 기획은 해당 경로의 main 최신본 적용 |
 
 - `features[]`는 해당 업데이트에서 적용되는 확인된 기능 목록. 변경 없는 기능도 유지·계승 관계로 포함하고 `changes: []` 사용. 알 수 없는 기존 기능을 만들거나 목록 누락만으로 폐기 판단 금지.
 - 한 기능의 서로 다른 PR 변경은 `changes[]`에 각각 기록. 같은 열린 PR을 갱신할 때는 해당 기록을 갱신하고 중복 추가하지 않음. 변경 전 버전은 해당 PR 시작 기준으로 유지하고 변경 후 버전·요약은 최신 변경안에 맞춰 갱신.
@@ -56,12 +56,12 @@
 
 ## 버전 갱신
 
-- 표기와 증가 기준은 README의 ID와 버전 읽기 참조. v.3까지 원문 버전 유지. 독립 설명 버전이 없으면 함께 작성된 Figma 페이지 버전에 연결.
-- v.3A부터 새 체계의 최초 와이어프레임은 `v1.1`, 화면 설명은 `v1.1.1`. 모든 자리는 1 이상. 설명만 변경하면 마지막 자리 증가. 화면 변경 후 설명은 새 와이어프레임과 앞 두 자리를 맞추고 `.1`부터 시작. 큰 버전 증가 시 하위 자리도 1부터 시작.
-- 새 체계에 처음 옮기는 레거시는 원래 버전을 출처로 보존. 이미 관리 중인 문서는 재수집·서비스 업데이트 시작만으로 초기화하지 않음.
-- 버전 방식 `version_policy`(원문 보존 `legacy`, 새 체계 `one`)는 문서별로 기록. 같은 기능에서도 문서·업데이트마다 다를 수 있으며, 기능 manifest의 `documents[]`·문서 front matter·`wireframe.json`의 값을 일치시킴. 레거시 문서가 새 체계로 바뀌면 해당 문서의 값만 변경하고 이전 버전은 `source_version`·변경 PR로 조회. 원문은 `source_version`, 관리 버전은 `version`으로 구분하고 실제 적용 기준·선택 와이어프레임 버전 함께 기록.
+- 표기 기준은 README의 ID와 버전 읽기 참조. 서비스 업데이트는 `v.<업데이트>`(예: `v.3`·`v.3A`), 화면설계서는 Figma 화면설계서 페이지 버전 `v.<업데이트>.<순번>`(예: `v.3.9`·`v.3A.1`)을 그대로 사용. 레포에서 별도 버전 번호를 만들지 않음.
+- 와이어프레임 변경·화면 설명 수정 모두 화면설계서 버전을 올려 반영하며, 같은 기능의 와이어프레임과 화면 설명은 같은 화면설계서 버전 사용. 독립 설명 버전이 없으면 함께 작성된 Figma 페이지 버전에 연결.
+- 레포에서만 고친 정정(링크·연결·오탈자)은 버전을 올리지 않고 변경 PR로 조회.
+- 원문에 적힌 버전은 `source_version`, 레포가 적용한 버전은 `version`으로 기록하고 선택 와이어프레임 버전 함께 기록. 원문 버전 표기가 없으면 임의로 만들지 않고 `null`로 기록.
 - 문서 front matter의 `update_id`는 해당 문서 내용이 기준으로 하는 최신 업데이트. 폐기 표시·링크 정정처럼 내용 기준이 바뀌지 않는 변경에서는 유지.
-- 다른 기능만 변경된 Figma 페이지를 해당 기능의 새 버전으로 자동 간주하지 않음. 기능별 선택 버전 번호 건너뛰기 허용. 관리 버전과 Figma 내부 버전 ID 구분.
+- 다른 기능만 변경된 Figma 페이지를 해당 기능의 새 버전으로 자동 간주하지 않음. 기능별 선택 버전 번호 건너뛰기 허용. 화면설계서 버전과 Figma 내부 버전 ID 구분.
 
 ## 첨부자료와 화면 이미지
 
