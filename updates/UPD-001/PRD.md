@@ -1281,13 +1281,14 @@ source_version: "v.1"
      
      # JSON Output Format
      *설명 없이 오직 JSON만 출력하시오.*
+     *target 값은 "총평" 또는 "상세 첨삭" 중 하나로 출력하시오.*
      
      ```json
      {
        "total_score": 80,
        "deductions": [
          {
-           "target": "총평", // 또는 "상세 첨삭"
+           "target": "총평",
            "error_type": "구조적 결함",
            "deduction_points": -10,
            "reason": "총평에 [Gap 분석] 단계가 누락되어 단순히 칭찬만 하고 있음."
