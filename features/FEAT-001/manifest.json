@@ -63,7 +63,7 @@
       "collected_at": "2026-12-04T23:05:18.887Z",
       "source_content_sha256": "3ee78db819eeed256f530035ed1bf0d9a1870e26d70143cf8b77593147bbc451",
       "source_content_basis": "변경한 결과 화면 CTA 텍스트 노드 1677:4938의 [id,text] JSON",
-      "repository_content_sha256": "6b6fd2727594d101f8f7fa12d8ff256727b7b0b7873946e666c08d731ceaf1fa",
+      "repository_content_sha256": "082a3092937290fe9b0857eb859d998008705f3c13007f6bc76d0aff3e05ca6d",
       "source_change_note": "2026-12-04 원문 정정: 화면요소 번호 참조·마킹 정정, 흥미 응답 6단계, 전공·흥미 유형·선호 근무 조건 표시 기준, 이전 결과 연결 해제 시점, 결과 저장 항목 기능 정책으로 이동. 2026-12-05 결과 화면 #10의 진입 대상을 경험 정리 페이지로 원문 정정",
       "local_revision": {
         "status": "source-synced",

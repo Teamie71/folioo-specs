@@ -7,8 +7,8 @@
   "status": "deprecated",
   "deprecation": {
     "update_id": "UPD-003",
-    "replaced_by": null,
-    "note": "v.3(UPD-003)에서 v.3 공통으로 대체. 대체 대상: Figma 화면설계서 v.3 공통 Section (레포 미등록). 본문은 v.1 레거시 기준으로 유지"
+    "replaced_by": "FEAT-012",
+    "note": "v.3(UPD-003)에서 v.3 공통으로 대체. 대체 기능: FEAT-012 공통 (v.3). 본문은 v.1 레거시 기준으로 유지"
   },
   "planning_refs": [
     {
@@ -30,7 +30,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "02841f6e941e467de73f65874d7e4c76a8fb9e171ad04c545681afcd8346d8b0",
+      "repository_content_sha256": "a842997d135de38139744c4d06be7fac544c85c86cf3f171f0fdb6499488931b",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -41,7 +41,7 @@
       "path": "screen-description.md",
       "version": "v.1.17",
       "wireframe_version": "v.1.17",
-      "repository_content_sha256": "13cd2f8083468f9a0b0218452fdd5eed743a02b27f3923c1b92353c9802ce178",
+      "repository_content_sha256": "0d94496c693aeb9a9af8eae5f8e7b0d1a9a5671d23eb94ecd507e663b8e3aa4d",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
