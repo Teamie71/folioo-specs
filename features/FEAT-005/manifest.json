@@ -25,7 +25,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "a8bcf4d18ebdbc5b126800fc7842bc1148e2ec7629ce63c09916aabbd2cf9e41",
+      "repository_content_sha256": "5aefdfd2e92c76b83b928f062a24f46054073413bc3b2598ac61b74d9a7e3620",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -46,9 +46,9 @@
           "source_page_id": "c9366be5-909b-82bd-982b-016b0fa0362e",
           "source_title": "요구사항",
           "source_label": "포트폴리오 구조화 요구사항",
-          "source_last_edited_at": "2026-12-07T10:41:33.928Z",
-          "collected_at": "2026-12-07T10:20:00Z",
-          "source_content_sha256": "8960bf714cb99c4e377297ce8086b0823e77bda21b7045116c4fd13777c8dfe1",
+          "source_last_edited_at": "2026-12-07T11:08:36.056Z",
+          "collected_at": "2026-12-07T11:08:43Z",
+          "source_content_sha256": "4e31276da0082a74fff21b7a28655206879201d5418a4af0f2c7e827bc1db02d",
           "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
         },
         {
@@ -58,14 +58,14 @@
           "source_title": "요구사항",
           "source_label": "포트폴리오 첨삭 요구사항",
           "source_last_edited_at": "2026-12-07T10:35:42.352Z",
-          "collected_at": "2026-12-07T10:20:00Z",
+          "collected_at": "2026-12-07T11:08:43Z",
           "source_content_sha256": "81be499d6a4ab7f6b56afa9e91c2e51b28f8c1bc65c87741171b8983d553bff3",
           "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
         }
       ],
       "source_note": "연결된 Notion 워크스페이스 밖의 페이지로 앱 내 브라우저에서 수집. 「0. 실험 기록」과 상단 안내 callout은 제외하고 1번 섹션부터 반영. 품질 평가 프롬프트는 생성 기준과 구분한 별도 절에 배치. 기업 분석 정보의 외부 참고 링크(‣) 제외",
       "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
-      "source_change_note": "2026-12-07 원문 정정: 포트폴리오 구조화 기타의 「5개 이상의 활동」을 「5개 초과의 활동」으로 정정; 포트폴리오 구조화 품질 평가 프롬프트의 JSON 예시 total_score를 감점 내역에 맞춰 77, assessment를 F로 정정하고 주석을 제거해 허용 값·항목 안내를 예시 밖으로 이동; 포트폴리오 첨삭 품질 평가 프롬프트의 JSON 예시 total_score를 80으로 정정, target 주석을 제거하고 허용 값 안내를 예시 밖으로 이동 (v.1 PRD 수정과 일치)"
+      "source_change_note": "2026-12-07 원문 정정: 포트폴리오 구조화 기타의 「5개 이상의 활동」을 「5개 초과의 활동」으로 정정; 포트폴리오 구조화 품질 평가 프롬프트의 JSON 예시에서 기간 변경 사례를 감점 기준표의 팩트 왜곡(-15점)으로 분류하고 total_score 82·assessment B로 정정, 주석을 제거해 허용 값·항목 안내를 예시 밖으로 이동; 포트폴리오 첨삭 품질 평가 프롬프트의 JSON 예시 total_score를 80으로 정정, target 주석을 제거하고 허용 값 안내를 예시 밖으로 이동 (v.1 PRD 수정과 일치)"
     },
     {
       "document_id": "DOC-020",
