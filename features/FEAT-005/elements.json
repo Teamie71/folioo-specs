@@ -1536,11 +1536,13 @@
         "3132:10670"
       ],
       "marker_scope": "page",
-      "status": "matched",
+      "status": "removed",
       "labels": {
         "v.1.16": "5"
       },
-      "description_source": "v.1.16"
+      "description_source": "v.1.16",
+      "removed_in": "v.3.9",
+      "replaced_by": "SCR-032#7"
     },
     {
       "element_ref": "SCR-020#5-1",
@@ -1784,5 +1786,5 @@
     "v.1.17",
     "v.3.9"
   ],
-  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소"
+  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소. replaced_by는 삭제 요소를 대체한 다른 화면의 요소"
 }

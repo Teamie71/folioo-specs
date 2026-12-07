@@ -37,7 +37,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "c6d265faeecb53de274ce159fd55b059b1c5ee27581288aa3f0a089aed47b53c",
+      "repository_content_sha256": "20bd87747927f01d9a37c162702ee7c8cf992e8317e80de2146d05525b0b3905",
       "source_type": "notion",
       "source_version": null,
       "sources": [
@@ -85,7 +85,7 @@
       "path": "screen-description.md",
       "version": "v.3.9",
       "wireframe_version": "v.3.9",
-      "repository_content_sha256": "993e70da31f2af2613cdaa271d6371ab79d70c028a738f2302ad55788e5e7a0c",
+      "repository_content_sha256": "576b2456b07dae58ee823092ce1878d7cde9fe541c8cb4a1998fb9780ea6da3a",
       "source_type": "figma",
       "source_version": "v.3.9",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
