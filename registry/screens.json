@@ -170,6 +170,14 @@
       "path": "features/FEAT-007/screen-description.md",
       "status": "deprecated",
       "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-026",
+      "feature_id": "FEAT-008",
+      "name": "공통",
+      "path": "features/FEAT-008/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
     }
   ]
 }

@@ -264,6 +264,41 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-008",
+      "change_type": "폐기",
+      "inherited_from": {
+        "update_id": "UPD-001",
+        "ref": null
+      },
+      "changes": [
+        {
+          "summary": "v.1 공통을 v.3 공통으로 대체하여 폐기. v.3 공통은 레포 미등록. 폐기 표시 추가, 본문은 v.1 레거시 유지",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-028",
+              "path": "features/FEAT-008/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-029",
+              "path": "features/FEAT-008/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-030",
+              "path": "features/FEAT-008/wireframe.json",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

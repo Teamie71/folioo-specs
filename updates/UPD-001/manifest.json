@@ -170,6 +170,38 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-008",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 공통 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합, OBT 배너를 v.1.17 후기 요청 배너로 대체",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-028",
+              "path": "features/FEAT-008/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-029",
+              "path": "features/FEAT-008/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-030",
+              "path": "features/FEAT-008/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

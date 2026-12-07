@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-008",
+  "source_version": "v.1.17",
+  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
+  "marker_scope_values": {
+    "frame": "화면 Frame 내부 마킹",
+    "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
+  },
+  "unmarked_descriptions": [
+    {
+      "screen_id": "SCR-026",
+      "name": "드롭다운 공통 인터랙션 처리",
+      "description_text_node_id": "3132:6892",
+      "status": "description_only"
+    },
+    {
+      "screen_id": "SCR-026",
+      "name": "모달 공통 인터랙션 처리",
+      "description_text_node_id": "3132:6898",
+      "status": "description_only"
+    },
+    {
+      "screen_id": "SCR-026",
+      "name": "툴팁 공통 인터랙션 처리",
+      "description_text_node_id": "3132:6904",
+      "status": "description_only"
+    },
+    {
+      "screen_id": "SCR-026",
+      "name": "카드 공통 페이징",
+      "description_text_node_id": "3132:6911",
+      "status": "description_only"
+    }
+  ],
+  "elements": [
+    {
+      "element_ref": "SCR-026#1",
+      "screen_id": "SCR-026",
+      "source_label": "1",
+      "name": "네비게이션 바 - 로그인 상태",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6917",
+      "description_number_node_id": "3132:6920",
+      "scenario_text_node_ids": [
+        "3132:6916"
+      ],
+      "marker_node_ids": [
+        "3132:7349"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#2",
+      "screen_id": "SCR-026",
+      "source_label": "2",
+      "name": "네비게이션 바 - 로그아웃 상태",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6924",
+      "description_number_node_id": "3132:6927",
+      "scenario_text_node_ids": [
+        "3132:6923"
+      ],
+      "marker_node_ids": [
+        "3132:7352"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#3",
+      "screen_id": "SCR-026",
+      "source_label": "3",
+      "name": "후기 요청 배너",
+      "source_page": "v.1.17",
+      "description_text_node_id": "3343:4275",
+      "description_number_node_id": "3343:4278",
+      "scenario_text_node_ids": [
+        "3343:4281"
+      ],
+      "marker_node_ids": [
+        "3132:7355",
+        "3346:146"
+      ],
+      "marker_scope": "page",
+      "status": "matched",
+      "note": "v.1.16 OBT 기간 한정 배너(설명 3132:6931)를 대체"
+    },
+    {
+      "element_ref": "SCR-026#4",
+      "screen_id": "SCR-026",
+      "source_label": "4",
+      "name": "프로필 드롭다운",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6938",
+      "description_number_node_id": "3132:6941",
+      "scenario_text_node_ids": [
+        "3132:6937"
+      ],
+      "marker_node_ids": [
+        "3132:7358"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#4-1",
+      "screen_id": "SCR-026",
+      "source_label": "4-1",
+      "name": "로그아웃 확인 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6943",
+      "description_number_node_id": "3132:6946",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7424"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#4-2",
+      "screen_id": "SCR-026",
+      "source_label": "4-2",
+      "name": "프로필 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6953",
+      "description_number_node_id": "3132:6956",
+      "scenario_text_node_ids": [
+        "3132:6949",
+        "3132:6950",
+        "3132:6951",
+        "3132:6952"
+      ],
+      "marker_node_ids": [
+        "3132:7433"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#4-2-1",
+      "screen_id": "SCR-026",
+      "source_label": "4-2-1",
+      "name": "이름 수정 아이콘",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6958",
+      "description_number_node_id": "3132:6961",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7436"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#4-2-2",
+      "screen_id": "SCR-026",
+      "source_label": "4-2-2",
+      "name": "이름 수정 상태",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6963",
+      "description_number_node_id": "3132:6966",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7442"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#4-2-3",
+      "screen_id": "SCR-026",
+      "source_label": "4-2-3",
+      "name": "마케팅 정보 수신 동의 토글",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6968",
+      "description_number_node_id": "3132:6971",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7439"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#5",
+      "screen_id": "SCR-026",
+      "source_label": "5",
+      "name": "로그인 안내 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6975",
+      "description_number_node_id": "3132:6978",
+      "scenario_text_node_ids": [
+        "3132:6974"
+      ],
+      "marker_node_ids": [
+        "3132:7361"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#6",
+      "screen_id": "SCR-026",
+      "source_label": "6",
+      "name": "이용권 구매 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6982",
+      "description_number_node_id": "3132:6985",
+      "scenario_text_node_ids": [
+        "3132:6981"
+      ],
+      "marker_node_ids": [
+        "3132:7364"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#6-1",
+      "screen_id": "SCR-026",
+      "source_label": "6-1",
+      "name": "이용권 구매 모달 (포트폴리오 첨삭)",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6987",
+      "description_number_node_id": "3132:6990",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7427"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#6-2",
+      "screen_id": "SCR-026",
+      "source_label": "6-2",
+      "name": "‘구매하기’ 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6992",
+      "description_number_node_id": "3132:6995",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7430"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#6-3",
+      "screen_id": "SCR-026",
+      "source_label": "6-3",
+      "name": "‘할인된 패키지 보러가기’ 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:6997",
+      "description_number_node_id": "3132:7000",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7421"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#7",
+      "screen_id": "SCR-026",
+      "source_label": "7",
+      "name": "제목 영역 hover 시",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7004",
+      "description_number_node_id": "3132:7007",
+      "scenario_text_node_ids": [
+        "3132:7003"
+      ],
+      "marker_node_ids": [
+        "3132:7373"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#7-1",
+      "screen_id": "SCR-026",
+      "source_label": "7-1",
+      "name": "수정 아이콘",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7009",
+      "description_number_node_id": "3132:7012",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7382"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#7-2",
+      "screen_id": "SCR-026",
+      "source_label": "7-2",
+      "name": "제목 수정 상태",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7014",
+      "description_number_node_id": "3132:7017",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7385"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#7-3",
+      "screen_id": "SCR-026",
+      "source_label": "7-3",
+      "name": "완료 아이콘",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7019",
+      "description_number_node_id": "3132:7022",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:7388"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#8",
+      "screen_id": "SCR-026",
+      "source_label": "8",
+      "name": "결제 확인 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7026",
+      "description_number_node_id": "3132:7029",
+      "scenario_text_node_ids": [
+        "3132:7025"
+      ],
+      "marker_node_ids": [
+        "3132:7367"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#9",
+      "screen_id": "SCR-026",
+      "source_label": "9",
+      "name": "공통 오류 페이지",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7035",
+      "description_number_node_id": "3132:7038",
+      "scenario_text_node_ids": [
+        "3132:7033",
+        "3132:7034"
+      ],
+      "marker_node_ids": [
+        "3132:7370"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10",
+      "screen_id": "SCR-026",
+      "source_label": "10",
+      "name": "Footer",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7043",
+      "description_number_node_id": "3132:7046",
+      "scenario_text_node_ids": [
+        "3132:7042"
+      ],
+      "marker_node_ids": [
+        "3132:7376"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-1",
+      "screen_id": "SCR-026",
+      "source_label": "10-1",
+      "name": "인사이트 로그 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7050",
+      "description_number_node_id": "3132:7053",
+      "scenario_text_node_ids": [
+        "3132:7049"
+      ],
+      "marker_node_ids": [
+        "3132:7391"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-2",
+      "screen_id": "SCR-026",
+      "source_label": "10-2",
+      "name": "경험 정리 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7058",
+      "description_number_node_id": "3132:7061",
+      "scenario_text_node_ids": [
+        "3132:7056",
+        "3132:7057"
+      ],
+      "marker_node_ids": [
+        "3132:7397"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-3",
+      "screen_id": "SCR-026",
+      "source_label": "10-3",
+      "name": "포트폴리오 첨삭 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7066",
+      "description_number_node_id": "3132:7069",
+      "scenario_text_node_ids": [
+        "3132:7064",
+        "3132:7065"
+      ],
+      "marker_node_ids": [
+        "3132:7394"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-4",
+      "screen_id": "SCR-026",
+      "source_label": "10-4",
+      "name": "서비스이용약관 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7073",
+      "description_number_node_id": "3132:7076",
+      "scenario_text_node_ids": [
+        "3132:7072"
+      ],
+      "marker_node_ids": [
+        "3132:7400"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-5",
+      "screen_id": "SCR-026",
+      "source_label": "10-5",
+      "name": "개인정보 처리방침 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7080",
+      "description_number_node_id": "3132:7083",
+      "scenario_text_node_ids": [
+        "3132:7079"
+      ],
+      "marker_node_ids": [
+        "3132:7418"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-6",
+      "screen_id": "SCR-026",
+      "source_label": "10-6",
+      "name": "마케팅 정보 수신 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7087",
+      "description_number_node_id": "3132:7090",
+      "scenario_text_node_ids": [
+        "3132:7086"
+      ],
+      "marker_node_ids": [
+        "3132:7403"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-7",
+      "screen_id": "SCR-026",
+      "source_label": "10-7",
+      "name": "‘서비스 피드백 남기기’ 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7094",
+      "description_number_node_id": "3132:7097",
+      "scenario_text_node_ids": [
+        "3132:7093"
+      ],
+      "marker_node_ids": [
+        "3132:7406"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-8",
+      "screen_id": "SCR-026",
+      "source_label": "10-8",
+      "name": "인스타그램 아이콘",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7101",
+      "description_number_node_id": "3132:7104",
+      "scenario_text_node_ids": [
+        "3132:7100"
+      ],
+      "marker_node_ids": [
+        "3132:7409"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-9",
+      "screen_id": "SCR-026",
+      "source_label": "10-9",
+      "name": "사업자등록번호",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7108",
+      "description_number_node_id": "3132:7111",
+      "scenario_text_node_ids": [
+        "3132:7107"
+      ],
+      "marker_node_ids": [
+        "3132:7412"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#10-10",
+      "screen_id": "SCR-026",
+      "source_label": "10-10",
+      "name": "저작권 연도",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7115",
+      "description_number_node_id": "3132:7118",
+      "scenario_text_node_ids": [
+        "3132:7114"
+      ],
+      "marker_node_ids": [
+        "3132:7415"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-026#11",
+      "screen_id": "SCR-026",
+      "source_label": "11",
+      "name": "보상 지급 완료 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:7126",
+      "description_number_node_id": "3132:7129",
+      "scenario_text_node_ids": [
+        "3132:7123",
+        "3132:7125"
+      ],
+      "marker_node_ids": [
+        "3132:7379"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    }
+  ]
+}

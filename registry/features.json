@@ -58,6 +58,15 @@
       "manifest_path": "features/FEAT-007/manifest.json",
       "deprecated_in": "UPD-003",
       "replaced_by": null
+    },
+    {
+      "feature_id": "FEAT-008",
+      "title": "공통 (v.1)",
+      "status": "deprecated",
+      "path": "features/FEAT-008/spec.md",
+      "manifest_path": "features/FEAT-008/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": null
     }
   ]
 }
