@@ -40,6 +40,15 @@
       "status": "active",
       "path": "features/FEAT-005/spec.md",
       "manifest_path": "features/FEAT-005/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-006",
+      "title": "인사이트 로그",
+      "status": "deprecated",
+      "path": "features/FEAT-006/spec.md",
+      "manifest_path": "features/FEAT-006/manifest.json",
+      "deprecated_in": "UPD-003",
+      "replaced_by": null
     }
   ]
 }

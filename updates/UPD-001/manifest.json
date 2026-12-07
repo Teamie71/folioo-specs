@@ -106,6 +106,38 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-006",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 인사이트 로그·인사이트 로그 작성 챌린지 레거시 최초 등록. Figma 화면설계서 v.1.16 반영",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-022",
+              "path": "features/FEAT-006/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-023",
+              "path": "features/FEAT-006/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.16"
+            },
+            {
+              "document_id": "DOC-024",
+              "path": "features/FEAT-006/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.16"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

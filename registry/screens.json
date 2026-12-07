@@ -130,6 +130,22 @@
       "feature_id": "FEAT-005",
       "name": "포트폴리오 첨삭 - 첨삭 결과",
       "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-021",
+      "feature_id": "FEAT-006",
+      "name": "인사이트 로그 - 메인",
+      "path": "features/FEAT-006/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-022",
+      "feature_id": "FEAT-006",
+      "name": "(이벤트) 인사이트 로그 작성 챌린지",
+      "path": "features/FEAT-006/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
     }
   ]
 }

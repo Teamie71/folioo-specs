@@ -194,6 +194,41 @@
         "ref": null
       },
       "changes": []
+    },
+    {
+      "feature_id": "FEAT-006",
+      "change_type": "폐기",
+      "inherited_from": {
+        "update_id": "UPD-001",
+        "ref": null
+      },
+      "changes": [
+        {
+          "summary": "v.3 PRD 「인사이트 로그 → 제거」에 따라 인사이트 로그와 종속 이벤트(인사이트 로그 작성 챌린지) 폐기. 폐기 표시 추가, 본문은 v.1 레거시 유지",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-022",
+              "path": "features/FEAT-006/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-023",
+              "path": "features/FEAT-006/screen-description.md",
+              "version_before": "v.1.16",
+              "version_after": "v.1.16"
+            },
+            {
+              "document_id": "DOC-024",
+              "path": "features/FEAT-006/wireframe.json",
+              "version_before": "v.1.16",
+              "version_after": "v.1.16"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [
