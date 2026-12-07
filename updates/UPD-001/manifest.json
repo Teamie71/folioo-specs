@@ -16,7 +16,7 @@
       "collected_at": "2026-12-07T08:12:00Z",
       "source_content_sha256": "0650ce8607e260bbae3e4dbb85a675406e2745d265c9955e3b0bc0c28317049d",
       "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, 텍스트] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)",
-      "repository_content_sha256": "546a48abcc5ffa7a227c5ca8b0a57fbbce18d67acca9ebf0e58dc82936f929fc",
+      "repository_content_sha256": "a5895325ec13be73fb411ca4a849316468c735cd06e15f6fa5cc51611b4ceabb",
       "source_note": "연결된 Notion 워크스페이스 밖의 페이지로 앱 내 브라우저에서 수집. 목차 블록 제외, 토글은 details로 변환, 링크 미리보기 제목은 80자 이내로 축약. 첨부 이미지 중 3.4 포지셔닝의 2개는 기획 담당자 제공 파일로 보관, 1.1 서비스 정의의 로고 이미지는 레포 미보관"
     },
     {

@@ -1284,7 +1284,7 @@ source_version: "v.1"
      
      ```json
      {
-       "total_score": 0,
+       "total_score": 80,
        "deductions": [
          {
            "target": "총평", // 또는 "상세 첨삭"
