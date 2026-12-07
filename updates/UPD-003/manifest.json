@@ -317,6 +317,15 @@
         "ref": null
       },
       "changes": []
+    },
+    {
+      "feature_id": "FEAT-011",
+      "change_type": "유지",
+      "inherited_from": {
+        "update_id": "UPD-001",
+        "ref": null
+      },
+      "changes": []
     }
   ],
   "assets": [

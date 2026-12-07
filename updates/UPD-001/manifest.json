@@ -266,6 +266,38 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-011",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 피드백 레거시 최초 등록. Figma 화면설계서 v.1.17 신규 화면 반영",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-037",
+              "path": "features/FEAT-011/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-038",
+              "path": "features/FEAT-011/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-039",
+              "path": "features/FEAT-011/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

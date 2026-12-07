@@ -202,6 +202,12 @@
       "feature_id": "FEAT-010",
       "name": "회원 탈퇴",
       "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-031",
+      "feature_id": "FEAT-011",
+      "name": "피드백",
+      "path": "features/FEAT-011/screen-description.md"
     }
   ]
 }

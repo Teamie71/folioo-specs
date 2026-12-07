@@ -81,6 +81,13 @@
       "status": "active",
       "path": "features/FEAT-010/spec.md",
       "manifest_path": "features/FEAT-010/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-011",
+      "title": "피드백",
+      "status": "active",
+      "path": "features/FEAT-011/spec.md",
+      "manifest_path": "features/FEAT-011/manifest.json"
     }
   ]
 }
