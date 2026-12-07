@@ -416,7 +416,33 @@
         "update_id": "UPD-001",
         "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
-      "changes": []
+      "changes": [
+        {
+          "summary": "v.3 업데이트: Figma 화면설계서 v.3.9의 직무 찾기 카드·테스트 시작하기·FAQ 추가, 인사이트 로그 영역 삭제 처리, 화면 이미지 v.3.9 교체와 이전 번호 이미지 보관",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-031",
+              "path": "features/FEAT-009/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-032",
+              "path": "features/FEAT-009/screen-description.md",
+              "version_before": "v.1.16",
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-033",
+              "path": "features/FEAT-009/wireframe.json",
+              "version_before": "v.1.16",
+              "version_after": "v.3.9"
+            }
+          ]
+        }
+      ]
     },
     {
       "feature_id": "FEAT-010",

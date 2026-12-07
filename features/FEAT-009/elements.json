@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-009",
-  "source_version": "v.1.16",
-  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
+  "source_version": "v.3.9",
+  "reference_rule": "element_ref는 <SCR-ID>#<요소 키>. 요소 키는 처음 등록한 원문의 마킹 번호로 고정하고 이후 버전의 번호는 labels에 기록. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
@@ -24,7 +24,11 @@
         "3132:7820"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#2",
@@ -41,7 +45,11 @@
         "3132:7826"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "2"
+      }
     },
     {
       "element_ref": "SCR-027#2-1",
@@ -56,7 +64,11 @@
         "3132:7850"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "2-1"
+      }
     },
     {
       "element_ref": "SCR-027#3",
@@ -73,7 +85,11 @@
         "3132:7823"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "3"
+      }
     },
     {
       "element_ref": "SCR-027#4",
@@ -90,7 +106,11 @@
         "3132:7832"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "4"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#4-1",
@@ -105,7 +125,11 @@
         "3132:7853"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "4-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#5",
@@ -123,7 +147,11 @@
         "3132:7829"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#6",
@@ -140,7 +168,11 @@
         "3132:7838"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#6-1",
@@ -155,7 +187,11 @@
         "3132:7865"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#7",
@@ -173,7 +209,11 @@
         "3132:7835"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#8",
@@ -190,7 +230,11 @@
         "3132:7841"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "8"
+      }
     },
     {
       "element_ref": "SCR-027#9",
@@ -208,7 +252,11 @@
         "3132:7844"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "9"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#10",
@@ -227,7 +275,11 @@
         "3132:7847"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "10"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#10-1",
@@ -242,7 +294,11 @@
         "3132:7868"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "10-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#10-2",
@@ -257,7 +313,11 @@
         "3132:7871"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "10-2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#11",
@@ -275,7 +335,11 @@
         "3132:7856"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "11"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#12",
@@ -292,7 +356,11 @@
         "3132:7859"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "12"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#12-1",
@@ -307,7 +375,11 @@
         "3132:7874"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "12-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#12-2",
@@ -322,7 +394,11 @@
         "3132:7877"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "12-2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#12-3",
@@ -337,7 +413,11 @@
         "3132:7880"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "12-3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-027#13",
@@ -355,7 +435,118 @@
         "3132:7862"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "13"
+      },
+      "description_source": "v.1.16"
+    },
+    {
+      "element_ref": "SCR-027#14",
+      "screen_id": "SCR-027",
+      "source_label": "14",
+      "name": "직무 찾기 카드",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:6102",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [
+        "1677:6101"
+      ],
+      "marker_node_ids": [
+        "1677:6080"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1"
+      },
+      "description_source": "v.3.9"
+    },
+    {
+      "element_ref": "SCR-027#14-1",
+      "screen_id": "SCR-027",
+      "source_label": "14-1",
+      "name": "직무 찾기 소개",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:6107",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:6092"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-1"
+      },
+      "description_source": "v.3.9"
+    },
+    {
+      "element_ref": "SCR-027#15",
+      "screen_id": "SCR-027",
+      "source_label": "15",
+      "name": "‘테스트 시작하기’  버튼",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:6114",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [
+        "1677:6113"
+      ],
+      "marker_node_ids": [
+        "1677:6083",
+        "1677:6086"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2"
+      },
+      "description_source": "v.3.9"
+    },
+    {
+      "element_ref": "SCR-027#16",
+      "screen_id": "SCR-027",
+      "source_label": "16",
+      "name": "FAQ 카드",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:6121",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [
+        "1677:6120"
+      ],
+      "marker_node_ids": [
+        "1677:6089"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3"
+      },
+      "description_source": "v.3.9"
+    },
+    {
+      "element_ref": "SCR-027#16-1",
+      "screen_id": "SCR-027",
+      "source_label": "16-1",
+      "name": "FAQ 카드 열린 모습",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:6126",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "1677:6095"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3-1"
+      },
+      "description_source": "v.3.9"
     }
-  ]
+  ],
+  "source_versions": [
+    "v.1.16",
+    "v.3.9"
+  ],
+  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소"
 }

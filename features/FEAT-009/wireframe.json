@@ -3,8 +3,8 @@
   "document_id": "DOC-033",
   "feature_id": "FEAT-009",
   "version_policy": "legacy",
-  "version": "v.1.16",
-  "source_version": "v.1.16",
+  "version": "v.3.9",
+  "source_version": "v.3.9",
   "figma": {
     "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
     "file_name": "화면설계서 v.1",
@@ -26,7 +26,7 @@
       "frame_node_id": "3132:7619",
       "description_node_id": "3132:7475",
       "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-7445",
-      "image_path": "assets/wireframes/SCR-027.png",
+      "image_path": "assets/wireframes/SCR-027-v1.16.png",
       "image_region": {
         "basis": "description_frame",
         "x": 11,
@@ -34,11 +34,72 @@
         "width": 2114,
         "height": 16649
       },
-      "auxiliary_nodes": []
+      "auxiliary_nodes": [],
+      "image_source_version": "v.1.16"
     }
   ],
   "source_notes": [
     "v.1 화면설계서는 기능 Section 없이 페이지별 「화면 설명 Frame」(프로젝트명·페이지 경로·화면 설명 열 포함)으로 구성. 화면 이미지는 해당 Frame 안 화면 영역을 번호 마킹과 함께 추출",
-    "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용"
+    "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용",
+    "v.3 업데이트: v.3.9 화면설계서는 바뀐 요소에만 설명이 있어 설명이 있는 요소만 갱신. screens[]는 이전 원문, revisions[]는 v.3.9 원문 연결. 각 화면의 최신 이미지는 v.3.9 Section 렌더에서 화면 영역을 번호 마킹과 함께 추출"
+  ],
+  "revisions": [
+    {
+      "version": "v.3.9",
+      "figma": {
+        "file_key": "190ub4CA8flVwOniEWAXRd",
+        "file_name": "화면설계서 v.3",
+        "file_version_id": null,
+        "page": {
+          "node_id": "1677:1132",
+          "name": "v.3.9 (26.09.23)",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+        },
+        "sections": [
+          {
+            "node_id": "1677:5800",
+            "name": "랜딩페이지",
+            "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5800"
+          }
+        ]
+      },
+      "screens": [
+        {
+          "screen_id": "SCR-027",
+          "section_node_id": "1677:5800",
+          "frame_node_id": "1677:5801",
+          "description_node_id": "1677:6098",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5801",
+          "image_path": "assets/wireframes/SCR-027.png",
+          "image_region": {
+            "basis": "section",
+            "x": 60,
+            "y": 60,
+            "width": 2000,
+            "height": 15993
+          },
+          "auxiliary_nodes": [
+            {
+              "name": "포트폴리오 첨삭 How",
+              "node_id": "1677:6130",
+              "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6130",
+              "image_path": "assets/wireframes/SCR-027.png"
+            },
+            {
+              "name": "포트폴리오 첨삭 How",
+              "node_id": "1677:6145",
+              "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6145",
+              "image_path": "assets/wireframes/SCR-027.png"
+            },
+            {
+              "name": "포트폴리오 첨삭 How",
+              "node_id": "1677:6160",
+              "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6160",
+              "image_path": "assets/wireframes/SCR-027.png"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
