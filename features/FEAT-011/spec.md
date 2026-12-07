@@ -11,8 +11,8 @@ source_version: null
 # 피드백 기능명세
 
 - 기능: FEAT-011 피드백
-- 상위 기획: [v.1 PRD](../../updates/UPD-001/PRD.md) — 6.2 서비스 운영 전략의 피드백 보상
-- IA: [v.1 IA](../../updates/UPD-001/IA.md) — 「피드백」
+- 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md) — 기능 언급 없음 · [v.1 PRD](../../updates/UPD-001/PRD.md) — 6.2 서비스 운영 전략의 피드백
+- IA: [v.3 IA](../../updates/UPD-003/IA.md) — 「피드백」 · [v.1 IA](../../updates/UPD-001/IA.md) — 「피드백」
 - 공통 화면: [FEAT-012 공통 (v.3)](../FEAT-012/spec.md) — 사이드바 네비게이션·공통 모달·툴팁·Footer (v.1: [FEAT-008](../FEAT-008/spec.md))
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)

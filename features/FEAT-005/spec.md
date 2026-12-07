@@ -11,8 +11,8 @@ source_version: null
 # 포트폴리오 첨삭 기능명세
 
 - 기능: FEAT-005 포트폴리오 첨삭
-- 상위 기획: [v.1 PRD](../../updates/UPD-001/PRD.md) — 5.1 핵심 기능 정의의 「포트폴리오 첨삭」
-- IA: [v.1 IA](../../updates/UPD-001/IA.md) — 「포트폴리오 첨삭」의 새로운 첨삭 의뢰(지원 정보·포트폴리오 선택·기업 분석·첨삭 결과)·나의 첨삭
+- 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md) — 2.1의 「3. 포트폴리오 첨삭 → 유지」, 2.2의 「3. 포트폴리오 첨삭」, 3.3 포트폴리오 첨삭 · [v.1 PRD](../../updates/UPD-001/PRD.md) — 5.1 핵심 기능 정의의 「포트폴리오 첨삭」
+- IA: [v.3 IA](../../updates/UPD-003/IA.md) — 「포트폴리오 첨삭」 · [v.1 IA](../../updates/UPD-001/IA.md) — 「포트폴리오 첨삭」의 새로운 첨삭 의뢰(지원 정보·포트폴리오 선택·기업 분석·첨삭 결과)·나의 첨삭
 - 공통 화면: [FEAT-012 공통 (v.3)](../FEAT-012/spec.md) — 사이드바 네비게이션·공통 모달·툴팁·Footer (v.1: [FEAT-008](../FEAT-008/spec.md))
 - 요구사항 원문: [Notion 기업 분석 정보 생성 요구사항](https://app.notion.com/p/a6f66be5909b8218a400818c5831df48)
 - 요구사항 원문: [Notion 포트폴리오 구조화 요구사항](https://app.notion.com/p/c9366be5909b82bd982b016b0fa0362e)
