@@ -128,7 +128,7 @@ wireframe_version: "v.3.9"
 
 - 결과 저장·11·12번 규칙: 기능 정책 [결과 저장](policies/result-storage.md)
 - 0번의 「직무 찾기 DB」 레포 보관본: [spec.md의 직무 찾기 DB](spec.md#직무-찾기-db)
-- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)의 5번 [로그인 안내 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1552). 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번
+- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)의 5번 [로그인 안내 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1552). 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번(`SCR-032#5`)
 
 ## SCR-007 직무 찾기 - 결과 공유
 

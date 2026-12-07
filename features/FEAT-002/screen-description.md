@@ -224,4 +224,4 @@ Figma 선택 페이지 v.3.9의 화면 옆 설명. 원문 마킹 번호 유지. 
 
 ## 공통 화면 연결
 
-- 모달·네비게이션·툴팁(공통 6): [동일 페이지 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) · 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통)
+- 모달·네비게이션·툴팁(공통 6, `SCR-032#6`): [동일 페이지 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) · 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통)
