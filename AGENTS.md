@@ -43,6 +43,9 @@
 - 같은 역할의 기능·같은 논리 문서·같은 화면은 업데이트·원문 복제·이름 변경과 무관하게 ID 유지. 단순 첨부파일·요구사항·정책 조항마다 새 영구 ID 생성 금지.
 - 문서 관계는 ID로 식별하고 실제 파일·선택 버전·원문 위치 함께 확인. 제목 유사성이나 수정 시각만으로 연결 확정 금지.
 - 기능·화면·문서 ID는 레포에서 관리. 화면요소 참조 ID는 와이어프레임과 설명 양쪽의 실제 대응에 맞춰 유지. Figma native node ID와 논리 ID 구분.
+- 화면요소 참조 ID는 `<SCR-ID>#<요소 키>`. 요소 키는 화면을 처음 등록한 원문의 마킹 번호를 사용하고 이후 원문 번호가 바뀌어도 같은 요소면 유지. 새 요소는 해당 화면에서 쓰지 않은 번호를 새 키로 부여하며 쓴 키는 재사용 금지.
+- 한 화면에 여러 원문 버전이 반영되면 `elements.json`에 요소별 버전별 원문 번호(`labels`)와 현재 설명의 출처 버전(`description_source`)을 기록. 버전 없이 언급한 번호는 현재 최신 원문 번호로 해석하고, 최신 원문에 없는 번호만 이전 버전 번호로 찾아 해석한 기준을 밝힘.
+- 부분 변경 원문은 설명이 있는 요소만 새 버전으로 갱신. 새 원문 화면에 남아 있으나 설명이 없는 요소는 이전 설명 유지, 새 원문 화면에서 사라진 요소만 삭제(`removed_in`) 처리. 대응이 불명확한 요소는 임의로 연결하지 않고 기획 담당자 확인.
 - 복제된 Figma 페이지는 실제 새 node 위치에 연결. 원문에 없던 요소 ID는 미확정으로 표시하며 세부 요구사항·정책 조항의 영구 매핑 생성 금지.
 
 ## 버전 갱신
@@ -57,6 +60,8 @@
 
 - 참고 데이터는 `assets/data/`, 와이어프레임 PNG는 `assets/wireframes/`에서 관리. 자료 이동 시 기존 문서 ID와 내용 유지, 색인·manifest·상대 링크 함께 갱신.
 - 화면 이미지는 `<SCR-ID>.png`, 보조 상태는 `<SCR-ID>-<state-name>.png`, Section 전체는 `overview.png` 사용. 이미지 파일명에 버전을 붙이지 않으며 별도 문서·화면 ID 추가 없이 기존 화면에 연결.
+- 예외: 여러 원문 버전이 반영된 화면은 `<SCR-ID>.png`에 최신 원문 화면을 두고, 최신 이미지에 번호가 없는 유지 요소의 이전 원문 번호 이미지를 `<SCR-ID>-v<원문 버전>.png`(예: `SCR-017-v1.16.png`)로 보관.
+- 화면 이미지에는 화면요소 번호 마킹 포함. Frame 밖 마킹은 Section 렌더에서 해당 화면 영역을 잘라 포함하고 수집 정보에 추출 방식 기록.
 - IA 전체 이미지는 `updates/<UPD-ID>/assets/ia.png` 사용. `IA.md`에 이미지와 Figma 원문 링크 제공, 업데이트 `manifest.json`의 `assets[]`에 화면 이미지와 같은 수집 정보 기록.
 - PRD 본문 첨부 이미지는 `updates/<UPD-ID>/assets/prd/<image-name>.png` 사용. 기능 ID와 연결하지 않고 해당 PRD의 문서 ID로 업데이트 `manifest.json`의 `assets[]`에 출처·크기·해시 기록. 기능에 속한 이미지는 `features/<FEAT-ID>/assets/`에 배치.
 - `wireframe.json`의 `screens[].image_path`·`auxiliary_nodes[].image_path`·`section_image_path`에 기능 폴더 기준 상대 경로 기록. `manifest.json`의 `assets[]`에 `path`·`source_url`·`source_node_id`·`captured_at`·`width`·`height`·`sha256` 기록.
