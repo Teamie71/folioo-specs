@@ -71,6 +71,7 @@
 - 화면 이미지에는 화면요소 번호 마킹 포함. Frame 밖 마킹은 Section 렌더에서 해당 화면 영역을 잘라 포함하고 수집 정보에 추출 방식 기록.
 - IA 전체 이미지는 `updates/<UPD-ID>/assets/ia.png` 사용. `IA.md`에 이미지와 Figma 원문 링크 제공, 업데이트 `manifest.json`의 `assets[]`에 화면 이미지와 같은 수집 정보 기록.
 - PRD 본문 첨부 이미지는 `updates/<UPD-ID>/assets/prd/<image-name>.png` 사용. 기능 ID와 연결하지 않고 해당 PRD의 문서 ID로 업데이트 `manifest.json`의 `assets[]`에 출처·크기 기록. 기능에 속한 이미지는 `features/<FEAT-ID>/assets/`에 배치.
+- 여러 화면설계서 버전이 반영된 기능의 `wireframe.json`은 `version`·`figma`·`screens[]`에 최신 버전 화면을 두고, 이전 버전 화면은 `previous_versions[]`에 버전(`version`)·Figma 위치·화면별 이미지 경로와 함께 최신 순으로 기록.
 - `wireframe.json`의 `screens[].image_path`·`auxiliary_nodes[].image_path`·`section_image_path`에 기능 폴더 기준 상대 경로 기록. `manifest.json`의 `assets[]`에 `path`·`source_url`·`source_node_id`·`captured_at`·`width`·`height` 기록.
 - 이미지 파일·연결 경로·수집 정보는 같은 커밋에 반영하고 화면 설명에서 해당 화면 이미지와 Figma 원문 링크 제공.
 - 변경된 화면 이미지만 갱신하고 과거 모습은 해당 문서의 변경 PR·병합 커밋으로 조회. 화면 설명만 수정하면 화면별 PNG 유지. Section 전체 이미지는 배치·주석 변경도 반영.

@@ -145,7 +145,7 @@ folioo-specs/
 | --- | --- |
 | `spec.md` | 상단의 기능 개요·상위 기획·관련 문서 링크와 상세 요구사항 |
 | `screen-description.md` | 화면 설명·정책·예외와 화면요소 ID 참조 |
-| `wireframe.json` | 선택한 Figma 파일·페이지·기능 Section·화면 Frame·버전과 이미지 경로 |
+| `wireframe.json` | 선택한 Figma 파일·페이지·기능 Section·화면 Frame·버전과 이미지 경로. `screens[]`는 최신 화면, 이전 버전 화면은 `previous_versions[]` |
 | `elements.json` | 화면 설명에서 참조하는 요소 ID와 Figma 요소 연결 |
 | `manifest.json` | 원문·원문 내용 해시·선택 버전·관련 파일과 상위 PRD·IA·공통 정책 연결 |
 | `policies/<policy-name>.md` | 기능 전용 정책 |

@@ -4,19 +4,19 @@
   "feature_id": "FEAT-011",
   "version": "v.3.9",
   "figma": {
-    "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
-    "file_name": "화면설계서 v.1",
+    "file_key": "190ub4CA8flVwOniEWAXRd",
+    "file_name": "화면설계서 v.3",
     "file_version_id": null,
-    "pages": [
+    "page": {
+      "node_id": "1677:1132",
+      "name": "v.3.9 (26.09.23)",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+    },
+    "sections": [
       {
-        "node_id": "3132:4255",
-        "name": "v.1.16 (2026.03.01)",
-        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
-      },
-      {
-        "node_id": "3308:6437",
-        "name": "v.1.17",
-        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437"
+        "node_id": "1677:5059",
+        "name": "피드백",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5059"
       }
     ]
   },
@@ -24,38 +24,26 @@
     {
       "screen_id": "SCR-031",
       "name": "피드백",
-      "page_node_id": "3308:6437",
-      "description_frame_node_id": null,
-      "frame_node_id": "3322:51",
-      "description_node_ids": [
-        "3428:3015",
-        "3420:3144",
-        "3420:3160",
-        "3422:180",
-        "3423:3152",
-        "3623:3049",
-        "3624:162",
-        "3427:196"
-      ],
-      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51",
-      "image_path": "assets/wireframes/SCR-031-v1.17.png",
+      "section_node_id": "1677:5059",
+      "frame_node_id": "1677:5103",
+      "description_node_id": "1677:5060",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5103",
+      "image_path": "assets/wireframes/SCR-031.png",
+      "image_region": {
+        "basis": "section",
+        "x": 60,
+        "y": 60,
+        "width": 2000,
+        "height": 2940
+      },
       "auxiliary_nodes": [
         {
-          "name": "reward-modal",
-          "page_node_id": "3308:6437",
-          "node_id": "3423:3205",
-          "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205",
-          "image_path": "assets/wireframes/SCR-031-v1.17.png"
-        },
-        {
-          "name": "complete-modal",
-          "page_node_id": "3308:6437",
-          "node_id": "3423:3234",
-          "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234",
-          "image_path": "assets/wireframes/SCR-031-v1.17.png"
+          "name": "Group 994",
+          "node_id": "1677:5191",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5191",
+          "image_path": "assets/wireframes/SCR-031.png"
         }
-      ],
-      "image_source_version": "v.1.17"
+      ]
     }
   ],
   "source_notes": [
@@ -63,51 +51,64 @@
     "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용",
     "v.1.17 페이지는 변경·추가 화면만 포함. v.1.16 페이지 기준에 병합",
     "피드백 화면 이미지는 v.1.17 피드백 Frame과 모달·페이지 위 번호 마킹을 원문 좌표대로 합성",
-    "v.3 업데이트: v.3.9 화면설계서는 바뀐 요소에만 설명이 있어 설명이 있는 요소만 갱신. screens[]는 이전 원문, revisions[]는 v.3.9 원문 연결. 각 화면의 최신 이미지는 v.3.9 Section 렌더에서 화면 영역을 번호 마킹과 함께 추출"
+    "v.3 업데이트: v.3.9 화면설계서는 바뀐 요소에만 설명이 있어 설명이 있는 요소만 갱신. screens[]·figma는 최신 v.3.9 원문, previous_versions[]는 이전 원문 연결. 각 화면의 최신 이미지는 v.3.9 Section 렌더에서 화면 영역을 번호 마킹과 함께 추출"
   ],
-  "revisions": [
+  "previous_versions": [
     {
-      "version": "v.3.9",
+      "version": "v.1.17",
       "figma": {
-        "file_key": "190ub4CA8flVwOniEWAXRd",
-        "file_name": "화면설계서 v.3",
+        "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+        "file_name": "화면설계서 v.1",
         "file_version_id": null,
-        "page": {
-          "node_id": "1677:1132",
-          "name": "v.3.9 (26.09.23)",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
-        },
-        "sections": [
+        "pages": [
           {
-            "node_id": "1677:5059",
-            "name": "피드백",
-            "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5059"
+            "node_id": "3132:4255",
+            "name": "v.1.16 (2026.03.01)",
+            "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
+          },
+          {
+            "node_id": "3308:6437",
+            "name": "v.1.17",
+            "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437"
           }
         ]
       },
       "screens": [
         {
           "screen_id": "SCR-031",
-          "section_node_id": "1677:5059",
-          "frame_node_id": "1677:5103",
-          "description_node_id": "1677:5060",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5103",
-          "image_path": "assets/wireframes/SCR-031.png",
-          "image_region": {
-            "basis": "section",
-            "x": 60,
-            "y": 60,
-            "width": 2000,
-            "height": 2940
-          },
+          "name": "피드백",
+          "page_node_id": "3308:6437",
+          "description_frame_node_id": null,
+          "frame_node_id": "3322:51",
+          "description_node_ids": [
+            "3428:3015",
+            "3420:3144",
+            "3420:3160",
+            "3422:180",
+            "3423:3152",
+            "3623:3049",
+            "3624:162",
+            "3427:196"
+          ],
+          "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51",
+          "image_path": "assets/wireframes/SCR-031-v1.17.png",
           "auxiliary_nodes": [
             {
-              "name": "Group 994",
-              "node_id": "1677:5191",
-              "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5191",
-              "image_path": "assets/wireframes/SCR-031.png"
+              "name": "reward-modal",
+              "page_node_id": "3308:6437",
+              "node_id": "3423:3205",
+              "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205",
+              "image_path": "assets/wireframes/SCR-031-v1.17.png"
+            },
+            {
+              "name": "complete-modal",
+              "page_node_id": "3308:6437",
+              "node_id": "3423:3234",
+              "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234",
+              "image_path": "assets/wireframes/SCR-031-v1.17.png"
             }
-          ]
+          ],
+          "image_source_version": "v.1.17"
         }
       ]
     }
