@@ -12,10 +12,12 @@
       "source_page_id": "04a66be5-909b-83dc-bdc2-0121449d4705",
       "source_title": "🏄 v.3 PRD",
       "source_version": "v.3",
-      "source_last_edited_at": "2026-11-20T20:26:57.935Z",
-      "collected_at": "2026-11-20T20:26:57.935Z",
-      "source_content_sha256": "256aa4b31ead5ca4335b7d492b3979500b320f2d80045c957e0c6e720df0b4ad",
-      "repository_content_sha256": "b0cfb552e5533a5496aff85bdfdb46deeef56205faebfce4c98c0e1d7be0c357"
+      "source_last_edited_at": "2026-12-07T06:55:23.073Z",
+      "collected_at": "2026-12-07T06:57:00Z",
+      "source_content_sha256": "3aa5e7075d0c92a4bf2365afbacbaf770091ed657fbf32af7cdd20b9592cba3c",
+      "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, 텍스트] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)",
+      "repository_content_sha256": "3199e6aec16dcd5bc587dab58dd6faf6f9f0b78ce614ee3aa7af35c5fc0180f5",
+      "source_change_note": "2026-12-07 원문 수정: 2.1 「2. 경험 정리 → 개편」의 「텍스트형 포트폴리오」를 「단순 텍스트」로 정정, 「3. 포트폴리오 첨삭 → 유지」에 텍스트형 포트폴리오 선택 제외 추가"
     },
     {
       "document_id": "DOC-007",
