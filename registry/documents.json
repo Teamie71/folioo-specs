@@ -8,6 +8,12 @@
       "path": "updates/UPD-001/PRD.md"
     },
     {
+      "document_id": "DOC-015",
+      "type": "ia",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/IA.md"
+    },
+    {
       "document_id": "DOC-001",
       "type": "prd",
       "update_id": "UPD-003",

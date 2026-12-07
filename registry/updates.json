@@ -7,8 +7,8 @@
       "title": "v.1",
       "path": "updates/UPD-001/PRD.md",
       "prd_document_id": "DOC-014",
-      "ia_path": null,
-      "ia_document_id": null
+      "ia_path": "updates/UPD-001/IA.md",
+      "ia_document_id": "DOC-015"
     },
     {
       "update_id": "UPD-003",
