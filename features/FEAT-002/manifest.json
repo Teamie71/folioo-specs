@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-002",
   "title": "경험 정리",
-  "version_policy": "legacy",
   "last_changed_update_id": "UPD-003",
   "planning_refs": [
     {
@@ -23,6 +22,7 @@
       "document_id": "DOC-008",
       "type": "feature-spec",
       "path": "spec.md",
+      "version_policy": "legacy",
       "version": "v.3.9",
       "source_version": "v.3.9",
       "source_type": "figma",
@@ -53,6 +53,7 @@
       "document_id": "DOC-009",
       "type": "screen-description",
       "path": "screen-description.md",
+      "version_policy": "legacy",
       "version": "v.3.9",
       "source_version": "v.3.9",
       "wireframe_version": "v.3.9",
@@ -84,6 +85,7 @@
       "document_id": "DOC-010",
       "type": "wireframe",
       "path": "wireframe.json",
+      "version_policy": "legacy",
       "version": "v.3.9",
       "source_version": "v.3.9",
       "source_type": "figma",
@@ -114,6 +116,7 @@
       "document_id": "DOC-011",
       "type": "feature-policy",
       "path": "policies/block-templates.md",
+      "version_policy": "legacy",
       "version": null,
       "source_version": null,
       "source_type": "notion",
@@ -304,22 +307,6 @@
   ],
   "local_revision": {
     "status": "source-synced",
-    "base_commit": "7c73888ffb61c992e1dd4c492bc9cdf134c1d366",
-    "summaries": [
-      "기본 진입 경로와 직무 찾기 결과의 리스트 뷰 연결 정정",
-      "서비스 기준 5단계 템플릿 메뉴의 중복 적용 조건 정정",
-      "블록 이동 후 이전 규칙 비계승·새 위치 기준 적용 명시",
-      "빈 그룹의 활동 삭제 버튼 미표시·현재 그룹 하위 활동 생성 정정",
-      "맵 뷰 확대 설명의 6-1 참조를 5-1로 정정",
-      "문제해결 템플릿의 4단계 1개·5단계 4개 구조 명확화",
-      "선택 삭제의 상하위 선택 동기화·표시 개수와 삭제 범위 일치 명시",
-      "텍스트 편집 중 문자 삭제와 블록 선택 시 블록 삭제 조건 구분",
-      "외부 진입 대상과 경험 정리 페이지의 기본 뷰 정의 분리",
-      "확정 수정 사항의 Notion·Figma 원문 동기화와 마킹 연결·PNG 정정",
-      "모든 활동 생성 경로에 활동 템플릿 적용",
-      "로그인 합산 50개 초과 시 생성 시각 최신 순으로 초과분 폐기, 별도 안내 없음",
-      "로그인 합산 50개 초과 그룹은 최신 생성 순으로 해제, 하위 활동은 미분류 이동"
-    ],
     "source_updated": true,
     "service_reference": {
       "url": "https://folioo.ai.kr/experience/workspace?view=list",
