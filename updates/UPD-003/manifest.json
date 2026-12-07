@@ -184,6 +184,38 @@
       ]
     },
     {
+      "feature_id": "FEAT-003",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.3 경험정리 에이전트 레거시 최초 등록. Notion 에이전트 요구사항(1번부터)·FigJam 에이전트 구조와 Figma 화면설계서 v.3.9 에이전트·카카오톡 연동 화면 반영, 확정 정정 사항의 원문 동기화",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": null,
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": null,
+              "version_after": "v.3.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "feature_id": "FEAT-004",
       "change_type": "폐기",
       "inherited_from": {

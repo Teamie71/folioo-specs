@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-044",
+  "feature_id": "FEAT-003",
+  "version_policy": "legacy",
+  "version": "v.3.9",
+  "source_version": "v.3.9",
+  "figma": {
+    "file_key": "190ub4CA8flVwOniEWAXRd",
+    "file_name": "화면설계서 v.3",
+    "file_version_id": null,
+    "page": {
+      "node_id": "1677:1132",
+      "name": "v.3.9 (26.09.23)",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+    },
+    "sections": [
+      {
+        "node_id": "1677:6200",
+        "name": "에이전트",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6200"
+      },
+      {
+        "node_id": "1677:6566",
+        "name": "카카오톡 연동",
+        "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6566"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "screen_id": "SCR-033",
+      "name": "에이전트",
+      "section_node_id": "1677:6200",
+      "frame_node_id": "1677:6308",
+      "description_node_id": "1677:6403",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6200",
+      "image_path": "assets/wireframes/SCR-033.png",
+      "image_region": {
+        "basis": "section",
+        "x": 60,
+        "y": 10,
+        "width": 2100,
+        "height": 2537
+      },
+      "auxiliary_nodes": [
+        {
+          "name": "에이전트 리스트",
+          "node_id": "1677:6375",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6375",
+          "image_path": "assets/wireframes/SCR-033.png"
+        },
+        {
+          "name": "에이전트 채팅",
+          "node_id": "1677:6221",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6221",
+          "image_path": "assets/wireframes/SCR-033.png"
+        },
+        {
+          "name": "에이전트 채팅",
+          "node_id": "1677:6201",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6201",
+          "image_path": "assets/wireframes/SCR-033.png"
+        },
+        {
+          "name": "에이전트 채팅",
+          "node_id": "1677:6239",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6239",
+          "image_path": "assets/wireframes/SCR-033.png"
+        },
+        {
+          "name": "에이전트 리스트",
+          "node_id": "1678:1132",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1678-1132",
+          "image_path": "assets/wireframes/SCR-033.png"
+        }
+      ]
+    },
+    {
+      "screen_id": "SCR-034",
+      "name": "카카오톡 연동",
+      "section_node_id": "1677:6566",
+      "frame_node_id": "1677:6567",
+      "description_node_id": "1677:6627",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6566",
+      "image_path": "assets/wireframes/SCR-034.png",
+      "image_region": {
+        "basis": "section",
+        "x": 60,
+        "y": 50,
+        "width": 1278,
+        "height": 1190
+      },
+      "auxiliary_nodes": [
+        {
+          "name": "Group 1051",
+          "node_id": "1677:6592",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6592",
+          "image_path": "assets/wireframes/SCR-034.png"
+        }
+      ]
+    }
+  ],
+  "source_notes": [
+    "에이전트·카카오톡 연동 Section은 각각 하나의 화면 설명 Frame. Section별로 하나의 화면으로 등록",
+    "v.3 에이전트 기준. v.3A 개편 화면은 별도 제공 예정"
+  ]
+}
