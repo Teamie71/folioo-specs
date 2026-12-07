@@ -144,6 +144,24 @@
       "type": "wireframe",
       "feature_id": "FEAT-006",
       "path": "features/FEAT-006/wireframe.json"
+    },
+    {
+      "document_id": "DOC-025",
+      "type": "feature-spec",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/spec.md"
+    },
+    {
+      "document_id": "DOC-026",
+      "type": "screen-description",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/screen-description.md"
+    },
+    {
+      "document_id": "DOC-027",
+      "type": "wireframe",
+      "feature_id": "FEAT-007",
+      "path": "features/FEAT-007/wireframe.json"
     }
   ]
 }

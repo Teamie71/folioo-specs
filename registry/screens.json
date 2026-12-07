@@ -146,6 +146,30 @@
       "path": "features/FEAT-006/screen-description.md",
       "status": "deprecated",
       "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-023",
+      "feature_id": "FEAT-007",
+      "name": "이용권 구매",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-024",
+      "feature_id": "FEAT-007",
+      "name": "이용권 거래 내역",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-025",
+      "feature_id": "FEAT-007",
+      "name": "환불 신청",
+      "path": "features/FEAT-007/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003"
     }
   ]
 }

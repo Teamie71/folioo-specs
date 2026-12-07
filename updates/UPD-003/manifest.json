@@ -229,6 +229,41 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-007",
+      "change_type": "폐기",
+      "inherited_from": {
+        "update_id": "UPD-001",
+        "ref": null
+      },
+      "changes": [
+        {
+          "summary": "이용권 폐기에 따라 이용권 구매·거래 내역·환불 신청 폐기. 폐기 표시 추가, 본문은 v.1 레거시 유지",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-025",
+              "path": "features/FEAT-007/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-026",
+              "path": "features/FEAT-007/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-027",
+              "path": "features/FEAT-007/wireframe.json",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

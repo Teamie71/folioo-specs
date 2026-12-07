@@ -138,6 +138,38 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-007",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 이용권 구매·거래 내역·환불 신청 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합, v.1.17 기준 화면요소 번호 정정",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-025",
+              "path": "features/FEAT-007/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-026",
+              "path": "features/FEAT-007/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-027",
+              "path": "features/FEAT-007/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

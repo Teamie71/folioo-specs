@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "document_id": "DOC-027",
+  "feature_id": "FEAT-007",
+  "version_policy": "legacy",
+  "version": "v.1.17",
+  "source_version": "v.1.17",
+  "figma": {
+    "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+    "file_name": "화면설계서 v.1",
+    "file_version_id": null,
+    "pages": [
+      {
+        "node_id": "3132:4255",
+        "name": "v.1.16 (2026.03.01)",
+        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
+      },
+      {
+        "node_id": "3308:6437",
+        "name": "v.1.17",
+        "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437"
+      }
+    ]
+  },
+  "screens": [
+    {
+      "screen_id": "SCR-023",
+      "name": "이용권 구매",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:8550",
+      "frame_node_id": "3132:8622",
+      "description_node_id": "3132:8581",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-8550",
+      "image_path": "assets/wireframes/SCR-023.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 4795
+      },
+      "auxiliary_nodes": [
+        {
+          "name": "event",
+          "page_node_id": "3308:6437",
+          "node_id": "3343:4418",
+          "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3343-4418",
+          "image_path": "assets/wireframes/SCR-023-event.png"
+        }
+      ]
+    },
+    {
+      "screen_id": "SCR-024",
+      "name": "이용권 거래 내역",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:11870",
+      "frame_node_id": "3132:11940",
+      "description_node_id": "3132:11901",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11870",
+      "image_path": "assets/wireframes/SCR-024.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 1480
+      },
+      "auxiliary_nodes": []
+    },
+    {
+      "screen_id": "SCR-025",
+      "name": "환불 신청",
+      "page_node_id": "3132:4255",
+      "description_frame_node_id": "3132:11595",
+      "frame_node_id": "3132:11703",
+      "description_node_id": "3132:11626",
+      "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11595",
+      "image_path": "assets/wireframes/SCR-025.png",
+      "image_region": {
+        "basis": "description_frame",
+        "x": 11,
+        "y": 131,
+        "width": 2114,
+        "height": 3805
+      },
+      "auxiliary_nodes": []
+    }
+  ],
+  "source_notes": [
+    "v.1 화면설계서는 기능 Section 없이 페이지별 「화면 설명 Frame」(프로젝트명·페이지 경로·화면 설명 열 포함)으로 구성. 화면 이미지는 해당 Frame 안 화면 영역을 번호 마킹과 함께 추출",
+    "같은 페이지에 화면 설명 Frame 밖 단독 화면 Frame이 별도로 있으나, 기획 담당자 결정(2026-12-07)으로 화면 설명 Frame 안 화면을 기준 이미지로 사용",
+    "v.1.17 페이지는 변경·추가 화면만 포함. v.1.16 페이지 기준에 병합"
+  ]
+}
