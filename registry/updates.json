@@ -3,6 +3,14 @@
   "current_update_id": "UPD-003A",
   "updates": [
     {
+      "update_id": "UPD-001",
+      "title": "v.1",
+      "path": "updates/UPD-001/PRD.md",
+      "prd_document_id": "DOC-014",
+      "ia_path": "updates/UPD-001/IA.md",
+      "ia_document_id": "DOC-015"
+    },
+    {
       "update_id": "UPD-003",
       "title": "v.3",
       "path": "updates/UPD-003/PRD.md",
