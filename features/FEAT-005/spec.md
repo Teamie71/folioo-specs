@@ -294,13 +294,13 @@ source_version: null
   
   ```json
   {
-    "total_score": 77,
-    "assessment": "F",
+    "total_score": 82,
+    "assessment": "B",
     "deductions": [
       {
         "category": "데이터 무결성",
-        "error_type": "할루시네이션",
-        "deduction_point": -20,
+        "error_type": "팩트 왜곡",
+        "deduction_point": -15,
         "reason": "원문에는 '3개월'로 되어 있으나 결과에는 '6개월'로 왜곡됨."
       },
       {

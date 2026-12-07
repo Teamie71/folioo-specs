@@ -156,7 +156,7 @@
       "change_type": "폐기",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": [
         {
@@ -173,13 +173,13 @@
             {
               "document_id": "DOC-017",
               "path": "features/FEAT-004/screen-description.md",
-              "version_before": "v.1.16",
+              "version_before": null,
               "version_after": "v.1.16"
             },
             {
               "document_id": "DOC-018",
               "path": "features/FEAT-004/wireframe.json",
-              "version_before": "v.1.16",
+              "version_before": null,
               "version_after": "v.1.16"
             }
           ]
@@ -191,7 +191,7 @@
       "change_type": "일부 수정",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
     },
@@ -200,7 +200,7 @@
       "change_type": "폐기",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": [
         {
@@ -217,13 +217,13 @@
             {
               "document_id": "DOC-023",
               "path": "features/FEAT-006/screen-description.md",
-              "version_before": "v.1.16",
+              "version_before": null,
               "version_after": "v.1.16"
             },
             {
               "document_id": "DOC-024",
               "path": "features/FEAT-006/wireframe.json",
-              "version_before": "v.1.16",
+              "version_before": null,
               "version_after": "v.1.16"
             }
           ]
@@ -235,7 +235,7 @@
       "change_type": "폐기",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": [
         {
@@ -252,13 +252,13 @@
             {
               "document_id": "DOC-026",
               "path": "features/FEAT-007/screen-description.md",
-              "version_before": "v.1.17",
+              "version_before": null,
               "version_after": "v.1.17"
             },
             {
               "document_id": "DOC-027",
               "path": "features/FEAT-007/wireframe.json",
-              "version_before": "v.1.17",
+              "version_before": null,
               "version_after": "v.1.17"
             }
           ]
@@ -270,7 +270,7 @@
       "change_type": "폐기",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": [
         {
@@ -287,13 +287,13 @@
             {
               "document_id": "DOC-029",
               "path": "features/FEAT-008/screen-description.md",
-              "version_before": "v.1.17",
+              "version_before": null,
               "version_after": "v.1.17"
             },
             {
               "document_id": "DOC-030",
               "path": "features/FEAT-008/wireframe.json",
-              "version_before": "v.1.17",
+              "version_before": null,
               "version_after": "v.1.17"
             }
           ]
@@ -305,7 +305,7 @@
       "change_type": "일부 수정",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
     },
@@ -314,7 +314,7 @@
       "change_type": "유지",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
     },
@@ -323,7 +323,7 @@
       "change_type": "유지",
       "inherited_from": {
         "update_id": "UPD-001",
-        "ref": null
+        "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
       "changes": []
     }

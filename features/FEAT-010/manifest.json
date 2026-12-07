@@ -25,7 +25,7 @@
       "type": "feature-spec",
       "path": "spec.md",
       "version": null,
-      "repository_content_sha256": "a3e705a063ccbf4a1339f5f681f4f05a94de0af65b3d5c67329ce427b7364696",
+      "repository_content_sha256": "30539246b519ae9ec2e86c5d422089a642c764e22d3a84ec953e7620abbaaaf9",
       "source_type": "repository",
       "source_version": null,
       "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
@@ -69,7 +69,7 @@
       "type": "wireframe",
       "path": "wireframe.json",
       "version": "v.1.16",
-      "repository_content_sha256": "0337394190ee8ad795eb0309aa873408fb8296634e2777a9904ae30deb52547d",
+      "repository_content_sha256": "fc6146c3e9d5657ec5a87564040646474b361e2972d7eb0d9c2c674ecab9f805",
       "source_type": "figma",
       "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
       "previous_source_url": null,
