@@ -106,6 +106,11 @@ folioo-specs/
 │   ├── documents.json                  # 문서 ID와 위치
 │   ├── features.json                   # 기능 ID와 위치
 │   └── screens.json                    # 화면 ID와 위치
+├── scripts/
+│   └── check_specs.py                  # 기획 정합성 검사 (읽기 전용)
+├── .github/
+│   └── workflows/
+│       └── check-specs.yml             # PR·main 정합성 검사 실행
 ├── README.md                           # 레포 소개와 문서 탐색
 ├── AGENTS.md                           # 문서 편집·관리·커밋·PR 기준
 ├── .coderabbit.yaml                    # CodeRabbit 설정
