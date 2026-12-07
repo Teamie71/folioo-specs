@@ -20,6 +20,7 @@ revision_status: source-synced
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
 - 원문: [Figma 맵 뷰](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632) · [리스트 뷰](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3326) · [대기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3981) · [Notion 템플릿](https://app.notion.com/p/47966be5909b831298fd8184a483ef24)
 - 원문 수집 정보: [manifest.json](manifest.json)
+- 도입: v.3
 
 ## 기능 개요
 

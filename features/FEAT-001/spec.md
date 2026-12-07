@@ -18,6 +18,7 @@ source_version: "v.1"
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
 - 참고 데이터: [직무 찾기 DB](#직무-찾기-db) (`assets/data/`)
 - 원문: [Notion 직무 찾기](https://app.notion.com/p/1a366be5909b82818f3a01b2f2da4d84) · 원문 수집 정보: [manifest.json](manifest.json)
+- 도입: v.3
 
 ## 1. 기능 개요
 
