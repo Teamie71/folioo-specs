@@ -113,7 +113,7 @@
         },
         {
           "summary": "로그인 안내 모달 (공통 5) 참조를 레포에 등록한 v.3 공통(FEAT-012)으로 연결",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -164,7 +164,7 @@
         },
         {
           "summary": "공통 화면 참조를 레포에 등록한 v.3 공통(FEAT-012)으로 연결",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -190,7 +190,7 @@
       "changes": [
         {
           "summary": "v.3 경험정리 에이전트 레거시 최초 등록. Notion 에이전트 요구사항(1번부터)·FigJam 에이전트 구조와 Figma 화면설계서 v.3.9 에이전트·카카오톡 연동 화면 반영, 확정 정정 사항의 원문 동기화",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -260,7 +260,7 @@
       "changes": [
         {
           "summary": "v.3 업데이트: Figma 화면설계서 v.3.9의 메인·지원 정보·포트폴리오 선택 설명 갱신과 버전별 원문 번호 연결, 텍스트형 포트폴리오·이용권 차감·JD 이미지·피드백 이벤트 모달 등 v.3.9 화면에서 사라진 요소 삭제 처리, 전 화면 이미지를 v.3.9로 교체하고 이전 번호 이미지 보관, 기능명세에 v.3 변경 사항 명시",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -390,7 +390,7 @@
         },
         {
           "summary": "폐기 표시의 대체 대상을 레포에 등록한 FEAT-012 공통 (v.3)으로 연결",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -419,7 +419,7 @@
       "changes": [
         {
           "summary": "v.3 업데이트: Figma 화면설계서 v.3.9의 직무 찾기 카드·테스트 시작하기·FAQ 추가, 인사이트 로그 영역 삭제 처리, 화면 이미지 v.3.9 교체와 이전 번호 이미지 보관",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -463,7 +463,7 @@
       "changes": [
         {
           "summary": "v.3 업데이트: Figma 화면설계서 v.3.9의 제출 버튼 활성화 조건·페이지 경로 갱신, 보상 지급 안내 모달·미선택 오류 삭제 처리, 화면 이미지 v.3.9 교체와 이전 번호 이미지 보관",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
@@ -495,7 +495,7 @@
       "changes": [
         {
           "summary": "v.3 공통 레거시 최초 등록. Figma 화면설계서 v.3.9 공통 Section 반영, 확정 정정 사항의 원문 동기화, FEAT-008 대체 관계 연결",
-          "pull_request": null,
+          "pull_request": 20,
           "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
           "documents": [
             {
