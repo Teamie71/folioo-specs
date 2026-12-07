@@ -4,9 +4,7 @@ document_type: screen-description
 feature_id: FEAT-005
 update_id: UPD-003
 version: "v.3.9"
-source_version: "v.3.9"
 revision_status: source-synced
-wireframe_version: "v.3.9"
 ---
 
 # 포트폴리오 첨삭 화면 설명

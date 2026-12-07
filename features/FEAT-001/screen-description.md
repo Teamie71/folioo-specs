@@ -4,8 +4,6 @@ document_type: screen-description
 feature_id: FEAT-001
 update_id: UPD-003
 version: "v.3.9"
-source_version: "v.3.9"
-wireframe_version: "v.3.9"
 ---
 
 # 직무 찾기 화면 설명

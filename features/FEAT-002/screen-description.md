@@ -4,9 +4,7 @@ document_type: screen-description
 feature_id: FEAT-002
 update_id: UPD-003
 version: "v.3.9"
-source_version: "v.3.9"
 revision_status: source-synced
-wireframe_version: "v.3.9"
 ---
 
 # 경험 정리 화면 설명

@@ -4,9 +4,7 @@ document_type: screen-description
 feature_id: FEAT-010
 update_id: UPD-001
 version: "v.1.16"
-source_version: "v.1.16"
 revision_status: source-synced
-wireframe_version: "v.1.16"
 ---
 
 # 계정 화면 설명

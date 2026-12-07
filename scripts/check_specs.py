@@ -133,6 +133,9 @@ for path in sorted(glob.glob("features/*/manifest.json")):
         if doc_version != "__none__" and doc_version != doc.get("version"):
             err(f"{path}: {did} version 불일치 (manifest {doc.get('version')}, 문서 {doc_version})")
         if doc.get("type") in ("screen-description", "wireframe"):
+            for key in ("source_version", "wireframe_version"):
+                if key in doc:
+                    err(f"{path}: {did} 화면설계서 버전을 {key}로 반복 기록 (version 하나만 사용)")
             ver = doc.get("version")
             if ver is not None and not SCREEN_VERSION.fullmatch(ver):
                 err(f"{path}: {did} 화면설계서 버전 형식 오류 ({ver}, v.<업데이트>.<순번>)")
@@ -143,9 +146,13 @@ for path in sorted(glob.glob("features/*/manifest.json")):
         if "version_policy" in wf_data:
             err(f"{wf_path}: 삭제된 version_policy 기록")
         wf_version = wf_data.get("version")
-        for key in ("version", "wireframe_version"):
-            if sd_fm.get(key) and sd_fm.get(key) != wf_version:
-                err(f"{sd_path}: {key} {sd_fm.get(key)}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
+        if sd_fm.get("version") != wf_version:
+            err(f"{sd_path}: version {sd_fm.get('version')}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
+        for key in ("source_version", "wireframe_version"):
+            if key in sd_fm:
+                err(f"{sd_path}: 화면설계서 버전을 {key}로 반복 기록 (version 하나만 사용)")
+            if key in wf_data:
+                err(f"{wf_path}: 화면설계서 버전을 {key}로 반복 기록 (version 하나만 사용)")
     recorded = set()
     for asset in data.get("assets", []):
         recorded.add(asset.get("path"))

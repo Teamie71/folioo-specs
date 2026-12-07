@@ -4,9 +4,7 @@ document_type: screen-description
 feature_id: FEAT-003
 update_id: UPD-003
 version: "v.3.9"
-source_version: "v.3.9"
 revision_status: source-synced
-wireframe_version: "v.3.9"
 ---
 
 # 경험정리 에이전트 (v.3) 화면 설명
