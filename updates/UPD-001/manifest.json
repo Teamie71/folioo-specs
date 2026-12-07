@@ -36,8 +36,9 @@
       "collected_at": "2026-12-07T08:08:26Z",
       "source_content_sha256": "e6053930a8364fec79f9799f329b98fd8a4131d441ba0bef807e550e55bd9b0c",
       "source_content_basis": "v.1 페이지 프레임 10:160의 IA 도형 36개 [node ID, 텍스트, x, y, 상자 형태], 연결선 20개 [node ID, x, y, 길이, 회전], 범례 4개 [node ID, 상자 형태, 텍스트] 배열 JSON. 좌표·길이·회전은 정수 반올림, 키 순서 shapes·lines·legend, 공백 없는 UTF-8 직렬화",
-      "repository_content_sha256": "534d8c48f3d017b67f2730978a7c033fff0646f2600f7cbb1439a16caf0e8ba6",
-      "source_change_note": "2026-12-07 원문 정정: 「내부 포트폴리오」를 「텍스트형 포트폴리오」, 「포트폴리오 업로드」를 「PDF 포트폴리오 업로드」로 명칭 변경, IA와 범례를 프레임 10:160으로 묶음"
+      "repository_content_sha256": "6a625931c6bc1fd473a544e778a54ee2f7de3af44b82201eca74edfa15481d38",
+      "source_change_note": "2026-12-07 원문 정정: 「내부 포트폴리오」를 「텍스트형 포트폴리오」, 「포트폴리오 업로드」를 「PDF 포트폴리오 업로드」로 명칭 변경, IA와 범례를 프레임 10:160으로 묶음",
+      "interpretation_note": "이용권 최상위메뉴와 프로필의 이용권 거래 내역은 v.1 미출시 (기획 담당자 확인, 2026-12-07). 원문 IA에는 미출시 표시 없음"
     }
   ],
   "features": [],
