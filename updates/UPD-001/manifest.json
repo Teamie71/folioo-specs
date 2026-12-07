@@ -74,6 +74,38 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-005",
+      "change_type": "신규",
+      "inherited_from": null,
+      "changes": [
+        {
+          "summary": "v.1 포트폴리오 첨삭 레거시 최초 등록. Figma 화면설계서 v.1.16·v.1.17 병합과 Notion 기업 분석 정보 생성·포트폴리오 구조화·포트폴리오 첨삭 요구사항(1번부터) 반영, 확정 정정 사항의 원문 동기화",
+          "pull_request": null,
+          "base_commit": "adde80de0eeaf0918cad8b4804e3609853a24e70",
+          "documents": [
+            {
+              "document_id": "DOC-019",
+              "path": "features/FEAT-005/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-020",
+              "path": "features/FEAT-005/screen-description.md",
+              "version_before": null,
+              "version_after": "v.1.17"
+            },
+            {
+              "document_id": "DOC-021",
+              "path": "features/FEAT-005/wireframe.json",
+              "version_before": null,
+              "version_after": "v.1.17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": [

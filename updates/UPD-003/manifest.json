@@ -185,6 +185,15 @@
           ]
         }
       ]
+    },
+    {
+      "feature_id": "FEAT-005",
+      "change_type": "일부 수정",
+      "inherited_from": {
+        "update_id": "UPD-001",
+        "ref": null
+      },
+      "changes": []
     }
   ],
   "assets": [

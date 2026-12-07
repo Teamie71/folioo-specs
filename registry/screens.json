@@ -94,6 +94,42 @@
       "path": "features/FEAT-004/screen-description.md",
       "status": "deprecated",
       "deprecated_in": "UPD-003"
+    },
+    {
+      "screen_id": "SCR-015",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 메인",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-016",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 지원 정보",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-017",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 포트폴리오 선택",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-018",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 기업 분석",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-019",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 첨삭 생성 대기",
+      "path": "features/FEAT-005/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-020",
+      "feature_id": "FEAT-005",
+      "name": "포트폴리오 첨삭 - 첨삭 결과",
+      "path": "features/FEAT-005/screen-description.md"
     }
   ]
 }

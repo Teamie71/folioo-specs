@@ -33,6 +33,13 @@
       "manifest_path": "features/FEAT-004/manifest.json",
       "deprecated_in": "UPD-003",
       "replaced_by": "FEAT-002"
+    },
+    {
+      "feature_id": "FEAT-005",
+      "title": "포트폴리오 첨삭",
+      "status": "active",
+      "path": "features/FEAT-005/spec.md",
+      "manifest_path": "features/FEAT-005/manifest.json"
     }
   ]
 }

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-005",
+  "title": "포트폴리오 첨삭",
+  "version_policy": "legacy",
+  "last_changed_update_id": "UPD-001",
+  "status": "active",
+  "planning_refs": [
+    {
+      "document_id": "DOC-014",
+      "type": "prd",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/PRD.md"
+    },
+    {
+      "document_id": "DOC-015",
+      "type": "ia",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/IA.md"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-019",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "version": null,
+      "repository_content_sha256": "a8bcf4d18ebdbc5b126800fc7842bc1148e2ec7629ce63c09916aabbd2cf9e41",
+      "source_type": "notion",
+      "source_version": null,
+      "sources": [
+        {
+          "source_url": "https://app.notion.com/p/a6f66be5909b8218a400818c5831df48",
+          "previous_source_url": null,
+          "source_page_id": "a6f66be5-909b-8218-a400-818c5831df48",
+          "source_title": "요구사항",
+          "source_label": "기업 분석 정보 생성 요구사항",
+          "source_last_edited_at": "2026-10-05T05:31:19.646Z",
+          "collected_at": "2026-12-07T10:20:00Z",
+          "source_content_sha256": "efb74295978ae901a347a1f8e4436b8aa8a01db87e2181ad485ca4e8e1a51c99",
+          "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
+        },
+        {
+          "source_url": "https://app.notion.com/p/c9366be5909b82bd982b016b0fa0362e",
+          "previous_source_url": null,
+          "source_page_id": "c9366be5-909b-82bd-982b-016b0fa0362e",
+          "source_title": "요구사항",
+          "source_label": "포트폴리오 구조화 요구사항",
+          "source_last_edited_at": "2026-12-07T10:41:33.928Z",
+          "collected_at": "2026-12-07T10:20:00Z",
+          "source_content_sha256": "8960bf714cb99c4e377297ce8086b0823e77bda21b7045116c4fd13777c8dfe1",
+          "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
+        },
+        {
+          "source_url": "https://app.notion.com/p/4a966be5909b83bbbd9501ddc6df55c1",
+          "previous_source_url": null,
+          "source_page_id": "4a966be5-909b-83bb-bd95-01ddc6df55c1",
+          "source_title": "요구사항",
+          "source_label": "포트폴리오 첨삭 요구사항",
+          "source_last_edited_at": "2026-12-07T10:35:42.352Z",
+          "collected_at": "2026-12-07T10:20:00Z",
+          "source_content_sha256": "81be499d6a4ab7f6b56afa9e91c2e51b28f8c1bc65c87741171b8983d553bff3",
+          "source_content_basis": "Notion 페이지 블록 트리를 깊이 우선으로 순회한 [깊이, 블록 유형, title 텍스트(굵게 ** · 코드 ` 표기 포함, 표 행은 빈 값)] 탭 구분 행의 줄바꿈 연결 UTF-8 (하위 페이지 내부 제외)"
+        }
+      ],
+      "source_note": "연결된 Notion 워크스페이스 밖의 페이지로 앱 내 브라우저에서 수집. 「0. 실험 기록」과 상단 안내 callout은 제외하고 1번 섹션부터 반영. 품질 평가 프롬프트는 생성 기준과 구분한 별도 절에 배치. 기업 분석 정보의 외부 참고 링크(‣) 제외",
+      "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
+      "source_change_note": "2026-12-07 원문 정정: 포트폴리오 구조화 기타의 「5개 이상의 활동」을 「5개 초과의 활동」으로 정정; 포트폴리오 구조화 품질 평가 프롬프트의 JSON 예시 total_score를 감점 내역에 맞춰 77, assessment를 F로 정정하고 주석을 제거해 허용 값·항목 안내를 예시 밖으로 이동; 포트폴리오 첨삭 품질 평가 프롬프트의 JSON 예시 total_score를 80으로 정정, target 주석을 제거하고 허용 값 안내를 예시 밖으로 이동 (v.1 PRD 수정과 일치)"
+    },
+    {
+      "document_id": "DOC-020",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "version": "v.1.17",
+      "wireframe_version": "v.1.17",
+      "repository_content_sha256": "a86a8be896b7e24abd1c352a06379a8f514a8ef82836366610740326ee6281a6",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255",
+        "3308:6437"
+      ],
+      "source_page_names": [
+        "v.1.16 (2026.03.01)",
+        "v.1.17"
+      ],
+      "source_frame_node_ids": [
+        "3132:8086",
+        "3132:10777",
+        "3132:12996",
+        "3132:9357",
+        "3132:11410",
+        "3132:10351"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T10:20:00Z",
+      "source_content_sha256": "e7d2889c44875698f9fbfb40aae1e89690a47d9cc02a29e8276e30f323f4f67b",
+      "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명] 배열 JSON (v.1.17 병합·정정 반영 후, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    },
+    {
+      "document_id": "DOC-021",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "version": "v.1.17",
+      "repository_content_sha256": "fa5eaa3c81a65137ada18714fb259095428e1b5e1e518bce110cb9f8055685ea",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255",
+        "3308:6437"
+      ],
+      "source_page_names": [
+        "v.1.16 (2026.03.01)",
+        "v.1.17"
+      ],
+      "source_frame_node_ids": [
+        "3132:8086",
+        "3132:10777",
+        "3132:12996",
+        "3132:9357",
+        "3132:11410",
+        "3132:10351"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T10:20:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    }
+  ],
+  "related_files": {
+    "elements": "elements.json"
+  },
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-015.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-8086",
+      "source_node_id": "3132:8086",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 2834,
+      "sha256": "5ebd325a41e797526092ec4c00ab219d6fedcfce8b878a3e7819a18e58dbc880",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-016.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-10777",
+      "source_node_id": "3132:10777",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 6223,
+      "sha256": "e7652b57c4cdbfc8919ecc2817932d446370513e82bc1eedbf8385bda100c6ff",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-017.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-12996",
+      "source_node_id": "3132:12996",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 9681,
+      "sha256": "49439265dcb10a945b3c2198fc4a95408e4045b6cf90d4270b20ade025c8ccf6",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-018.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-9357",
+      "source_node_id": "3132:9357",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 3876,
+      "sha256": "762b74e692c1747c6a9b458e0a6f7d4aa599442605674fb341ab918f1723ded0",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-019.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11410",
+      "source_node_id": "3132:11410",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 2059,
+      "sha256": "7f74951cf6261999c3807b41c4e8203fd2ab4da097b2f6721f10fc2cb98007df",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-020.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-10351",
+      "source_node_id": "3132:10351",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 6226,
+      "sha256": "a9ab0636349becebf74938732022b8bcb327830cfa9916b351839d00bb6b16d7",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-020-guide-empty.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6438",
+      "source_node_id": "3308:6438",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 1920,
+      "height": 1852,
+      "sha256": "605d11e0d927c81cbbbedf674ec44b88dd5fc885f28b2aaa8914d9ccdf5a49be",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. v.1.17 Frame과 내부 화면요소 번호 마킹(11) 포함"
+    }
+  ]
+}
