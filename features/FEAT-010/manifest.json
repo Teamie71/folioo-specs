@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-010",
+  "title": "계정",
+  "version_policy": "legacy",
+  "last_changed_update_id": "UPD-001",
+  "status": "active",
+  "planning_refs": [
+    {
+      "document_id": "DOC-014",
+      "type": "prd",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/PRD.md"
+    },
+    {
+      "document_id": "DOC-015",
+      "type": "ia",
+      "update_id": "UPD-001",
+      "path": "updates/UPD-001/IA.md"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-034",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "version": null,
+      "repository_content_sha256": "a3e705a063ccbf4a1339f5f681f4f05a94de0af65b3d5c67329ce427b7364696",
+      "source_type": "repository",
+      "source_version": null,
+      "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
+    },
+    {
+      "document_id": "DOC-035",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "version": "v.1.16",
+      "wireframe_version": "v.1.16",
+      "repository_content_sha256": "9e4ddb5649451492eddab9cd533325a364be4bbecfefa09cacdc1e69f8faf03f",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255"
+      ],
+      "source_page_names": [
+        "v.1.16 (2026.03.01)"
+      ],
+      "source_frame_node_ids": [
+        "3132:11156",
+        "3132:11536",
+        "3132:14169"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T10:20:00Z",
+      "source_content_sha256": "f6fb678052070a921f4d30d8409c0b037bbf53217827876f194018d1427634c5",
+      "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명] 배열 JSON (v.1.17 병합·정정 반영 후, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    },
+    {
+      "document_id": "DOC-036",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "version": "v.1.16",
+      "repository_content_sha256": "0337394190ee8ad795eb0309aa873408fb8296634e2777a9904ae30deb52547d",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255"
+      ],
+      "source_page_names": [
+        "v.1.16 (2026.03.01)"
+      ],
+      "source_frame_node_ids": [
+        "3132:11156",
+        "3132:11536",
+        "3132:14169"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T10:20:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    }
+  ],
+  "related_files": {
+    "elements": "elements.json"
+  },
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-028.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11156",
+      "source_node_id": "3132:11156",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 1244,
+      "sha256": "9908d0baa6f8636e80a03fa8a83be1a05f7da414c6c58b94af2f6354c6a19162",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-029.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-11536",
+      "source_node_id": "3132:11536",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 1224,
+      "sha256": "a8018b5d1e53c37c2bf181aad8160cc25c689acb9877a27e41f2d2e58e41c145",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-030.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-14169",
+      "source_node_id": "3132:14169",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 5657,
+      "sha256": "257a0422b1442632117858a37ebb2cd4ab90de718d8e9da3a1afaefbd2c6444b",
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    }
+  ]
+}

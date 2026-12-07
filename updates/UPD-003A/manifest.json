@@ -70,6 +70,15 @@
         "ref": null
       },
       "changes": []
+    },
+    {
+      "feature_id": "FEAT-010",
+      "change_type": "유지",
+      "inherited_from": {
+        "update_id": "UPD-003",
+        "ref": null
+      },
+      "changes": []
     }
   ],
   "assets": []

@@ -184,6 +184,24 @@
       "feature_id": "FEAT-009",
       "name": "랜딩페이지",
       "path": "features/FEAT-009/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-028",
+      "feature_id": "FEAT-010",
+      "name": "로그인",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-029",
+      "feature_id": "FEAT-010",
+      "name": "약관",
+      "path": "features/FEAT-010/screen-description.md"
+    },
+    {
+      "screen_id": "SCR-030",
+      "feature_id": "FEAT-010",
+      "name": "회원 탈퇴",
+      "path": "features/FEAT-010/screen-description.md"
     }
   ]
 }

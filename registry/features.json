@@ -74,6 +74,13 @@
       "status": "active",
       "path": "features/FEAT-009/spec.md",
       "manifest_path": "features/FEAT-009/manifest.json"
+    },
+    {
+      "feature_id": "FEAT-010",
+      "title": "계정",
+      "status": "active",
+      "path": "features/FEAT-010/spec.md",
+      "manifest_path": "features/FEAT-010/manifest.json"
     }
   ]
 }

@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-010",
+  "source_version": "v.1.16",
+  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
+  "marker_scope_values": {
+    "frame": "화면 Frame 내부 마킹",
+    "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
+  },
+  "elements": [
+    {
+      "element_ref": "SCR-028#1",
+      "screen_id": "SCR-028",
+      "source_label": "1",
+      "name": "서비스 로고",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11217",
+      "description_number_node_id": "3132:11220",
+      "scenario_text_node_ids": [
+        "3132:11216"
+      ],
+      "marker_node_ids": [
+        "3132:11266"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#2",
+      "screen_id": "SCR-028",
+      "source_label": "2",
+      "name": "카카오 로그인 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11224",
+      "description_number_node_id": "3132:11227",
+      "scenario_text_node_ids": [
+        "3132:11223"
+      ],
+      "marker_node_ids": [
+        "3132:11263"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#3",
+      "screen_id": "SCR-028",
+      "source_label": "3",
+      "name": "구글 로그인 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11231",
+      "description_number_node_id": "3132:11234",
+      "scenario_text_node_ids": [
+        "3132:11230"
+      ],
+      "marker_node_ids": [
+        "3132:11269"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#4",
+      "screen_id": "SCR-028",
+      "source_label": "4",
+      "name": "네이버 로그인 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11238",
+      "description_number_node_id": "3132:11241",
+      "scenario_text_node_ids": [
+        "3132:11237"
+      ],
+      "marker_node_ids": [
+        "3132:11272"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#5",
+      "screen_id": "SCR-028",
+      "source_label": "5",
+      "name": "서비스 이용 약관 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11245",
+      "description_number_node_id": "3132:11248",
+      "scenario_text_node_ids": [
+        "3132:11244"
+      ],
+      "marker_node_ids": [
+        "3132:11275"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#6",
+      "screen_id": "SCR-028",
+      "source_label": "6",
+      "name": "개인정보 처리방침 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11252",
+      "description_number_node_id": "3132:11255",
+      "scenario_text_node_ids": [
+        "3132:11251"
+      ],
+      "marker_node_ids": [
+        "3132:11278"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-028#7",
+      "screen_id": "SCR-028",
+      "source_label": "7",
+      "name": "마케팅 정보 수신 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11259",
+      "description_number_node_id": "3132:11262",
+      "scenario_text_node_ids": [
+        "3132:11258"
+      ],
+      "marker_node_ids": [
+        "3132:11281"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-029#1",
+      "screen_id": "SCR-029",
+      "source_label": "1",
+      "name": "뒤로가기 아이콘",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:11588",
+      "description_number_node_id": "3132:11591",
+      "scenario_text_node_ids": [
+        "3132:11587"
+      ],
+      "marker_node_ids": [
+        "3132:11592"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#1",
+      "screen_id": "SCR-030",
+      "source_label": "1",
+      "name": "‘개인정보처리방침’ 텍스트 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14204",
+      "description_number_node_id": "3132:14207",
+      "scenario_text_node_ids": [
+        "3132:14203"
+      ],
+      "marker_node_ids": [
+        "3132:14411"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#2",
+      "screen_id": "SCR-030",
+      "source_label": "2",
+      "name": "동의 체크박스",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14211",
+      "description_number_node_id": "3132:14214",
+      "scenario_text_node_ids": [
+        "3132:14210"
+      ],
+      "marker_node_ids": [
+        "3132:14414"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3",
+      "screen_id": "SCR-030",
+      "source_label": "3",
+      "name": "탈퇴 사유",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14219",
+      "description_number_node_id": "3132:14222",
+      "scenario_text_node_ids": [
+        "3132:14217",
+        "3132:14218"
+      ],
+      "marker_node_ids": [
+        "3132:14405"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3-1",
+      "screen_id": "SCR-030",
+      "source_label": "3-1",
+      "name": "탈퇴 사유 드롭다운",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14224",
+      "description_number_node_id": "3132:14227",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14417"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3-2",
+      "screen_id": "SCR-030",
+      "source_label": "3-2",
+      "name": "‘이미 취업에 성공했어요.’ 선택 시",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14229",
+      "description_number_node_id": "3132:14232",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14420"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3-3",
+      "screen_id": "SCR-030",
+      "source_label": "3-3",
+      "name": "‘이용권 금액이 너무 비싸요.’ 선택 시",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14234",
+      "description_number_node_id": "3132:14237",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14423"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3-4",
+      "screen_id": "SCR-030",
+      "source_label": "3-4",
+      "name": "‘생성한 결과물이 마음에 들지 않아요.’ 선택 시",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14239",
+      "description_number_node_id": "3132:14242",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14426"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#3-5",
+      "screen_id": "SCR-030",
+      "source_label": "3-5",
+      "name": "‘기타’ 선택 시",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14244",
+      "description_number_node_id": "3132:14247",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14429"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#4",
+      "screen_id": "SCR-030",
+      "source_label": "4",
+      "name": "‘탈퇴하기’ 버튼",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14254",
+      "description_number_node_id": "3132:14257",
+      "scenario_text_node_ids": [
+        "3132:14250",
+        "3132:14251",
+        "3132:14253"
+      ],
+      "marker_node_ids": [
+        "3132:14408"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#4-1",
+      "screen_id": "SCR-030",
+      "source_label": "4-1",
+      "name": "탈퇴 확인 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14259",
+      "description_number_node_id": "3132:14262",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14432"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-030#4-2",
+      "screen_id": "SCR-030",
+      "source_label": "4-2",
+      "name": "탈퇴 완료 모달",
+      "source_page": "v.1.16",
+      "description_text_node_id": "3132:14264",
+      "description_number_node_id": "3132:14267",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "3132:14435"
+      ],
+      "marker_scope": "page",
+      "status": "matched"
+    }
+  ]
+}
