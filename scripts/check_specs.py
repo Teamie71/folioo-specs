@@ -161,6 +161,12 @@ for path in sorted(glob.glob("features/*/manifest.json")):
                 err(f"{sd_path}: update_id {sd_fm.get('update_id')}가 화면설계서 버전 {sd_fm.get('version')}의 업데이트 {expected}와 다름")
         if sd_fm.get("version") != wf_version:
             err(f"{sd_path}: version {sd_fm.get('version')}와 wireframe.json version {wf_version} 불일치 (같은 화면설계서 버전 사용)")
+        figma = wf_data.get("figma") or {}
+        pages = [figma["page"]] if figma.get("page") else figma.get("pages", [])
+        page_versions = [m.group(0) for m in (SCREEN_VERSION.match(p.get("name", "")) for p in pages) if m]
+        latest_page = max(page_versions, key=version_key) if page_versions else None
+        if latest_page and latest_page != wf_version:
+            err(f"{wf_path}: version {wf_version}와 연결한 최신 Figma 페이지 버전 {latest_page} 불일치")
         if "revisions" in wf_data:
             err(f"{wf_path}: revisions[] 대신 previous_versions[] 사용")
         prev_keys = []

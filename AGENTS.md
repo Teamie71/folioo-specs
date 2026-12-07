@@ -67,13 +67,14 @@
 
 - 참고 데이터는 `assets/data/`, 와이어프레임 PNG는 `assets/wireframes/`에서 관리. 자료 이동 시 기존 문서 ID와 내용 유지, 색인·manifest·상대 링크 함께 갱신.
 - 화면 이미지는 `<SCR-ID>.png`, 보조 상태는 `<SCR-ID>-<state-name>.png`, Section 전체는 `overview.png` 사용. 이미지 파일명에 버전을 붙이지 않으며 별도 문서·화면 ID 추가 없이 기존 화면에 연결.
-- 예외: 여러 원문 버전이 반영된 화면은 `<SCR-ID>.png`에 최신 원문 화면을 두고, 최신 이미지에 번호가 없는 유지 요소의 이전 원문 번호 이미지를 `<SCR-ID>-v<원문 버전>.png`(예: `SCR-017-v1.16.png`)로 보관. 해당 버전 번호를 쓰는 행이 화면 설명에 남아 있는 동안만 보관하고, 남지 않으면 파일과 `assets[]` 기록을 삭제. 이전 이미지는 git 이력, 원문 위치는 `wireframe.json`의 Figma node 연결로 조회.
+- 예외: 여러 원문 버전이 반영된 화면은 `<SCR-ID>.png`에 최신 원문 화면을 두고, 최신 이미지에 번호가 없는 유지 요소의 이전 원문 번호 이미지를 `<SCR-ID>-v<원문 버전>.png`(예: `SCR-017-v1.16.png`)로 보관. 해당 버전 번호를 쓰는 행이 화면 설명에 남아 있는 동안만 보관하고, 남지 않으면 파일과 `assets[]` 기록, 화면 설명의 이미지 링크, `wireframe.json` `previous_versions[]`의 해당 `image_path`를 함께 삭제. `previous_versions[]`의 Figma 노드 연결은 유지. 이전 이미지는 git 이력, 원문 위치는 `wireframe.json`의 Figma node 연결로 조회.
 - 화면 이미지에는 화면요소 번호 마킹 포함. Frame 밖 마킹은 Section 렌더에서 해당 화면 영역을 잘라 포함하고 수집 정보에 추출 방식 기록.
 - IA 전체 이미지는 `updates/<UPD-ID>/assets/ia.png` 사용. `IA.md`에 이미지와 Figma 원문 링크 제공, 업데이트 `manifest.json`의 `assets[]`에 화면 이미지와 같은 수집 정보 기록.
 - PRD 본문 첨부 이미지는 `updates/<UPD-ID>/assets/prd/<image-name>.png` 사용. 기능 ID와 연결하지 않고 해당 PRD의 문서 ID로 업데이트 `manifest.json`의 `assets[]`에 출처·크기 기록. 기능에 속한 이미지는 `features/<FEAT-ID>/assets/`에 배치.
 - 여러 화면설계서 버전이 반영된 기능의 `wireframe.json`은 `version`·`figma`·`screens[]`에 최신 버전 화면을 두고, 이전 버전 화면은 `previous_versions[]`에 버전(`version`)·Figma 위치·화면별 이미지 경로와 함께 최신 순으로 기록.
 - `wireframe.json`의 `screens[].image_path`·`auxiliary_nodes[].image_path`·`section_image_path`에 기능 폴더 기준 상대 경로 기록. `manifest.json`의 `assets[]`에 `path`·`source_url`·`source_node_id`·`captured_at`·`width`·`height` 기록.
 - 이미지 파일·연결 경로·수집 정보는 같은 커밋에 반영하고 화면 설명에서 해당 화면 이미지와 Figma 원문 링크 제공.
+- 화면설계서 버전을 올리면 해당 기능 `wireframe.json`의 Figma 페이지·Section·Frame·설명 연결을 새 버전 페이지로 갱신하고, 연결한 최신 Figma 페이지 버전과 `version`을 일치시킴. 화면이 바뀌지 않았으면 PNG와 그 수집 정보는 그대로 사용.
 - 변경된 화면 이미지만 갱신하고 과거 모습은 해당 문서의 변경 PR·병합 커밋으로 조회. 화면 설명만 수정하면 화면별 PNG 유지. Section 전체 이미지는 배치·주석 변경도 반영.
 
 - Figma는 업데이트별 파일 → 버전별 페이지 → 기능 Section → 화면 Frame으로 연결. 여러 기능의 페이지 공유와 기능별 Section 구분을 유지하고 공통 컴포넌트 의존 관계 별도 확인.
