@@ -12,6 +12,7 @@ source_version: "v.1"
 - 기능명세: [spec.md](../spec.md) · 화면 설명: [screen-description.md](../screen-description.md) (SCR-001 메인, SCR-005 대기, SCR-006 결과)
 - 원문: [Notion 직무 찾기 「6. 결과 저장 정책」](https://app.notion.com/p/1a366be5909b82818f3a01b2f2da4d84) · 이전 위치: Figma 화면설계서 v.3 · v.3.9 직무 찾기 결과 화면 설명 「결과 저장」(노드 1677:4845, 정책 이동으로 삭제) · 원문 수집 정보: [manifest.json](../manifest.json)
 - 기능 진입·페이지 이탈 규칙은 Figma 화면 설명(SCR-001 #0, SCR-005 #0)에도 같은 문구로 유지
+- 도입: v.3
 
 ## 결과 저장
 

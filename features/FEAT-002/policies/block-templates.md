@@ -14,6 +14,7 @@ revision_status: source-synced
 - 기능명세: [경험 정리](../spec.md) · 화면 설명: [screen-description.md](../screen-description.md)
 - 원문: [Notion 경험정리 템플릿](https://app.notion.com/p/47966be5909b831298fd8184a483ef24) · 원문 수집 정보: [manifest.json](../manifest.json)
 - 원문 버전: 미기록
+- 도입: v.3
 
 ### 0. 기본 placeholder
 
