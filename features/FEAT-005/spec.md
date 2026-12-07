@@ -11,8 +11,8 @@ source_version: null
 # 포트폴리오 첨삭 기능명세
 
 - 기능: FEAT-005 포트폴리오 첨삭
-- 상위 기획: [v.1 PRD](../../updates/UPD-001/PRD.md) — 5.1 핵심 기능 정의의 「포트폴리오 첨삭」
-- IA: [v.1 IA](../../updates/UPD-001/IA.md) — 「포트폴리오 첨삭」의 새로운 첨삭 의뢰(지원 정보·포트폴리오 선택·기업 분석·첨삭 결과)·나의 첨삭
+- 상위 기획: [v.3 PRD](../../updates/UPD-003/PRD.md) — 2.1의 「3. 포트폴리오 첨삭 → 유지」, 2.2의 「3. 포트폴리오 첨삭」, 3.3 포트폴리오 첨삭 · [v.1 PRD](../../updates/UPD-001/PRD.md) — 5.1 핵심 기능 정의의 「포트폴리오 첨삭」
+- IA: [v.3 IA](../../updates/UPD-003/IA.md) — 「포트폴리오 첨삭」 · [v.1 IA](../../updates/UPD-001/IA.md) — 「포트폴리오 첨삭」의 새로운 첨삭 의뢰(지원 정보·포트폴리오 선택·기업 분석·첨삭 결과)·나의 첨삭
 - 공통 화면: [FEAT-012 공통 (v.3)](../FEAT-012/spec.md) — 사이드바 네비게이션·공통 모달·툴팁·Footer (v.1: [FEAT-008](../FEAT-008/spec.md))
 - 요구사항 원문: [Notion 기업 분석 정보 생성 요구사항](https://app.notion.com/p/a6f66be5909b8218a400818c5831df48)
 - 요구사항 원문: [Notion 포트폴리오 구조화 요구사항](https://app.notion.com/p/c9366be5909b82bd982b016b0fa0362e)
@@ -21,20 +21,15 @@ source_version: null
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
 - 원문: [Figma 화면설계서 v.3 · v.3.9](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · [Figma 화면설계서 v.1 · v.1.16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v.1.17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437)
 - 원문 수집 정보: [manifest.json](manifest.json)
+- 도입: v.1
 
 ## 1. 기능 개요
 
 - 목적
   - 지원 정보·기업 분석을 바탕으로 공고 맞춤형 포트폴리오 첨삭 가이드 제공
-  - 텍스트형 포트폴리오 또는 PDF 포트폴리오(OCR·구조화) 선택
+  - `v.3` PDF 포트폴리오(OCR·구조화)만 첨삭 대상 ([v.3 PRD](../../updates/UPD-003/PRD.md) 2.1 「3. 포트폴리오 첨삭 → 유지」)
 - 상세 범위: SCR-015 포트폴리오 첨삭 - 메인, SCR-016 포트폴리오 첨삭 - 지원 정보, SCR-017 포트폴리오 첨삭 - 포트폴리오 선택, SCR-018 포트폴리오 첨삭 - 기업 분석, SCR-019 포트폴리오 첨삭 - 첨삭 생성 대기, SCR-020 포트폴리오 첨삭 - 첨삭 결과
 - 선택 원문: Figma 화면설계서 v.3 v.3.9. v.3.9 설명이 없는 요소는 Figma 화면설계서 v.1 v.1.16·v.1.17 병합 원문 유지
-- v.3 업데이트: Figma 화면설계서 v.3.9 반영. v.3 변경 사항
-  - 포트폴리오 선택에서 텍스트형 포트폴리오 제외, PDF 포트폴리오만 첨삭 대상 ([v.3 PRD](../../updates/UPD-003/PRD.md) 2.1 「3. 포트폴리오 첨삭 → 유지」)
-  - PDF 텍스트 추출은 앞에서부터 최대 4개 활동까지 (SCR-017 요소 키 7). 아래 3. 포트폴리오 구조화의 「5개」 기준보다 우선
-  - 글자수 제한 완화: JD 텍스트 최대 1000자 (SCR-016 요소 키 4-1), 구조화 상세정보·배운 점 300자, 담당업무·문제해결 700자 (SCR-017 요소 키 8)
-  - 이용권 차감·JD 이미지 업로드 제거 (SCR-016 「v.3.9에서 삭제된 요소」), 저장 가능한 첨삭 30개 (SCR-015 요소 키 1)
-  - 첨삭 결과의 피드백 플로팅 버튼은 [공통 7](../FEAT-012/screen-description.md#scr-032-공통)로 대체, 첫 피드백 제출 이벤트 모달 미사용 (SCR-020 「v.3.9에서 삭제된 요소」)
 
 ## 2. 기업 분석 정보 생성
 
@@ -226,7 +221,7 @@ source_version: null
     - **일반적인 문서 정보**: 파일 경로, 인쇄 날짜, 문서 보안 등급 표시<br>(e.g. Confidential, Internal Use Only)
     - **문장이 아닌 단어의 나열**: 문장 속에서 단어를 나열한 것이 아닌, 문장으로 이루어지지 않은 개별 단어<br>(e.g. 사과 바나나 포도 피망 키위)
 - 기타
-  - 포트폴리오에 5개 초과의 활동이 포함된 경우, 먼저 나오는 5개를 첨삭 대상으로 삼고, 뒤의 활동은 모두 삭제
+  - `v.3` 앞에서부터 최대 4개의 활동까지 텍스트를 추출하여 첨삭 대상으로 삼고, 뒤의 활동은 모두 삭제 ([SCR-017 요소 키 7](screen-description.md))
   - 원문 텍스트의 내용은 모두 유지<br>단, chunking을 통해 개요식 (-)으로 나누어 표시
 
 ### 3-2. 품질 평가

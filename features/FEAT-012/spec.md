@@ -18,6 +18,7 @@ source_version: null
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
 - 원문: [Figma 화면설계서 v.3 · 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)
 - 원문 수집 정보: [manifest.json](manifest.json)
+- 도입: v.3
 
 ## 1. 기능 개요
 
