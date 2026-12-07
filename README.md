@@ -10,6 +10,7 @@
 2. [기능 색인](registry/features.json)에서 해당 기능의 `spec.md`로 이동. 명세 상단에 연결된 상위 기획·공통 정책과 상세 요구사항 확인.
 3. 화면 동작은 `screen-description.md`, 선택 와이어프레임과 화면 이미지는 `wireframe.json`·`assets/wireframes/`에서 함께 확인. 요소 참조는 `elements.json`, 기능 전용 정책은 해당 기능의 `policies/` 참조.
 4. 업데이트 내 기능 변경은 업데이트 `manifest.json`의 `features[]`와 각 기능의 `changes[]`·연결 PR에서 확인. 이전 내용은 해당 문서의 변경 PR과 실제 병합 커밋에서 조회.
+5. 특정 업데이트 기준으로 볼 때는 업데이트를 명시. 기능명세의 `도입: v.N`과 항목 앞 업데이트 배지(예: `` `v.3` ``)로 각 정책이 속한 업데이트 확인. 이후 업데이트 배지 항목은 제외하고, 이후 삭제된 항목은 `changes[]`의 PR에서 확인.
 
 ## 문서 기준
 
@@ -142,7 +143,7 @@ folioo-specs/
 | `screen-description.md` | 화면 설명·정책·예외와 화면요소 ID 참조 |
 | `wireframe.json` | 선택한 Figma 파일·페이지·기능 Section·화면 Frame·버전과 이미지 경로 |
 | `elements.json` | 화면 설명에서 참조하는 요소 ID와 Figma 요소 연결 |
-| `manifest.json` | 원문·내용 해시·선택 버전·관련 파일과 상위 PRD·IA·공통 정책 연결 |
+| `manifest.json` | 원문·원문 내용 해시·선택 버전·관련 파일과 상위 PRD·IA·공통 정책 연결 |
 | `policies/<policy-name>.md` | 기능 전용 정책 |
 | `assets/data/` | 스프레드시트·CSV 등 참고 데이터 |
 | `assets/wireframes/` | 화면·보조 상태·Section의 PNG |
