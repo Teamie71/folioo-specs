@@ -37,7 +37,7 @@
       "change_type": "전면 개편",
       "inherited_from": {
         "update_id": "UPD-003",
-        "ref": null
+        "ref": "8f440d22d4b232b0ae493387b2a6279c39971b04"
       },
       "changes": [
         {
@@ -61,6 +61,24 @@
               "path": "features/FEAT-003/spec.md",
               "version_before": null,
               "version_after": null
+            }
+          ]
+        },
+        {
+          "summary": "v.3A 경험정리 에이전트 명세 복원. v.3 명세는 PR #20 병합 커밋으로 연결하고 v.3 전용 FigJam 구조 이미지 삭제, 화면 설명의 스트리밍 문구 링크를 v.3 명세로 변경",
+          "pull_request": 22,
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
             }
           ]
         }
