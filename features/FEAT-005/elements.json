@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-005",
-  "source_version": "v.1.17",
-  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
+  "source_version": "v.3.9",
+  "reference_rule": "element_ref는 <SCR-ID>#<요소 키>. 요소 키는 처음 등록한 원문의 마킹 번호로 고정하고 이후 버전의 번호는 labels에 기록. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"
@@ -24,7 +24,28 @@
         "3132:8265"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1",
+        "v.3.9": "1"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1",
+          "description_text_node_id": "1677:5218",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:5216",
+            "1677:5217"
+          ],
+          "marker_node_ids": [
+            "1677:5561"
+          ],
+          "marker_scope": "frame"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-015#1-1",
@@ -39,7 +60,25 @@
         "3132:8277"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1-1",
+        "v.3.9": "1-1"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1-1",
+          "description_text_node_id": "1677:5223",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:5785"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-015#2",
@@ -58,7 +97,11 @@
         "3132:8268"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-015#2-1",
@@ -73,7 +116,11 @@
         "3132:8274"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-015#3",
@@ -94,7 +141,11 @@
         "3132:8271"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-015#3-1",
@@ -109,7 +160,11 @@
         "3132:8280"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#0",
@@ -125,7 +180,11 @@
       "marker_node_ids": [],
       "marker_scope": null,
       "status": "description_only",
-      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "labels": {
+        "v.1.16": "0"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#1",
@@ -142,7 +201,11 @@
         "3132:11108"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#1-1",
@@ -157,7 +220,11 @@
         "3132:11126"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#2",
@@ -175,7 +242,11 @@
         "3132:11111"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#3",
@@ -193,7 +264,11 @@
         "3132:11114"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#4",
@@ -210,7 +285,11 @@
         "3132:11117"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4"
+      }
     },
     {
       "element_ref": "SCR-016#4-1",
@@ -227,7 +306,27 @@
         "3132:11123"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "4-1",
+        "v.3.9": "1"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1",
+          "description_text_node_id": "1677:5231",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:5230"
+          ],
+          "marker_node_ids": [
+            "1677:5587"
+          ],
+          "marker_scope": "frame"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-016#4-2",
@@ -248,7 +347,11 @@
         "3132:11144"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4-2"
+      }
     },
     {
       "element_ref": "SCR-016#4-2-1",
@@ -263,7 +366,11 @@
         "3132:11147"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4-2-1"
+      }
     },
     {
       "element_ref": "SCR-016#4-2-2",
@@ -278,7 +385,11 @@
         "3132:11153"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4-2-2"
+      }
     },
     {
       "element_ref": "SCR-016#4-2-3",
@@ -293,7 +404,11 @@
         "3132:11150"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4-2-3"
+      }
     },
     {
       "element_ref": "SCR-016#5",
@@ -314,7 +429,27 @@
         "3132:11120"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5",
+        "v.3.9": "2"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "2",
+          "description_text_node_id": "2210:1147",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "2210:1146"
+          ],
+          "marker_node_ids": [
+            "2210:1180"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-016#5-1",
@@ -329,7 +464,11 @@
         "3132:11129"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-1"
+      }
     },
     {
       "element_ref": "SCR-016#5-2",
@@ -344,7 +483,11 @@
         "3132:11132"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5-2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#5-3",
@@ -359,7 +502,11 @@
         "3132:11135"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5-3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#5-4",
@@ -374,7 +521,11 @@
         "3132:11138"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5-4"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-016#5-5",
@@ -389,7 +540,11 @@
         "3132:11141"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-5"
+      }
     },
     {
       "element_ref": "SCR-017#0",
@@ -405,7 +560,11 @@
       "marker_node_ids": [],
       "marker_scope": null,
       "status": "description_only",
-      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "labels": {
+        "v.1.16": "0"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#1",
@@ -422,7 +581,11 @@
         "3132:13546"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#2",
@@ -439,7 +602,11 @@
         "3132:13549"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#2-1",
@@ -454,7 +621,11 @@
         "3132:13570"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#3",
@@ -471,7 +642,11 @@
         "3132:13552"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "3"
+      }
     },
     {
       "element_ref": "SCR-017#3-1",
@@ -488,7 +663,11 @@
         "3132:13573"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "3-1"
+      }
     },
     {
       "element_ref": "SCR-017#3-2",
@@ -503,7 +682,11 @@
         "3132:13576"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "3-2"
+      }
     },
     {
       "element_ref": "SCR-017#4",
@@ -520,7 +703,11 @@
         "3132:13567"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "4"
+      }
     },
     {
       "element_ref": "SCR-017#5",
@@ -540,7 +727,27 @@
         "3132:13555"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5",
+        "v.3.9": "3"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "3",
+          "description_text_node_id": "2210:1154",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "2210:1153"
+          ],
+          "marker_node_ids": [
+            "2210:1183"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#5-1",
@@ -555,7 +762,11 @@
         "3132:13579"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-1"
+      }
     },
     {
       "element_ref": "SCR-017#6",
@@ -575,7 +786,11 @@
         "3132:13558"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#6-1",
@@ -590,7 +805,11 @@
         "3132:13582"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#6-1-1",
@@ -605,7 +824,11 @@
         "3132:13600"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6-1-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#6-2",
@@ -620,7 +843,11 @@
         "3132:13585"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6-2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-017#7",
@@ -638,7 +865,30 @@
         "3132:13561"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7",
+        "v.3.9": "1"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1",
+          "description_text_node_id": "1677:5251",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:5247",
+            "1677:5248",
+            "1677:5249",
+            "1677:5250"
+          ],
+          "marker_node_ids": [
+            "1677:5355"
+          ],
+          "marker_scope": "frame"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#7-1",
@@ -653,7 +903,25 @@
         "3170:4220"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7-1",
+        "v.3.9": "1-1"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1-1",
+          "description_text_node_id": "1677:5256",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:5788"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#7-2",
@@ -668,7 +936,25 @@
         "3132:13588"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7-2",
+        "v.3.9": "1-2"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1-2",
+          "description_text_node_id": "1677:5261",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:5791"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#7-3",
@@ -683,7 +969,25 @@
         "3132:13591"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7-3",
+        "v.3.9": "1-3"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1-3",
+          "description_text_node_id": "1677:5266",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:5794"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#7-4",
@@ -698,7 +1002,25 @@
         "3132:13594"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7-4",
+        "v.3.9": "1-4"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "1-4",
+          "description_text_node_id": "1677:5271",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:5797"
+          ],
+          "marker_scope": "section"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#8",
@@ -721,7 +1043,29 @@
         "3132:13564"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "8",
+        "v.3.9": "2"
+      },
+      "revisions": [
+        {
+          "version": "v.3.9",
+          "label": "2",
+          "description_text_node_id": "1677:5280",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:5277",
+            "1677:5278",
+            "1677:5279"
+          ],
+          "marker_node_ids": [
+            "1677:5358"
+          ],
+          "marker_scope": "frame"
+        }
+      ],
+      "description_source": "v.3.9"
     },
     {
       "element_ref": "SCR-017#8-1",
@@ -736,7 +1080,11 @@
         "3132:13597"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "8-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#0",
@@ -752,7 +1100,11 @@
       "marker_node_ids": [],
       "marker_scope": null,
       "status": "description_only",
-      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "labels": {
+        "v.1.16": "0"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#1",
@@ -769,7 +1121,11 @@
         "3132:9517"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#2",
@@ -786,7 +1142,11 @@
         "3132:9520"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#2-1",
@@ -801,7 +1161,11 @@
         "3132:9532"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#3",
@@ -821,7 +1185,11 @@
         "3132:9523"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#3-1",
@@ -836,7 +1204,11 @@
         "3132:9535"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#3-2",
@@ -851,7 +1223,11 @@
         "3132:9538"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3-2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#4",
@@ -868,7 +1244,11 @@
         "3132:9529"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "4"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#5",
@@ -886,7 +1266,11 @@
         "3132:9526"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-018#5-1",
@@ -901,7 +1285,11 @@
         "3132:9541"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-019#0",
@@ -917,7 +1305,11 @@
       "marker_node_ids": [],
       "marker_scope": null,
       "status": "description_only",
-      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "labels": {
+        "v.1.16": "0"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-019#1",
@@ -934,7 +1326,11 @@
         "3132:11501"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-019#2",
@@ -951,7 +1347,11 @@
         "3132:11504"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-019#2-1",
@@ -966,7 +1366,11 @@
         "3132:11507"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-019#3",
@@ -983,7 +1387,11 @@
         "3132:11533"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#0",
@@ -999,7 +1407,11 @@
       "marker_node_ids": [],
       "marker_scope": null,
       "status": "description_only",
-      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "labels": {
+        "v.1.16": "0"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#1",
@@ -1016,7 +1428,11 @@
         "3132:10658"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#2",
@@ -1033,7 +1449,11 @@
         "3132:10661"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#2-1",
@@ -1048,7 +1468,11 @@
         "3132:10739"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "2-1"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#3",
@@ -1065,7 +1489,11 @@
         "3132:10664"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "3"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#4",
@@ -1082,7 +1510,11 @@
         "3132:10667"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "4"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#5",
@@ -1104,7 +1536,11 @@
         "3132:10670"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "5"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#5-1",
@@ -1119,7 +1555,11 @@
         "3132:10742"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-1"
+      }
     },
     {
       "element_ref": "SCR-020#5-2",
@@ -1134,7 +1574,11 @@
         "3132:10745"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-2"
+      }
     },
     {
       "element_ref": "SCR-020#5-3",
@@ -1147,7 +1591,11 @@
       "scenario_text_node_ids": [],
       "marker_node_ids": [],
       "marker_scope": null,
-      "status": "description_only"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-3"
+      }
     },
     {
       "element_ref": "SCR-020#5-4",
@@ -1160,7 +1608,11 @@
       "scenario_text_node_ids": [],
       "marker_node_ids": [],
       "marker_scope": null,
-      "status": "description_only"
+      "status": "removed",
+      "removed_in": "v.3.9",
+      "labels": {
+        "v.1.16": "5-4"
+      }
     },
     {
       "element_ref": "SCR-020#6",
@@ -1177,7 +1629,11 @@
         "3132:10724"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "6"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#7",
@@ -1194,7 +1650,11 @@
         "3132:10727"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "7"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#8",
@@ -1211,7 +1671,11 @@
         "3132:10730"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "8"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#9",
@@ -1228,7 +1692,11 @@
         "3132:10733"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "9"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#10",
@@ -1245,7 +1713,11 @@
         "3132:10736"
       ],
       "marker_scope": "page",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.16": "10"
+      },
+      "description_source": "v.1.16"
     },
     {
       "element_ref": "SCR-020#11",
@@ -1262,7 +1734,55 @@
         "3309:5653"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.1.17": "11"
+      },
+      "description_source": "v.1.17"
+    },
+    {
+      "element_ref": "SCR-015#0",
+      "screen_id": "SCR-015",
+      "source_label": "0",
+      "name": "페이지 권한",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5210",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [
+        "1677:5209"
+      ],
+      "marker_node_ids": [],
+      "marker_scope": null,
+      "status": "description_only",
+      "labels": {
+        "v.3.9": "0"
+      },
+      "description_source": "v.3.9"
+    },
+    {
+      "element_ref": "SCR-017#9",
+      "screen_id": "SCR-017",
+      "source_label": "9",
+      "name": "페이지 권한",
+      "source_page": "v.3.9",
+      "description_text_node_id": "1677:5239",
+      "description_number_node_id": null,
+      "scenario_text_node_ids": [
+        "1677:5238"
+      ],
+      "marker_node_ids": [],
+      "marker_scope": null,
+      "status": "description_only",
+      "labels": {
+        "v.3.9": "0"
+      },
+      "description_source": "v.3.9"
     }
-  ]
+  ],
+  "source_versions": [
+    "v.1.16",
+    "v.1.17",
+    "v.3.9"
+  ],
+  "label_rule": "labels는 버전별 원문 마킹 번호. 버전 없이 말한 번호는 최신 원문(v.3.9) 번호로 해석. description_source는 현재 설명의 출처 버전, removed_in은 해당 버전 원문 화면에서 사라진 요소"
 }

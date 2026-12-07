@@ -257,7 +257,33 @@
         "update_id": "UPD-001",
         "ref": "e086f6579467380c007b67a6eb188526b0ecc7d6"
       },
-      "changes": []
+      "changes": [
+        {
+          "summary": "v.3 업데이트: Figma 화면설계서 v.3.9의 메인·지원 정보·포트폴리오 선택 설명 갱신과 버전별 원문 번호 연결, 텍스트형 포트폴리오·이용권 차감·JD 이미지·피드백 이벤트 모달 등 v.3.9 화면에서 사라진 요소 삭제 처리, 전 화면 이미지를 v.3.9로 교체하고 이전 번호 이미지 보관, 기능명세에 v.3 변경 사항 명시",
+          "pull_request": null,
+          "base_commit": "0c5609c5bd85cb3f7942e11c8cd1f463979b03d4",
+          "documents": [
+            {
+              "document_id": "DOC-019",
+              "path": "features/FEAT-005/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-020",
+              "path": "features/FEAT-005/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-021",
+              "path": "features/FEAT-005/wireframe.json",
+              "version_before": "v.1.17",
+              "version_after": "v.3.9"
+            }
+          ]
+        }
+      ]
     },
     {
       "feature_id": "FEAT-006",
