@@ -117,6 +117,24 @@
               "version_after": "v.3.9"
             }
           ]
+        },
+        {
+          "summary": "화면설계서 v.3.10: 직무 찾기 - 전공 화면 제목 문구 변경(「전공을 반영할까요?」)과 전공 태그 「전공과 관계없이 찾기」 맨 위 이동",
+          "pull_request": 26,
+          "documents": [
+            {
+              "document_id": "DOC-003",
+              "path": "features/FEAT-001/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.10"
+            },
+            {
+              "document_id": "DOC-004",
+              "path": "features/FEAT-001/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3.10"
+            }
+          ]
         }
       ]
     },

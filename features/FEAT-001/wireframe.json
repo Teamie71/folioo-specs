@@ -2,20 +2,20 @@
   "schema_version": 1,
   "document_id": "DOC-004",
   "feature_id": "FEAT-001",
-  "version": "v.3.9",
+  "version": "v.3.10",
   "figma": {
     "file_key": "190ub4CA8flVwOniEWAXRd",
     "file_name": "화면설계서 v.3",
     "file_version_id": null,
     "page": {
-      "node_id": "1677:1132",
-      "name": "v.3.9 (26.09.23)",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
+      "node_id": "2217:1144",
+      "name": "v.3.10 (26.12.08)",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-1144"
     },
     "section": {
-      "node_id": "1677:4112",
+      "node_id": "2217:4133",
       "name": "직무 찾기",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112"
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4133"
     }
   },
   "section_image_path": "assets/wireframes/overview.png",
@@ -23,82 +23,82 @@
     {
       "screen_id": "SCR-001",
       "name": "직무 찾기 - 메인",
-      "frame_node_id": "1677:4410",
-      "description_node_id": "1677:4604",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4410",
+      "frame_node_id": "2217:4431",
+      "description_node_id": "2217:4626",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4431",
       "image_path": "assets/wireframes/SCR-001.png",
       "auxiliary_nodes": []
     },
     {
       "screen_id": "SCR-002",
       "name": "직무 찾기 - 전공",
-      "frame_node_id": "1677:4113",
-      "description_node_id": "1677:4619",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113",
+      "frame_node_id": "2217:4134",
+      "description_node_id": "2217:4641",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4134",
       "image_path": "assets/wireframes/SCR-002.png",
       "auxiliary_nodes": []
     },
     {
       "screen_id": "SCR-003",
       "name": "직무 찾기 - 흥미",
-      "frame_node_id": "1677:4235",
-      "description_node_id": "1677:4650",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4235",
+      "frame_node_id": "2217:4256",
+      "description_node_id": "2217:4672",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4256",
       "image_path": "assets/wireframes/SCR-003.png",
       "auxiliary_nodes": []
     },
     {
       "screen_id": "SCR-004",
       "name": "직무 찾기 - 가치관",
-      "frame_node_id": "1677:4184",
-      "description_node_id": "1677:4635",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4184",
+      "frame_node_id": "2217:4205",
+      "description_node_id": "2217:4657",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4205",
       "image_path": "assets/wireframes/SCR-004.png",
       "auxiliary_nodes": []
     },
     {
       "screen_id": "SCR-005",
       "name": "직무 찾기 - 대기",
-      "frame_node_id": "1677:4213",
-      "description_node_id": "1677:4667",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4213",
+      "frame_node_id": "2217:4234",
+      "description_node_id": "2217:4689",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4234",
       "image_path": "assets/wireframes/SCR-005.png",
       "auxiliary_nodes": []
     },
     {
       "screen_id": "SCR-006",
       "name": "직무 찾기 - 결과",
-      "frame_node_id": "1677:4436",
-      "description_node_id": "1677:4844",
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4436",
+      "frame_node_id": "2217:4457",
+      "description_node_id": "2217:4841",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4457",
       "image_path": "assets/wireframes/SCR-006.png",
       "auxiliary_nodes": [
         {
           "state_name": "all-types-modal",
           "name": "전체 유형 모달",
-          "node_id": "1677:5004",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5004",
+          "node_id": "2217:4996",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4996",
           "image_path": "assets/wireframes/SCR-006-all-types-modal.png"
         },
         {
           "state_name": "guest-job-card",
           "name": "비로그인 직무 카드",
-          "node_id": "2138:1138",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1138",
+          "node_id": "2217:5026",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-5026",
           "image_path": "assets/wireframes/SCR-006-guest-job-card.png"
         },
         {
           "state_name": "guest-company-card",
           "name": "비로그인 기업 형태 카드",
-          "node_id": "2138:1139",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2138-1139",
+          "node_id": "2217:4966",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4966",
           "image_path": "assets/wireframes/SCR-006-guest-company-card.png"
         },
         {
           "state_name": "link-copied-toast",
           "name": "링크 복사 토스트 메세지",
-          "node_id": "1677:4974",
-          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4974",
+          "node_id": "2217:4965",
+          "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4965",
           "image_path": "assets/wireframes/SCR-006-link-copied-toast.png"
         }
       ]
@@ -106,9 +106,9 @@
     {
       "screen_id": "SCR-007",
       "name": "직무 찾기 - 결과 공유",
-      "frame_node_id": "1677:4700",
+      "frame_node_id": "2217:4708",
       "description_node_id": null,
-      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4700",
+      "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4708",
       "image_path": "assets/wireframes/SCR-007.png",
       "auxiliary_nodes": []
     }
@@ -116,8 +116,8 @@
   "external_dependencies": [
     {
       "name": "로그인 안내 모달 (공통 5)",
-      "section_node_id": "1677:1133",
-      "node_id": "1677:1552",
+      "section_node_id": "2217:1145",
+      "node_id": "2217:1563",
       "note": "공통 Section 요소. 레포 미등록"
     }
   ]
