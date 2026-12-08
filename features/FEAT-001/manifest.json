@@ -80,9 +80,9 @@
       "source_page_node_id": "1677:1132",
       "source_section_node_id": "1677:4112",
       "source_file_version_id": null,
-      "collected_at": "2026-12-04T12:29:44Z",
+      "collected_at": "2026-12-08T03:31:00Z",
       "source_note": "2026-12-04 원문에서 비로그인 직무·기업 형태 카드 그룹화(2138:1138, 2138:1139) 후 반영",
-      "source_change_note": "2026-12-04 원문 정정: 결과·결과 공유 화면의 선호 근무 조건을 1~3위로 수정"
+      "source_change_note": "2026-12-04 원문 정정: 결과·결과 공유 화면의 선호 근무 조건을 1~3위로 수정; 2026-12-08 원문 변경: 직무 찾기 - 전공 화면 제목을 「전공이 무엇인가요?」에서 「전공을 반영할까요?」로 바꾸고 전공 태그 「전공과 관계없이 찾기」를 맨 위로 이동 (같은 v.3.9 페이지에서 수정)"
     },
     {
       "document_id": "DOC-006",
@@ -172,10 +172,10 @@
       "path": "assets/wireframes/overview.png",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4112",
       "source_node_id": "1677:4112",
-      "captured_at": "2026-12-04T23:05:18.887Z",
+      "captured_at": "2026-12-08T03:31:00Z",
       "width": 1525,
       "height": 4096,
-      "capture_note": "Figma get_screenshot 직접 PNG 수집, 경험 정리 페이지 진입 문구 정정 반영, 긴 변 4096px 렌더"
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 직무 찾기 - 전공 화면 제목·선택지 순서 변경 반영, 긴 변 4096px 렌더"
     },
     {
       "path": "assets/wireframes/SCR-001.png",
@@ -190,7 +190,7 @@
       "path": "assets/wireframes/SCR-002.png",
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4113",
       "source_node_id": "1677:4113",
-      "captured_at": "2026-12-04T12:58:09Z",
+      "captured_at": "2026-12-08T03:31:00Z",
       "width": 428,
       "height": 840,
       "capture_note": "Section 1x 렌더에서 노드와 Section의 해당 화면요소 번호 마킹을 포함한 영역 추출"
