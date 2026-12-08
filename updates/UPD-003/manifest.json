@@ -120,7 +120,7 @@
         },
         {
           "summary": "직무 찾기 - 전공 화면 제목 문구 변경(「전공을 반영할까요?」)과 전공 태그 「전공과 관계없이 찾기」 맨 위 이동 반영",
-          "pull_request": null,
+          "pull_request": 26,
           "documents": [
             {
               "document_id": "DOC-004",
