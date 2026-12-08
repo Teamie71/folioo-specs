@@ -3,11 +3,8 @@ document_id: DOC-023
 document_type: screen-description
 feature_id: FEAT-006
 update_id: UPD-001
-version_policy: legacy
 version: "v.1.16"
-source_version: "v.1.16"
 revision_status: source-synced
-wireframe_version: "v.1.16"
 ---
 
 # 인사이트 로그 화면 설명

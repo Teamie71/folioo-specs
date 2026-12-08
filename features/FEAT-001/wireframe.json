@@ -2,9 +2,7 @@
   "schema_version": 1,
   "document_id": "DOC-004",
   "feature_id": "FEAT-001",
-  "version_policy": "legacy",
   "version": "v.3.9",
-  "source_version": "v.3.9",
   "figma": {
     "file_key": "190ub4CA8flVwOniEWAXRd",
     "file_name": "화면설계서 v.3",

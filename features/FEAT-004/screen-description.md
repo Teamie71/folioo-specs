@@ -3,11 +3,8 @@ document_id: DOC-017
 document_type: screen-description
 feature_id: FEAT-004
 update_id: UPD-001
-version_policy: legacy
 version: "v.1.16"
-source_version: "v.1.16"
 revision_status: source-synced
-wireframe_version: "v.1.16"
 ---
 
 # 경험 정리 (v.1) 화면 설명

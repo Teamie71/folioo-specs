@@ -2,7 +2,6 @@
   "schema_version": 1,
   "feature_id": "FEAT-006",
   "source_version": "v.1.16",
-  "reference_rule": "element_ref는 <SCR-ID>#<원문 마킹 번호>. Figma native node ID와 구분",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "page": "화면 설명 Frame 또는 Figma 페이지 위 화면 밖 마킹"

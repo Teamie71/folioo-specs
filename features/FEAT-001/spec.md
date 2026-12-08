@@ -3,7 +3,6 @@ document_id: DOC-002
 document_type: feature-spec
 feature_id: FEAT-001
 update_id: UPD-003
-version_policy: legacy
 source_version: "v.1"
 ---
 
