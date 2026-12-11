@@ -25,12 +25,37 @@
     },
     {
       "feature_id": "FEAT-002",
-      "change_type": "유지",
+      "change_type": "일부 수정",
       "inherited_from": {
         "update_id": "UPD-003",
         "ref": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5"
       },
-      "changes": []
+      "changes": [
+        {
+          "summary": "에이전트 탭 아이콘(4)을 v.3A.1 「에이전트」 Section의 에이전트 탭 아이콘(1, SCR-033#1-4) 설명으로 갱신. 탭 열림·닫힘별 hover 툴팁 분리. 에이전트 릴리즈로 준비 중 안내(4-1, SCR-033#2로 대체)·피드백 링크(4-2) 삭제. 화면설계서 v.3A.1 적용(경험 정리 화면이 없어 나머지 요소는 「v.3.9 N」 번호로 v.3.9 설명·이미지 유지)",
+          "pull_request": 29,
+          "documents": [
+            {
+              "document_id": "DOC-008",
+              "path": "features/FEAT-002/spec.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-009",
+              "path": "features/FEAT-002/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-010",
+              "path": "features/FEAT-002/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            }
+          ]
+        }
+      ]
     },
     {
       "feature_id": "FEAT-003",
@@ -81,6 +106,30 @@
               "version_after": "v.3.9"
             }
           ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.1 등록. 화면 설명·와이어프레임을 v.3.9에서 v.3A.1로 전면 교체하고 SCR-034 카카오톡 연동 요소를 SCR-033으로 이동(SCR-034 폐기). 경험 선택 전달 실패 시 선택 유지·‘완료’ 버튼 복귀, ‘완료’ 전송 중 만료와 만료 후 전달 실패 처리, 중지·완료·실패 후 도착한 전달 실패의 상태 유지 추가. 기능명세에 편집 제한(활동이 속한 그룹 삭제 포함), 경험 선택 1개 이상·중지로 취소·대기 토스트, 작업 중지, 되돌리기 미표시·복원 실패 토스트, MD 첨부·업로드 중 전송 불가, 비로그인 입력 유지, 저장 결과 미확인의 실패 처리 반영. 되돌리기 스트리밍 문구 삭제, 경험 선택 응답 대기 문구 추가",
+          "pull_request": 29,
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": null,
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            }
+          ]
         }
       ]
     },
@@ -122,12 +171,37 @@
     },
     {
       "feature_id": "FEAT-012",
-      "change_type": "유지",
+      "change_type": "일부 수정",
       "inherited_from": {
         "update_id": "UPD-003",
         "ref": null
       },
-      "changes": []
+      "changes": [
+        {
+          "summary": "v.3A 화면설계서 v.3A.1 공통 Section 반영. 요청 처리 실패 토스트 메세지(10) 추가, 로그인 안내 모달(5)·안내 툴팁(6)은 v.3A.1 원문으로 갱신(내용 동일)",
+          "pull_request": 29,
+          "documents": [
+            {
+              "document_id": "DOC-040",
+              "path": "features/FEAT-012/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-041",
+              "path": "features/FEAT-012/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-042",
+              "path": "features/FEAT-012/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            }
+          ]
+        }
+      ]
     }
   ],
   "assets": []

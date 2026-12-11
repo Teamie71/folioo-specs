@@ -40,18 +40,18 @@
       "document_id": "DOC-013",
       "type": "feature-spec",
       "path": "spec.md",
-      "version": null,
+      "version": "v.3A.1",
       "source_version": null,
       "source_type": "notion",
       "source_url": "https://app.notion.com/p/41f66be5909b80bcb8d6d1c0b5e51cad",
       "previous_source_url": "https://app.notion.com/p/a2866be5909b837eb36481911d9703b0",
       "source_page_id": "41f66be5-909b-80bc-b8d6-d1c0b5e51cad",
       "source_title": "에이전트 요구사항",
-      "source_last_edited_at": "2026-12-06T11:26:06.483Z",
-      "collected_at": "2026-12-06T11:26:21.774Z",
-      "source_content_sha256": "ca09c7094b4eb7f3f49eb551bcac6ff493fc03cd471d2df269b9ca57403f59e6",
-      "source_content_basis": "Notion 페이지 블록 트리를 Markdown 형태 텍스트로 변환한 UTF-8 전문. 표는 열 순서대로 「| 셀 |」 행, 코드 블록은 언어명 포함",
-      "version_note": "v.3A 와이어프레임 미등록으로 버전 미부여 (기획 담당자 결정, 2026-12-06)",
+      "source_last_edited_at": "2026-12-11T18:31:51.015Z",
+      "collected_at": "2026-12-11T18:33:00Z",
+      "source_content_sha256": "cd03d17da3c6da54aea8225be023b6f9d22b87807f4d1b6f1f193855e0613b63",
+      "source_content_basis": "Notion 페이지 블록 트리를 Markdown 형태 텍스트로 변환한 UTF-8 전문. 표는 열 순서대로 「| 셀 |」 행, 코드 블록은 언어명 포함. 목록 들여쓰기 2칸·번호 목록 순번 표기, 빈 문단·목차 블록 제외",
+      "version_note": "원문 버전 표기 없음. 함께 등록한 v.3A 화면설계서 v.3A.1을 적용 버전으로 기록",
       "transform_note": "FEAT-002 블록 정책과 중복되는 글자 수·위계·기본 카테고리 이름 규칙은 FEAT-002 링크로 대체. 원문 「[에이전트X]」 표기는 「백엔드 처리」로 표기. 템플릿 Notion 링크는 레포 경로로 연결. Notion 열 배치의 Tool 명세는 순서대로 나열",
       "previous_source_note": "v.3 명세 원문(Notion 「에이전트」)과 FigJam 에이전트 구조. v.3 명세는 PR #20 병합 커밋 8f440d2 시점 spec.md"
     },
@@ -59,53 +59,52 @@
       "document_id": "DOC-043",
       "type": "screen-description",
       "path": "screen-description.md",
-      "version": "v.3.9",
-      "previous_source_url": null,
-      "source_change_note": "2026-12-07 원문 정정: 2-3 파일 업로드 아이콘의 토스트 참조를 2-3-3·2-3-4로 정정",
+      "version": "v.3A.1",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
-      "source_file_key": "190ub4CA8flVwOniEWAXRd",
-      "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v.3A.1",
       "source_section_node_ids": [
-        "1677:6200",
-        "1677:6566"
+        "133:245"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-07T13:15:00Z",
-      "source_content_sha256": "72dcf178c4a28b510b77afbb1fcbe5d101b3d62bb436c5d348c0c7e44810fd94",
+      "collected_at": "2026-12-11T18:33:00Z",
+      "source_content_sha256": "3f15ea86fb27101e5e40a8364cf7a2dfd5cf76d19565075e672513bb3e933868",
       "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.1에 연결",
+      "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회",
       "local_revision": {
         "status": "source-synced",
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "source_updated": true,
-        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+        "version_note": "리뷰 후 기획 담당자 확정 사항을 Figma 원문과 함께 반영"
       }
     },
     {
       "document_id": "DOC-044",
       "type": "wireframe",
       "path": "wireframe.json",
-      "version": "v.3.9",
-      "previous_source_url": null,
+      "version": "v.3A.1",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
-      "source_file_key": "190ub4CA8flVwOniEWAXRd",
-      "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v.3A.1",
       "source_section_node_ids": [
-        "1677:6200",
-        "1677:6566"
+        "133:245"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-07T13:15:00Z",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "collected_at": "2026-12-11T14:08:21Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.1에 연결",
+      "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회",
       "local_revision": {
         "status": "source-synced",
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "source_updated": true,
-        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+        "version_note": "리뷰 후 기획 담당자 확정 사항을 Figma 원문과 함께 반영"
       }
     }
   ],
@@ -115,21 +114,291 @@
   "assets": [
     {
       "path": "assets/wireframes/SCR-033.png",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6200",
-      "source_node_id": "1677:6200",
-      "captured_at": "2026-12-07T13:15:00Z",
-      "width": 2100,
-      "height": 2537,
-      "capture_note": "Figma get_screenshot 1x로 Section 1677:6200 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2160, y 10–2547)을 화면요소 번호 마킹과 함께 추출"
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-745",
+      "source_node_id": "36:745",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 1100,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 채팅 - 시작 전(36:745) 영역(Section 기준 x 90–531, y 1498–2598)을 화면요소 번호 마킹 6·7·7-1·7-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
     },
     {
-      "path": "assets/wireframes/SCR-034.png",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-6566",
-      "source_node_id": "1677:6566",
-      "captured_at": "2026-12-07T13:15:00Z",
-      "width": 1278,
-      "height": 1190,
-      "capture_note": "Figma get_screenshot 1x로 Section 1677:6566 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–1338, y 50–1240)을 화면요소 번호 마킹과 함께 추출"
+      "path": "assets/wireframes/SCR-033-list.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-788",
+      "source_node_id": "36:788",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 1119,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 리스트(36:788) 영역(Section 기준 x 90–531, y 349–1468)을 화면요소 번호 마킹 1·2·3과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-chat.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-815",
+      "source_node_id": "39:815",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 1100,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 채팅 - 진행 중(39:815) 영역(Section 기준 x 90–531, y 2628–3728)을 화면요소 번호 마킹 6-1·10·11과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-list-error.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-166",
+      "source_node_id": "133:166",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 1100,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 리스트 - 조회 실패(133:166) 영역(Section 기준 x 90–531, y 4638–5738)을 화면요소 번호 마킹 3-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-chat-error.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-115",
+      "source_node_id": "133:115",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 1100,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 채팅 - 조회 실패(133:115) 영역(Section 기준 x 611–1052, y 4729–5829)을 화면요소 번호 마킹 6-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-kakao-modal.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-362",
+      "source_node_id": "90:362",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 709,
+      "height": 340,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 카톡 이동 모달(90:362) 영역(Section 기준 x 611–1320, y 349–689)을 화면요소 번호 마킹 2-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-input-hover.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-425",
+      "source_node_id": "79:425",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 70,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 사용자 입력 (hover 시)(79:425) 영역(Section 기준 x 611–1052, y 2628–2698)을 화면요소 번호 마킹 8-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-input-file.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-439",
+      "source_node_id": "79:439",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 100,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 사용자 입력 (파일 첨부)(79:439) 영역(Section 기준 x 611–1052, y 2728–2828)을 화면요소 번호 마킹 8-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-input-kakao.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-376",
+      "source_node_id": "90:376",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 73,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 사용자 입력 (카카오톡으로 전송 시)(90:376) 영역(Section 기준 x 611–1052, y 2858–2931)을 화면요소 번호 마킹 8-3과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-applied.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-838",
+      "source_node_id": "39:838",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 91,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (반영 완료)(39:838) 영역(Section 기준 x 611–1052, y 2961–3052)을 화면요소 번호 마킹 10-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-undo-button-waiting.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=74-614",
+      "source_node_id": "74:614",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 155,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 ‘이전으로 되돌리기’ 버튼 (대기)(74:614) 영역(Section 기준 x 611–766, y 3082–3141)을 화면요소 번호 마킹 10-1-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-undone.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-429",
+      "source_node_id": "79:429",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 79,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (되돌리기 완료)(79:429) 영역(Section 기준 x 611–1052, y 3171–3250)을 화면요소 번호 마킹 10-1-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-file-failed.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=73-597",
+      "source_node_id": "73:597",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 140,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (파일 처리 실패)(73:597) 영역(Section 기준 x 611–1052, y 3280–3420)을 화면요소 번호 마킹 10-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-failed.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=41-295",
+      "source_node_id": "41:295",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 105,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (실패)(41:295) 영역(Section 기준 x 611–1052, y 3450–3555)을 화면요소 번호 마킹 10-3과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-waiting.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-368",
+      "source_node_id": "79:368",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 77,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (대기 중)(79:368) 영역(Section 기준 x 611–1052, y 3585–3662)을 화면요소 번호 마킹 10-4과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-question.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=46-291",
+      "source_node_id": "46:291",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 224,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (대기 중 질문)(46:291) 영역(Section 기준 x 611–1052, y 3692–3916)을 화면요소 번호 마킹 10-5과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-done-button-waiting.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-845",
+      "source_node_id": "72:845",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 102,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 ‘완료’ 버튼 대기 중(72:845) 영역(Section 기준 x 611–713, y 3946–4005)을 화면요소 번호 마킹 10-5-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-answered.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-821",
+      "source_node_id": "72:821",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 84,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (질문 이후)(72:821) 영역(Section 기준 x 611–1052, y 4035–4119)을 화면요소 번호 마킹 10-6과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-answered-selected.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-831",
+      "source_node_id": "72:831",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 140,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (질문 이후, 사용자 선택)(72:831) 영역(Section 기준 x 611–1052, y 4149–4289)을 화면요소 번호 마킹 10-6-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-answered-expired.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-855",
+      "source_node_id": "72:855",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 441,
+      "height": 112,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (질문 이후, 시간 만료)(72:855) 영역(Section 기준 x 611–1052, y 4319–4431)을 화면요소 번호 마킹 10-6-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-response-stopped.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-101",
+      "source_node_id": "141:101",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 442,
+      "height": 60,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 에이전트 응답 (중지)(141:101) 영역(Section 기준 x 612–1054, y 4461–4521)을 화면요소 번호 마킹 10-7과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-file-card-uploading.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-696",
+      "source_node_id": "68:696",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 381,
+      "height": 98,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 파일 카드 - 업로드 중(68:696) 영역(Section 기준 x 90–471, y 3758–3856)을 화면요소 번호 마킹 9-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-file-card-ready.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=131-46",
+      "source_node_id": "131:46",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 381,
+      "height": 98,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 파일 카드 - 전송 전(131:46) 영역(Section 기준 x 90–471, y 3886–3984)을 화면요소 번호 마킹 9-3과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-format-error-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-669",
+      "source_node_id": "68:669",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 208,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 형식 미준수 토스트 메세지(68:669) 영역(Section 기준 x 90–298, y 4014–4073)을 화면요소 번호 마킹 12-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-count-limit-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-677",
+      "source_node_id": "68:677",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 261,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 개수 초과 토스트 메세지(68:677) 영역(Section 기준 x 90–351, y 4103–4162)을 화면요소 번호 마킹 12-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-send-button-active.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=80-474",
+      "source_node_id": "80:474",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 93,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 전송 버튼 - 활성화(80:474) 영역(Section 기준 x 90–183, y 4192–4251)을 화면요소 번호 마킹 13-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-send-button-stop.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-390",
+      "source_node_id": "79:390",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 93,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 전송 버튼 - 중지(79:390) 영역(Section 기준 x 262–355, y 4192–4251)을 화면요소 번호 마킹 13-2과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-task-done-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=69-799",
+      "source_node_id": "69:799",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 254,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 작업 완료 토스트(69:799) 영역(Section 기준 x 90–344, y 4281–4340)을 화면요소 번호 마킹 14과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-task-failed-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-77",
+      "source_node_id": "141:77",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 263,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 작업 실패 토스트(141:77) 영역(Section 기준 x 91–354, y 4370–4429)을 화면요소 번호 마킹 14-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-selection-waiting-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-84",
+      "source_node_id": "141:84",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 295,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 경험 선택 대기 토스트(141:84) 영역(Section 기준 x 92–387, y 4460–4519)을 화면요소 번호 마킹 15과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-edit-lock-toast.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-91",
+      "source_node_id": "141:91",
+      "captured_at": "2026-12-11T14:14:00Z",
+      "width": 270,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 편집 제한 토스트(141:91) 영역(Section 기준 x 91–361, y 4549–4608)을 화면요소 번호 마킹 16과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/overview.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245",
+      "source_node_id": "133:245",
+      "captured_at": "2026-12-11T18:32:56Z",
+      "width": 1040,
+      "height": 4171,
+      "capture_note": "Figma download_assets로 Section 133:245 전체를 긴 변 약 4096px(배율 0.4819)로 렌더. 화면 설명 패널 포함. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
     }
   ]
 }
