@@ -238,7 +238,12 @@
         "1677:3210"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "4-1"
+      },
+      "replaced_by": "SCR-033#2"
     },
     {
       "element_ref": "SCR-008#4-2",
@@ -252,7 +257,11 @@
         "1677:2180"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "4-2"
+      }
     },
     {
       "element_ref": "SCR-008#4-3",
