@@ -14,7 +14,8 @@
       "scenario_text_node_ids": [
         "1677:1320"
       ],
-      "status": "description_only"
+      "status": "description_only",
+      "description_source": "v.3.9"
     },
     {
       "screen_id": "SCR-032",
@@ -23,7 +24,8 @@
       "scenario_text_node_ids": [
         "1677:1326"
       ],
-      "status": "description_only"
+      "status": "description_only",
+      "description_source": "v.3.9"
     },
     {
       "screen_id": "SCR-032",
@@ -32,7 +34,8 @@
       "scenario_text_node_ids": [
         "1677:1332"
       ],
-      "status": "description_only"
+      "status": "description_only",
+      "description_source": "v.3.9"
     },
     {
       "screen_id": "SCR-032",
@@ -42,7 +45,8 @@
         "1677:1338",
         "1677:1339"
       ],
-      "status": "description_only"
+      "status": "description_only",
+      "description_source": "v.3.9"
     }
   ],
   "marker_only": [],
