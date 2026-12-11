@@ -2,7 +2,7 @@
   "schema_version": 1,
   "feature_id": "FEAT-002",
   "title": "경험 정리",
-  "last_changed_update_id": "UPD-003",
+  "last_changed_update_id": "UPD-003A",
   "planning_refs": [
     {
       "document_id": "DOC-001",
@@ -46,7 +46,8 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
+      "partial_source_note": "에이전트 탭 아이콘(4)만 Figma 화면설계서 v.3A · v.3A.1 「에이전트」 Section(133:245)의 1 설명(87:331) 적용. 원문: https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245 · 수집 2026-12-11T14:08:21Z (FEAT-003 DOC-043과 같은 수집)"
     },
     {
       "document_id": "DOC-009",
@@ -75,7 +76,8 @@
         "source_updated": true,
         "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
       },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
+      "partial_source_note": "에이전트 탭 아이콘(4)만 Figma 화면설계서 v.3A · v.3A.1 「에이전트」 Section(133:245)의 1 설명(87:331) 적용. 원문: https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245 · 수집 2026-12-11T14:08:21Z (FEAT-003 DOC-043과 같은 수집)"
     },
     {
       "document_id": "DOC-010",

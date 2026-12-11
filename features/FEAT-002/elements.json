@@ -2,6 +2,10 @@
   "schema_version": 1,
   "feature_id": "FEAT-002",
   "source_version": "v.3.9",
+  "source_versions": [
+    "v.3.9",
+    "v.3A.1"
+  ],
   "elements": [
     {
       "element_ref": "SCR-008#0-1",
@@ -187,18 +191,40 @@
       "screen_id": "SCR-008",
       "source_label": "4",
       "name": "에이전트 탭 아이콘",
-      "description_text_node_id": "1677:3054",
-      "description_number_node_id": "1677:3057",
+      "description_text_node_id": "87:331",
+      "description_number_node_id": "87:334",
       "scenario_text_node_ids": [
-        "1677:3050",
-        "1677:3052",
-        "1677:3053"
+        "87:327"
       ],
       "marker_node_ids": [
-        "1677:2398"
+        "90:353"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "source_page": "v.3A.1",
+      "labels": {
+        "v.3.9": "4",
+        "v.3A.1": "1"
+      },
+      "description_source": "v.3A.1",
+      "shared_with": "SCR-033#1-4",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 탭 아이콘",
+          "description_text_node_id": "1677:3054",
+          "description_number_node_id": "1677:3057",
+          "scenario_text_node_ids": [
+            "1677:3050",
+            "1677:3052",
+            "1677:3053"
+          ],
+          "marker_node_ids": [
+            "1677:2398"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-008#4-1",

@@ -25,12 +25,31 @@
     },
     {
       "feature_id": "FEAT-002",
-      "change_type": "유지",
+      "change_type": "일부 수정",
       "inherited_from": {
         "update_id": "UPD-003",
         "ref": "12cdfbca03d9bde3b81a063cb734d0ff9e8a32c5"
       },
-      "changes": []
+      "changes": [
+        {
+          "summary": "에이전트 탭 아이콘(4)을 v.3A.1 「에이전트」 Section의 에이전트 탭 아이콘(1, SCR-033#1-4) 설명으로 갱신. 탭 열림·닫힘별 hover 툴팁 분리. 나머지 요소는 v.3.9 설명 유지",
+          "pull_request": 29,
+          "documents": [
+            {
+              "document_id": "DOC-008",
+              "path": "features/FEAT-002/spec.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
+            },
+            {
+              "document_id": "DOC-009",
+              "path": "features/FEAT-002/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3.9"
+            }
+          ]
+        }
+      ]
     },
     {
       "feature_id": "FEAT-003",
