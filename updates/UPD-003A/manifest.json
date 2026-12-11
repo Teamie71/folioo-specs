@@ -176,6 +176,12 @@
           "pull_request": 29,
           "documents": [
             {
+              "document_id": "DOC-040",
+              "path": "features/FEAT-012/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
               "document_id": "DOC-041",
               "path": "features/FEAT-012/screen-description.md",
               "version_before": "v.3.9",
