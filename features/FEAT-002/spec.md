@@ -27,7 +27,7 @@ revision_status: source-synced
 - 대상: 프로젝트·대외활동·인턴·동아리 경험을 체계적으로 정리하거나 진행 중인 활동을 계속 기록하려는 사용자
 - 상세 범위: 맵 뷰, 리스트 뷰, 해당 뷰의 로딩·스켈레톤 상태, 블록 기본 데이터·템플릿
 - 릴리즈 연결: PRD 1차의 경험 정리 결과물 수정·구조화 맵 뷰 지원. AI 에이전트는 2차, 카카오톡 연동은 3차 범위
-- 선택 원문: Figma v.3.9. 에이전트 탭 아이콘(4)만 [Figma v.3A.1 「에이전트」 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245) 설명 적용(UPD-003A). 탭 내부는 [경험정리 에이전트(FEAT-003)](../FEAT-003/spec.md) 기준이며 v.3.9의 릴리즈 전 준비 중 안내(4-1·4-2)는 삭제
+- 선택 원문: Figma v.3.9 · v.3A.1. v.3A.1은 에이전트 탭 아이콘(4)만 [「에이전트」 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245) 설명 적용(UPD-003A). 탭 내부는 [경험정리 에이전트(FEAT-003)](../FEAT-003/spec.md) 기준이며 v.3.9의 릴리즈 전 준비 중 안내(4-1·4-2)는 삭제
 
 ## 페이지 권한
 

@@ -32,7 +32,7 @@
       },
       "changes": [
         {
-          "summary": "에이전트 탭 아이콘(4)을 v.3A.1 「에이전트」 Section의 에이전트 탭 아이콘(1, SCR-033#1-4) 설명으로 갱신. 탭 열림·닫힘별 hover 툴팁 분리. 에이전트 릴리즈로 준비 중 안내(4-1, SCR-033#2로 대체)·피드백 링크(4-2) 삭제. 나머지 요소는 v.3.9 설명 유지",
+          "summary": "에이전트 탭 아이콘(4)을 v.3A.1 「에이전트」 Section의 에이전트 탭 아이콘(1, SCR-033#1-4) 설명으로 갱신. 탭 열림·닫힘별 hover 툴팁 분리. 에이전트 릴리즈로 준비 중 안내(4-1, SCR-033#2로 대체)·피드백 링크(4-2) 삭제. 화면설계서 v.3A.1 적용(경험 정리 화면이 없어 나머지 요소는 「v.3.9 N」 번호로 v.3.9 설명·이미지 유지)",
           "pull_request": 29,
           "documents": [
             {
@@ -45,7 +45,13 @@
               "document_id": "DOC-009",
               "path": "features/FEAT-002/screen-description.md",
               "version_before": "v.3.9",
-              "version_after": "v.3.9"
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-010",
+              "path": "features/FEAT-002/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
             }
           ]
         }

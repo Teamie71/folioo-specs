@@ -53,60 +53,55 @@
       "document_id": "DOC-009",
       "type": "screen-description",
       "path": "screen-description.md",
-      "version": "v.3.9",
+      "version": "v.3A.1",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
-      "previous_source_url": null,
-      "collected_at": "2026-12-05T07:58:08.486535Z",
-      "source_file_key": "190ub4CA8flVwOniEWAXRd",
-      "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v.3A.1",
       "source_section_node_ids": [
-        "1677:1632",
-        "1677:3326",
-        "1677:3981"
+        "133:245"
       ],
       "source_file_version_id": null,
-      "source_content_sha256": "0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb",
-      "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "collected_at": "2026-12-11T17:08:00Z",
+      "source_content_sha256": "5e7f74a299352dc025696c553ffd4568e7e5bba6bcc2ac3517400d223fd5c261",
+      "source_content_basis": "v.3A.1 「에이전트」 Section의 에이전트 탭 아이콘(1) 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.1에 연결. v.3A.1에는 경험 정리 Section이 없어 에이전트 탭 아이콘(4)만 「에이전트」 Section 1 설명 적용",
+      "previous_source_note": "v.3 화면설계서 v.3.9 「경험 정리 - 맵 뷰」·「경험 정리 - 리스트 뷰」·「경험 정리 - 대기」 Section(1677:1632·1677:3326·1677:3981, 수집 2026-12-05T07:58:08.486535Z). v.3A.1에 없는 요소는 v.3.9 설명·이미지 유지. v.3.9 원문 해시 0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb(화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음)",
+      "previous_source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
       "local_revision": {
         "status": "source-synced",
-        "date": "2026-12-05",
+        "date": "2026-12-11",
         "source_updated": true,
-        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
-      },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
-      "partial_source_note": "에이전트 탭 아이콘(4)만 Figma 화면설계서 v.3A · v.3A.1 「에이전트」 Section(133:245)의 1 설명(87:331) 적용. 에이전트 릴리즈로 준비 중 안내(4-1)·피드백 링크(4-2)는 삭제. 원문: https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245 · 수집 시점·원문 해시는 FEAT-003 manifest DOC-043 기록과 같음"
+        "version_note": "v.3A.1 원문 그대로 반영. 에이전트 릴리즈로 준비 중 안내(4-1)·피드백 링크(4-2) 삭제"
+      }
     },
     {
       "document_id": "DOC-010",
       "type": "wireframe",
       "path": "wireframe.json",
-      "version": "v.3.9",
+      "version": "v.3A.1",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
-      "previous_source_url": null,
-      "collected_at": "2026-12-05T07:58:08.486535Z",
-      "source_file_key": "190ub4CA8flVwOniEWAXRd",
-      "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v.3A.1",
       "source_section_node_ids": [
-        "1677:1632",
-        "1677:3326",
-        "1677:3981"
+        "133:245"
       ],
       "source_file_version_id": null,
-      "source_content_sha256": "0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb",
-      "source_content_basis": "화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "collected_at": "2026-12-11T17:08:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.1에 연결. v.3A.1에는 경험 정리 Section이 없어 에이전트 탭 아이콘(4)만 「에이전트」 Section 1 설명 적용",
+      "previous_source_note": "v.3 화면설계서 v.3.9 「경험 정리 - 맵 뷰」·「경험 정리 - 리스트 뷰」·「경험 정리 - 대기」 Section(1677:1632·1677:3326·1677:3981, 수집 2026-12-05T07:58:08.486535Z). v.3A.1에 없는 요소는 v.3.9 설명·이미지 유지",
+      "previous_source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
       "local_revision": {
         "status": "source-synced",
-        "date": "2026-12-05",
+        "date": "2026-12-11",
         "source_updated": true,
-        "version_note": "선택 레거시 버전 유지. 확정 수정 사항을 Notion·Figma 원문과 함께 반영"
-      },
-      "source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시"
+        "version_note": "v.3A.1 원문 그대로 반영. 에이전트 릴리즈로 준비 중 안내(4-1)·피드백 링크(4-2) 삭제"
+      }
     },
     {
       "document_id": "DOC-011",
