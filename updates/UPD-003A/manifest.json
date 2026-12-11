@@ -81,6 +81,30 @@
               "version_after": "v.3.9"
             }
           ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.1 등록. 화면 설명·와이어프레임을 v.3.9에서 v.3A.1로 전면 교체하고 SCR-034 카카오톡 연동 요소를 SCR-033으로 이동(SCR-034 폐기). 기능명세에 편집 제한, 경험 선택 1개 이상·중지로 취소·대기 토스트, 작업 중지, 되돌리기 미표시·복원 실패 토스트, MD 첨부·업로드 중 전송 불가, 비로그인 입력 유지, 저장 결과 미확인의 실패 처리 반영. 되돌리기 스트리밍 문구 삭제, 경험 선택 응답 대기 문구 추가",
+          "pull_request": null,
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": null,
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": "v.3.9",
+              "version_after": "v.3A.1"
+            }
+          ]
         }
       ]
     },
