@@ -31,123 +31,196 @@
       "image_path": "assets/wireframes/SCR-033.png",
       "image_region": {
         "basis": "section",
-        "x": 60,
-        "y": 60,
-        "width": 1340,
-        "height": 5800
+        "x": 90,
+        "y": 1498,
+        "width": 441,
+        "height": 1100
       },
       "auxiliary_nodes": [
         {
           "name": "에이전트 리스트",
           "node_id": "36:788",
           "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-788",
-          "image_path": "assets/wireframes/SCR-033.png"
+          "image_path": "assets/wireframes/SCR-033-list.png"
         },
         {
           "name": "에이전트 채팅 - 진행 중",
           "node_id": "39:815",
           "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-815",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 채팅 - 조회 실패",
-          "node_id": "133:115",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-115",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (반영 완료)",
-          "node_id": "39:838",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-838",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (되돌리기 완료)",
-          "node_id": "79:429",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-429",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (대기 중)",
-          "node_id": "79:368",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-368",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "사용자 입력 (hover 시)",
-          "node_id": "79:425",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-425",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "사용자 입력 (카카오톡으로 전송 시)",
-          "node_id": "90:376",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-376",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "사용자 입력 (파일 첨부)",
-          "node_id": "79:439",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-439",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (질문 이후)",
-          "node_id": "72:821",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-821",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (파일 처리 실패)",
-          "node_id": "73:597",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=73-597",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (질문 이후, 사용자 선택)",
-          "node_id": "72:831",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-831",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (질문 이후, 시간 만료)",
-          "node_id": "72:855",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-855",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (실패)",
-          "node_id": "41:295",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=41-295",
-          "image_path": "assets/wireframes/SCR-033.png"
-        },
-        {
-          "name": "에이전트 응답 (대기 중 질문)",
-          "node_id": "46:291",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=46-291",
-          "image_path": "assets/wireframes/SCR-033.png"
+          "image_path": "assets/wireframes/SCR-033-chat.png"
         },
         {
           "name": "에이전트 리스트 - 조회 실패",
           "node_id": "133:166",
           "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-166",
-          "image_path": "assets/wireframes/SCR-033.png"
+          "image_path": "assets/wireframes/SCR-033-list-error.png"
+        },
+        {
+          "name": "에이전트 채팅 - 조회 실패",
+          "node_id": "133:115",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-115",
+          "image_path": "assets/wireframes/SCR-033-chat-error.png"
+        },
+        {
+          "name": "카톡 이동 모달",
+          "node_id": "90:362",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-362",
+          "image_path": "assets/wireframes/SCR-033-kakao-modal.png"
+        },
+        {
+          "name": "사용자 입력 (hover 시)",
+          "node_id": "79:425",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-425",
+          "image_path": "assets/wireframes/SCR-033-input-hover.png"
+        },
+        {
+          "name": "사용자 입력 (파일 첨부)",
+          "node_id": "79:439",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-439",
+          "image_path": "assets/wireframes/SCR-033-input-file.png"
+        },
+        {
+          "name": "사용자 입력 (카카오톡으로 전송 시)",
+          "node_id": "90:376",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-376",
+          "image_path": "assets/wireframes/SCR-033-input-kakao.png"
+        },
+        {
+          "name": "에이전트 응답 (반영 완료)",
+          "node_id": "39:838",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-838",
+          "image_path": "assets/wireframes/SCR-033-response-applied.png"
+        },
+        {
+          "name": "‘이전으로 되돌리기’ 버튼 (대기)",
+          "node_id": "74:614",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=74-614",
+          "image_path": "assets/wireframes/SCR-033-undo-button-waiting.png"
+        },
+        {
+          "name": "에이전트 응답 (되돌리기 완료)",
+          "node_id": "79:429",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-429",
+          "image_path": "assets/wireframes/SCR-033-response-undone.png"
+        },
+        {
+          "name": "에이전트 응답 (파일 처리 실패)",
+          "node_id": "73:597",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=73-597",
+          "image_path": "assets/wireframes/SCR-033-response-file-failed.png"
+        },
+        {
+          "name": "에이전트 응답 (실패)",
+          "node_id": "41:295",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=41-295",
+          "image_path": "assets/wireframes/SCR-033-response-failed.png"
+        },
+        {
+          "name": "에이전트 응답 (대기 중)",
+          "node_id": "79:368",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-368",
+          "image_path": "assets/wireframes/SCR-033-response-waiting.png"
+        },
+        {
+          "name": "에이전트 응답 (대기 중 질문)",
+          "node_id": "46:291",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=46-291",
+          "image_path": "assets/wireframes/SCR-033-response-question.png"
+        },
+        {
+          "name": "‘완료’ 버튼 대기 중",
+          "node_id": "72:845",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-845",
+          "image_path": "assets/wireframes/SCR-033-done-button-waiting.png"
+        },
+        {
+          "name": "에이전트 응답 (질문 이후)",
+          "node_id": "72:821",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-821",
+          "image_path": "assets/wireframes/SCR-033-response-answered.png"
+        },
+        {
+          "name": "에이전트 응답 (질문 이후, 사용자 선택)",
+          "node_id": "72:831",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-831",
+          "image_path": "assets/wireframes/SCR-033-response-answered-selected.png"
+        },
+        {
+          "name": "에이전트 응답 (질문 이후, 시간 만료)",
+          "node_id": "72:855",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-855",
+          "image_path": "assets/wireframes/SCR-033-response-answered-expired.png"
         },
         {
           "name": "에이전트 응답 (중지)",
           "node_id": "141:101",
           "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-101",
-          "image_path": "assets/wireframes/SCR-033.png"
+          "image_path": "assets/wireframes/SCR-033-response-stopped.png"
         },
         {
-          "name": "Group 1051",
-          "node_id": "90:362",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-362",
-          "image_path": "assets/wireframes/SCR-033.png"
+          "name": "파일 카드 - 업로드 중",
+          "node_id": "68:696",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-696",
+          "image_path": "assets/wireframes/SCR-033-file-card-uploading.png"
+        },
+        {
+          "name": "파일 카드 - 전송 전",
+          "node_id": "131:46",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=131-46",
+          "image_path": "assets/wireframes/SCR-033-file-card-ready.png"
+        },
+        {
+          "name": "형식 미준수 토스트 메세지",
+          "node_id": "68:669",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-669",
+          "image_path": "assets/wireframes/SCR-033-format-error-toast.png"
+        },
+        {
+          "name": "개수 초과 토스트 메세지",
+          "node_id": "68:677",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-677",
+          "image_path": "assets/wireframes/SCR-033-count-limit-toast.png"
+        },
+        {
+          "name": "전송 버튼 - 활성화",
+          "node_id": "80:474",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=80-474",
+          "image_path": "assets/wireframes/SCR-033-send-button-active.png"
+        },
+        {
+          "name": "전송 버튼 - 중지",
+          "node_id": "79:390",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-390",
+          "image_path": "assets/wireframes/SCR-033-send-button-stop.png"
+        },
+        {
+          "name": "작업 완료 토스트",
+          "node_id": "69:799",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=69-799",
+          "image_path": "assets/wireframes/SCR-033-task-done-toast.png"
+        },
+        {
+          "name": "작업 실패 토스트",
+          "node_id": "141:77",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-77",
+          "image_path": "assets/wireframes/SCR-033-task-failed-toast.png"
+        },
+        {
+          "name": "경험 선택 대기 토스트",
+          "node_id": "141:84",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-84",
+          "image_path": "assets/wireframes/SCR-033-selection-waiting-toast.png"
+        },
+        {
+          "name": "편집 제한 토스트",
+          "node_id": "141:91",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-91",
+          "image_path": "assets/wireframes/SCR-033-edit-lock-toast.png"
         }
       ]
     }
   ],
+  "section_image_path": "assets/wireframes/overview.png",
   "previous_versions": [
     {
       "version": "v.3.9",
