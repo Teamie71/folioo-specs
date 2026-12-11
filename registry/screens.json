@@ -225,7 +225,9 @@
       "screen_id": "SCR-034",
       "feature_id": "FEAT-003",
       "name": "카카오톡 연동",
-      "path": "features/FEAT-003/screen-description.md"
+      "path": "features/FEAT-003/screen-description.md",
+      "status": "deprecated",
+      "deprecated_in": "UPD-003A"
     }
   ]
 }

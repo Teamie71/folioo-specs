@@ -3,7 +3,7 @@ document_id: DOC-013
 document_type: feature-spec
 feature_id: FEAT-003
 update_id: UPD-003A
-version: null
+version: "v.3A.1"
 source_version: null
 ---
 
@@ -13,7 +13,7 @@ source_version: null
 - 상위 기획: [v.3A PRD](../../updates/UPD-003A/PRD.md)
 - 관련 기능: [FEAT-002 경험 정리 기능명세](../FEAT-002/spec.md) — 블록 정책·활동 생성 공통 기준
 - 관련 정책: [블록 기본 데이터·템플릿·placeholder](../FEAT-002/policies/block-templates.md)
-- 화면 설명: [screen-description.md](screen-description.md) · 와이어프레임: [wireframe.json](wireframe.json) — v.3A 화면 미등록. 현재 화면 설명·와이어프레임은 v.3.9(v.3) 기준
+- 화면 설명: [screen-description.md](screen-description.md) · 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json) — Figma 화면설계서 v.3A.1 기준
 - 원문: [Notion 에이전트 요구사항](https://app.notion.com/p/41f66be5909b80bcb8d6d1c0b5e51cad)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v.3 · 전면 개편: v.3A. 표시 없는 항목은 v.3A 기준

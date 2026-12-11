@@ -1,7 +1,11 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-003",
-  "source_version": "v.3.9",
+  "source_version": "v.3A.1",
+  "source_versions": [
+    "v.3.9",
+    "v.3A.1"
+  ],
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "section": "Section 위 화면 Frame 밖 마킹"
@@ -9,13 +13,24 @@
   "unmarked_descriptions": [
     {
       "screen_id": "SCR-033",
-      "name": "페이지 권한",
-      "description_text_node_id": "1677:6409",
+      "name": "탭 권한",
+      "description_text_node_id": "77:615",
       "scenario_text_node_ids": [
-        "1677:6407",
-        "1677:6408"
+        "77:616"
       ],
-      "status": "description_only"
+      "status": "description_only",
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "페이지 권한",
+          "description_text_node_id": "1677:6409",
+          "scenario_text_node_ids": [
+            "1677:6407",
+            "1677:6408"
+          ]
+        }
+      ]
     }
   ],
   "elements": [
@@ -24,99 +39,213 @@
       "screen_id": "SCR-033",
       "source_label": "1",
       "name": "에이전트 리스트",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6417",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "87:353",
+      "description_number_node_id": "87:356",
       "scenario_text_node_ids": [
-        "1677:6414",
-        "1677:6415",
-        "1677:6416",
-        "1677:11739"
+        "87:349"
       ],
       "marker_node_ids": [
-        "1677:6554"
+        "79:324"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1",
+        "v.3A.1": "3"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 리스트",
+          "description_text_node_id": "1677:6417",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6414",
+            "1677:6415",
+            "1677:6416",
+            "1677:11739"
+          ],
+          "marker_node_ids": [
+            "1677:6554"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#1-1",
       "screen_id": "SCR-033",
       "source_label": "1-1",
-      "name": "작업 진행 중",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1678:2331",
-      "description_number_node_id": null,
+      "name": "진행 중",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:433",
+      "description_number_node_id": "90:436",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1678:1145"
+        "79:348"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-1",
+        "v.3A.1": "5-3"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "작업 진행 중",
+          "description_text_node_id": "1678:2331",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1678:1145"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#1-2",
       "screen_id": "SCR-033",
       "source_label": "1-2",
-      "name": "성공 응답 수신",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1678:2337",
-      "description_number_node_id": null,
+      "name": "성공",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:421",
+      "description_number_node_id": "90:424",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1678:1155"
+        "79:340"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-2",
+        "v.3A.1": "5-1"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "성공 응답 수신",
+          "description_text_node_id": "1678:2337",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1678:1155"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#1-3",
       "screen_id": "SCR-033",
       "source_label": "1-3",
-      "name": "실패 응답 수신",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1678:2343",
-      "description_number_node_id": null,
+      "name": "실패",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:427",
+      "description_number_node_id": "90:430",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1678:1159"
+        "79:344"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-3",
+        "v.3A.1": "5-2"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "실패 응답 수신",
+          "description_text_node_id": "1678:2343",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1678:1159"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#1-4",
       "screen_id": "SCR-033",
       "source_label": "1-4",
       "name": "에이전트 탭 아이콘",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:11732",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "87:331",
+      "description_number_node_id": "87:334",
       "scenario_text_node_ids": [
-        "1677:11737"
+        "87:327"
       ],
       "marker_node_ids": [
-        "1677:6388"
+        "90:353"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-4",
+        "v.3A.1": "1"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 탭 아이콘",
+          "description_text_node_id": "1677:11732",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:11737"
+          ],
+          "marker_node_ids": [
+            "1677:6388"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2",
       "screen_id": "SCR-033",
       "source_label": "2",
-      "name": "에이전트 채팅",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6424",
-      "description_number_node_id": null,
+      "name": "에이전트 채팅 - 시작 전",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:442",
+      "description_number_node_id": "90:445",
       "scenario_text_node_ids": [
-        "1677:6423"
+        "90:441"
       ],
       "marker_node_ids": [
-        "1677:6557"
+        "79:352"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2",
+        "v.3A.1": "6"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 채팅",
+          "description_text_node_id": "1677:6424",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6423"
+          ],
+          "marker_node_ids": [
+            "1677:6557"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-1",
@@ -133,24 +262,48 @@
         "1677:6330"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2-1"
+      }
     },
     {
       "element_ref": "SCR-033#2-2",
       "screen_id": "SCR-033",
       "source_label": "2-2",
       "name": "채팅 입력 필드",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6438",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "125:58",
+      "description_number_node_id": "125:61",
       "scenario_text_node_ids": [
-        "1677:6437"
+        "125:57"
       ],
       "marker_node_ids": [
-        "1677:6333"
+        "79:383"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-2",
+        "v.3A.1": "11"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "채팅 입력 필드",
+          "description_text_node_id": "1677:6438",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6437"
+          ],
+          "marker_node_ids": [
+            "1677:6333"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-2-1",
@@ -165,24 +318,48 @@
         "1677:6560"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2-2-1"
+      }
     },
     {
       "element_ref": "SCR-033#2-3",
       "screen_id": "SCR-033",
       "source_label": "2-3",
       "name": "파일 업로드 아이콘",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6450",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "128:38",
+      "description_number_node_id": "128:41",
       "scenario_text_node_ids": [
-        "1677:6449"
+        "128:37"
       ],
       "marker_node_ids": [
-        "1677:6336"
+        "79:417"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-3",
+        "v.3A.1": "12"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "파일 업로드 아이콘",
+          "description_text_node_id": "1677:6450",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6449"
+          ],
+          "marker_node_ids": [
+            "1677:6336"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-3-1",
@@ -197,37 +374,77 @@
         "1677:6363"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2-3-1"
+      }
     },
     {
       "element_ref": "SCR-033#2-3-2",
       "screen_id": "SCR-033",
       "source_label": "2-3-2",
-      "name": "파일이 포함된 채팅 전송 시",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6460",
-      "description_number_node_id": null,
+      "name": "사용자 입력 (파일 첨부)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "92:343",
+      "description_number_node_id": "92:346",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1677:6265"
+        "80:446"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-3-2",
+        "v.3A.1": "8-2"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "파일이 포함된 채팅 전송 시",
+          "description_text_node_id": "1677:6460",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6265"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-3-3",
       "screen_id": "SCR-033",
       "source_label": "2-3-3",
       "name": "형식 미준수 토스트 메세지",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6465",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "131:71",
+      "description_number_node_id": "131:74",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1677:6367"
+        "80:489"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-3-3",
+        "v.3A.1": "12-1"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "형식 미준수 토스트 메세지",
+          "description_text_node_id": "1677:6465",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6367"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-3-4",
@@ -242,42 +459,86 @@
         "1677:6371"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2-3-4"
+      }
     },
     {
       "element_ref": "SCR-033#2-4",
       "screen_id": "SCR-033",
       "source_label": "2-4",
       "name": "채팅 전송 버튼",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6480",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:43",
+      "description_number_node_id": "133:46",
       "scenario_text_node_ids": [
-        "1677:6477",
-        "1677:6478",
-        "1677:6479",
-        "1679:1160"
+        "133:57"
       ],
       "marker_node_ids": [
-        "1677:6339"
+        "79:421"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-4",
+        "v.3A.1": "13"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "채팅 전송 버튼",
+          "description_text_node_id": "1677:6480",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6477",
+            "1677:6478",
+            "1677:6479",
+            "1679:1160"
+          ],
+          "marker_node_ids": [
+            "1677:6339"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-4-1",
       "screen_id": "SCR-033",
       "source_label": "2-4-1",
-      "name": "에이전트 작업 중지 버튼",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6485",
-      "description_number_node_id": null,
-      "scenario_text_node_ids": [],
-      "marker_node_ids": [
-        "1677:6236"
+      "name": "전송 버튼 - 중지",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:60",
+      "description_number_node_id": "133:63",
+      "scenario_text_node_ids": [
+        "133:65"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_node_ids": [
+        "80:501"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-4-1",
+        "v.3A.1": "13-2"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 작업 중지 버튼",
+          "description_text_node_id": "1677:6485",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6236"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-4-2",
@@ -292,120 +553,319 @@
         "1681:1141"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2-4-2"
+      }
     },
     {
       "element_ref": "SCR-033#2-5",
       "screen_id": "SCR-033",
       "source_label": "2-5",
       "name": "입력 시나리오",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6492",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "91:336",
+      "description_number_node_id": "91:339",
       "scenario_text_node_ids": [
-        "1677:6491"
+        "91:335"
       ],
       "marker_node_ids": [
-        "1677:6342"
+        "79:356"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-5",
+        "v.3A.1": "7"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "입력 시나리오",
+          "description_text_node_id": "1677:6492",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6491"
+          ],
+          "marker_node_ids": [
+            "1677:6342"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-5-1",
       "screen_id": "SCR-033",
       "source_label": "2-5-1",
       "name": "채팅 시나리오",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6497",
-      "description_number_node_id": null,
-      "scenario_text_node_ids": [],
-      "marker_node_ids": [
-        "1677:6345"
+      "source_page": "v.3A.1",
+      "description_text_node_id": "91:325",
+      "description_number_node_id": "91:328",
+      "scenario_text_node_ids": [
+        "91:330"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_node_ids": [
+        "79:360"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-5-1",
+        "v.3A.1": "7-1"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "채팅 시나리오",
+          "description_text_node_id": "1677:6497",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6345"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#2-5-2",
       "screen_id": "SCR-033",
       "source_label": "2-5-2",
       "name": "파일 시나리오",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6502",
-      "description_number_node_id": null,
-      "scenario_text_node_ids": [],
-      "marker_node_ids": [
-        "1677:6348"
+      "source_page": "v.3A.1",
+      "description_text_node_id": "91:342",
+      "description_number_node_id": "91:345",
+      "scenario_text_node_ids": [
+        "91:347"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_node_ids": [
+        "79:364"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2-5-2",
+        "v.3A.1": "7-2"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "파일 시나리오",
+          "description_text_node_id": "1677:6502",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6348"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
+    },
+    {
+      "element_ref": "SCR-033#2-6",
+      "screen_id": "SCR-033",
+      "source_label": "6-1",
+      "name": "에이전트 채팅 - 진행 중",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:448",
+      "description_number_node_id": "90:451",
+      "scenario_text_node_ids": [
+        "90:453"
+      ],
+      "marker_node_ids": [
+        "90:349"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "6-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#2-7",
+      "screen_id": "SCR-033",
+      "source_label": "6-2",
+      "name": "에이전트 채팅 - 조회 실패",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:238",
+      "description_number_node_id": "133:241",
+      "scenario_text_node_ids": [
+        "133:243"
+      ],
+      "marker_node_ids": [
+        "133:162"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "6-2"
+      },
+      "description_source": "v.3A.1"
     },
     {
       "element_ref": "SCR-033#3",
       "screen_id": "SCR-033",
       "source_label": "3",
-      "name": "작업 중 스트리밍 문구",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6509",
-      "description_number_node_id": null,
+      "name": "에이전트 응답 (대기 중)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:66",
+      "description_number_node_id": "120:69",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:470"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3",
+        "v.3A.1": "10-4"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "작업 중 스트리밍 문구",
+          "description_text_node_id": "1677:6509",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6508"
+          ],
+          "marker_node_ids": [
+            "1677:6233"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
+    },
+    {
+      "element_ref": "SCR-033#3-1",
+      "screen_id": "SCR-033",
+      "source_label": "3-1",
+      "name": "에이전트 리스트 - 조회 실패",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:230",
+      "description_number_node_id": "133:233",
       "scenario_text_node_ids": [
-        "1677:6508"
+        "133:235"
       ],
       "marker_node_ids": [
-        "1677:6233"
+        "133:211"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "3-1"
+      },
+      "description_source": "v.3A.1"
     },
     {
       "element_ref": "SCR-033#4",
       "screen_id": "SCR-033",
       "source_label": "4",
-      "name": "‘이전으로 되돌리기’ 버튼",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6516",
-      "description_number_node_id": null,
-      "scenario_text_node_ids": [
-        "1677:6515"
-      ],
+      "name": "에이전트 응답 (반영 완료 시)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:36",
+      "description_number_node_id": "120:39",
+      "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1677:6218"
+        "80:450"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "4",
+        "v.3A.1": "10-1"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "‘이전으로 되돌리기’ 버튼",
+          "description_text_node_id": "1677:6516",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6515"
+          ],
+          "marker_node_ids": [
+            "1677:6218"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#4-1",
       "screen_id": "SCR-033",
       "source_label": "4-1",
-      "name": "‘작업 내용을 이전으로 되돌렸어요.’ 문구",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6521",
-      "description_number_node_id": null,
+      "name": "에이전트 응답 (되돌리기 완료)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:48",
+      "description_number_node_id": "120:51",
       "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1677:6357"
+        "80:458"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "4-1",
+        "v.3A.1": "10-1-2"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "‘작업 내용을 이전으로 되돌렸어요.’ 문구",
+          "description_text_node_id": "1677:6521",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [],
+          "marker_node_ids": [
+            "1677:6357"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#5",
       "screen_id": "SCR-033",
       "source_label": "5",
-      "name": "‘다시 시도하기’ 버튼",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:6528",
-      "description_number_node_id": null,
-      "scenario_text_node_ids": [
-        "1677:6527"
-      ],
+      "name": "에이전트 응답 (실패)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:60",
+      "description_number_node_id": "120:63",
+      "scenario_text_node_ids": [],
       "marker_node_ids": [
-        "1677:6262"
+        "80:466"
       ],
-      "marker_scope": "frame",
-      "status": "matched"
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3.9": "5",
+        "v.3A.1": "10-3"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "‘다시 시도하기’ 버튼",
+          "description_text_node_id": "1677:6528",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:6527"
+          ],
+          "marker_node_ids": [
+            "1677:6262"
+          ],
+          "marker_scope": "frame"
+        }
+      ]
     },
     {
       "element_ref": "SCR-033#6",
@@ -420,7 +880,11 @@
       ],
       "marker_node_ids": [],
       "marker_scope": null,
-      "status": "description_only"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "6"
+      }
     },
     {
       "element_ref": "SCR-033#6-1",
@@ -435,7 +899,11 @@
         "1677:6351"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "6-1"
+      }
     },
     {
       "element_ref": "SCR-033#6-2",
@@ -450,7 +918,11 @@
         "1677:6354"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "6-2"
+      }
     },
     {
       "element_ref": "SCR-033#6-3",
@@ -465,24 +937,570 @@
         "1677:6360"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "6-3"
+      }
     },
     {
       "element_ref": "SCR-033#7",
       "screen_id": "SCR-033",
       "source_label": "7",
-      "name": "에이전트 응답 알림 토스트 메세지",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1679:1144",
-      "description_number_node_id": null,
+      "name": "작업 완료 토스트",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:68",
+      "description_number_node_id": "133:71",
       "scenario_text_node_ids": [
-        "1679:1143"
+        "133:73"
       ],
       "marker_node_ids": [
-        "1679:1149"
+        "80:547"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "7",
+        "v.3A.1": "14"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "에이전트 응답 알림 토스트 메세지",
+          "description_text_node_id": "1679:1144",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1679:1143"
+          ],
+          "marker_node_ids": [
+            "1679:1149"
+          ],
+          "marker_scope": "section"
+        }
+      ]
+    },
+    {
+      "element_ref": "SCR-033#8",
+      "screen_id": "SCR-033",
+      "source_label": "8",
+      "name": "사용자 입력",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "91:353",
+      "description_number_node_id": "91:356",
+      "scenario_text_node_ids": [
+        "91:352"
+      ],
+      "marker_node_ids": [
+        "79:379"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "8"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#8-1",
+      "screen_id": "SCR-033",
+      "source_label": "8-1",
+      "name": "사용자 입력 (hover 시)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "92:337",
+      "description_number_node_id": "92:340",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "79:409"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "8-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#8-3",
+      "screen_id": "SCR-033",
+      "source_label": "8-3",
+      "name": "사용자 입력 (카카오톡으로 전송 시)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "92:349",
+      "description_number_node_id": "92:352",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "90:385"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "8-3"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#9",
+      "screen_id": "SCR-033",
+      "source_label": "9",
+      "name": "파일 카드",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "92:358",
+      "description_number_node_id": "92:361",
+      "scenario_text_node_ids": [
+        "92:357"
+      ],
+      "marker_node_ids": [
+        "92:324"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "9"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#9-1",
+      "screen_id": "SCR-033",
+      "source_label": "9-1",
+      "name": "파일 카드 - 처리 실패",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "94:325",
+      "description_number_node_id": "94:328",
+      "scenario_text_node_ids": [
+        "94:330"
+      ],
+      "marker_node_ids": [
+        "92:328"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "9-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#9-2",
+      "screen_id": "SCR-033",
+      "source_label": "9-2",
+      "name": "파일 카드 - 업로드 중",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "129:36",
+      "description_number_node_id": "129:39",
+      "scenario_text_node_ids": [
+        "129:41"
+      ],
+      "marker_node_ids": [
+        "92:332"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "9-2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#9-3",
+      "screen_id": "SCR-033",
+      "source_label": "9-3",
+      "name": "파일 카드 - 전송 전",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "131:36",
+      "description_number_node_id": "131:39",
+      "scenario_text_node_ids": [
+        "131:41"
+      ],
+      "marker_node_ids": [
+        "131:64"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "9-3"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10",
+      "screen_id": "SCR-033",
+      "source_label": "10",
+      "name": "에이전트 응답",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "92:367",
+      "description_number_node_id": "92:370",
+      "scenario_text_node_ids": [
+        "92:366"
+      ],
+      "marker_node_ids": [
+        "79:413"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-1-1",
+      "screen_id": "SCR-033",
+      "source_label": "10-1-1",
+      "name": "‘이전으로 되돌리기’ 버튼 (대기)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:42",
+      "description_number_node_id": "120:45",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:454"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-1-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-2",
+      "screen_id": "SCR-033",
+      "source_label": "10-2",
+      "name": "에이전트 응답 (파일 처리 실패)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "120:54",
+      "description_number_node_id": "120:57",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:462"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-5",
+      "screen_id": "SCR-033",
+      "source_label": "10-5",
+      "name": "에이전트 응답 (대기 중 질문)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "123:36",
+      "description_number_node_id": "123:39",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:509"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-5"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-5-1",
+      "screen_id": "SCR-033",
+      "source_label": "10-5-1",
+      "name": "‘완료’ 버튼",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "124:36",
+      "description_number_node_id": "124:39",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "119:35"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-5-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-5-2",
+      "screen_id": "SCR-033",
+      "source_label": "10-5-2",
+      "name": "‘완료’ 버튼 대기 중",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "124:42",
+      "description_number_node_id": "124:45",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "119:39"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-5-2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-6",
+      "screen_id": "SCR-033",
+      "source_label": "10-6",
+      "name": "에이전트 응답 (질문 이후)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "123:42",
+      "description_number_node_id": "123:45",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:505"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-6"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-6-1",
+      "screen_id": "SCR-033",
+      "source_label": "10-6-1",
+      "name": "사용자가 질문에 대한 답을 선택한 경우",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "125:36",
+      "description_number_node_id": "125:39",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:513"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-6-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-6-2",
+      "screen_id": "SCR-033",
+      "source_label": "10-6-2",
+      "name": "질문 대기 시간이 만료되어 사용자가 답을 선택하지 않은 경우",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "125:42",
+      "description_number_node_id": "125:45",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:517"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-6-2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#10-7",
+      "screen_id": "SCR-033",
+      "source_label": "10-7",
+      "name": "에이전트 응답 (중지)",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "141:52",
+      "description_number_node_id": "141:55",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "141:109"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10-7"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#12-2",
+      "screen_id": "SCR-033",
+      "source_label": "12-2",
+      "name": "개수 초과 토스트 메세지",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "132:37",
+      "description_number_node_id": "132:40",
+      "scenario_text_node_ids": [],
+      "marker_node_ids": [
+        "80:493"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "12-2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#13-1",
+      "screen_id": "SCR-033",
+      "source_label": "13-1",
+      "name": "전송 버튼 - 활성화",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "133:49",
+      "description_number_node_id": "133:52",
+      "scenario_text_node_ids": [
+        "133:54"
+      ],
+      "marker_node_ids": [
+        "80:497"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "13-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#14-1",
+      "screen_id": "SCR-033",
+      "source_label": "14-1",
+      "name": "작업 실패 토스트",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "141:57",
+      "description_number_node_id": "141:60",
+      "scenario_text_node_ids": [
+        "141:62"
+      ],
+      "marker_node_ids": [
+        "141:112"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "14-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#15",
+      "screen_id": "SCR-033",
+      "source_label": "15",
+      "name": "경험 선택 대기 토스트",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "141:64",
+      "description_number_node_id": "141:67",
+      "scenario_text_node_ids": [
+        "141:69"
+      ],
+      "marker_node_ids": [
+        "141:88"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "15"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#16",
+      "screen_id": "SCR-033",
+      "source_label": "16",
+      "name": "편집 제한 토스트",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "141:71",
+      "description_number_node_id": "141:74",
+      "scenario_text_node_ids": [
+        "141:76"
+      ],
+      "marker_node_ids": [
+        "141:98"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "16"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#17",
+      "screen_id": "SCR-033",
+      "source_label": "2",
+      "name": "카카오톡 아이콘",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:399",
+      "description_number_node_id": "90:402",
+      "scenario_text_node_ids": [
+        "90:397"
+      ],
+      "marker_node_ids": [
+        "79:328"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "2"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#17-1",
+      "screen_id": "SCR-033",
+      "source_label": "2-1",
+      "name": "카톡 이동 모달",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:404",
+      "description_number_node_id": "90:407",
+      "scenario_text_node_ids": [
+        "90:409"
+      ],
+      "marker_node_ids": [
+        "90:389"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "2-1"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#18",
+      "screen_id": "SCR-033",
+      "source_label": "4",
+      "name": "그룹 아코디언",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "89:330",
+      "description_number_node_id": "89:333",
+      "scenario_text_node_ids": [
+        "89:327"
+      ],
+      "marker_node_ids": [
+        "79:332"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "4"
+      },
+      "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#19",
+      "screen_id": "SCR-033",
+      "source_label": "5",
+      "name": "에이전트 리스트 아이템",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "90:415",
+      "description_number_node_id": "90:418",
+      "scenario_text_node_ids": [
+        "90:414"
+      ],
+      "marker_node_ids": [
+        "79:336"
+      ],
+      "marker_scope": "frame",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "5"
+      },
+      "description_source": "v.3A.1"
     },
     {
       "element_ref": "SCR-034#1",
@@ -500,7 +1518,12 @@
         "1677:6618"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "1"
+      },
+      "replaced_by": "SCR-033#17"
     },
     {
       "element_ref": "SCR-034#1-1",
@@ -517,7 +1540,12 @@
         "1677:6621"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "1-1"
+      },
+      "replaced_by": "SCR-033#17-1"
     },
     {
       "element_ref": "SCR-034#2",
@@ -534,7 +1562,12 @@
         "1677:6589"
       ],
       "marker_scope": "frame",
-      "status": "matched"
+      "status": "removed",
+      "removed_in": "v.3A.1",
+      "labels": {
+        "v.3.9": "2"
+      },
+      "replaced_by": "SCR-033#8-3"
     }
   ]
 }
