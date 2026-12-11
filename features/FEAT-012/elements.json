@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-012",
-  "source_version": "v.3.9",
+  "source_version": "v.3A.1",
   "marker_scope_values": {
     "frame": "화면 Frame 내부 마킹",
     "section": "Section 위 화면 Frame 밖 마킹"
@@ -46,6 +46,10 @@
     }
   ],
   "marker_only": [],
+  "source_versions": [
+    "v.3.9",
+    "v.3A.1"
+  ],
   "elements": [
     {
       "element_ref": "SCR-032#1",
@@ -62,7 +66,10 @@
         "1677:1479"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1"
+      }
     },
     {
       "element_ref": "SCR-032#1-1",
@@ -79,7 +86,10 @@
         "1677:1576"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-1"
+      }
     },
     {
       "element_ref": "SCR-032#1-2",
@@ -96,7 +106,10 @@
         "1677:1588"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-2"
+      }
     },
     {
       "element_ref": "SCR-032#1-3",
@@ -113,7 +126,10 @@
         "1677:1591"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-3"
+      }
     },
     {
       "element_ref": "SCR-032#1-4",
@@ -130,7 +146,10 @@
         "1677:1594"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-4"
+      }
     },
     {
       "element_ref": "SCR-032#1-4-1",
@@ -147,7 +166,10 @@
         "1677:1613"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-4-1"
+      }
     },
     {
       "element_ref": "SCR-032#1-5",
@@ -164,7 +186,10 @@
         "1677:1600"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "1-5"
+      }
     },
     {
       "element_ref": "SCR-032#2",
@@ -181,7 +206,10 @@
         "1677:1482"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "2"
+      }
     },
     {
       "element_ref": "SCR-032#3",
@@ -201,7 +229,10 @@
         "1677:1485"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3"
+      }
     },
     {
       "element_ref": "SCR-032#3-1",
@@ -216,7 +247,10 @@
         "1677:1579"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3-1"
+      }
     },
     {
       "element_ref": "SCR-032#3-2",
@@ -231,7 +265,10 @@
         "1677:1585"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3-2"
+      }
     },
     {
       "element_ref": "SCR-032#3-2-1",
@@ -246,7 +283,10 @@
         "1677:1616"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3-2-1"
+      }
     },
     {
       "element_ref": "SCR-032#3-3",
@@ -261,7 +301,10 @@
         "1677:1582"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "3-3"
+      }
     },
     {
       "element_ref": "SCR-032#4",
@@ -278,41 +321,84 @@
         "1677:1488"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "4"
+      }
     },
     {
       "element_ref": "SCR-032#5",
       "screen_id": "SCR-032",
       "source_label": "5",
       "name": "로그인 안내 모달",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:1439",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "74:601",
+      "description_number_node_id": "74:604",
       "scenario_text_node_ids": [
-        "1677:1438"
+        "74:600"
       ],
       "marker_node_ids": [
-        "1677:1491"
+        "133:101"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "5",
+        "v.3A.1": "5"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "로그인 안내 모달",
+          "description_text_node_id": "1677:1439",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:1438"
+          ],
+          "marker_node_ids": [
+            "1677:1491"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-032#6",
       "screen_id": "SCR-032",
       "source_label": "6",
       "name": "안내 툴팁",
-      "source_page": "v.3.9",
-      "description_text_node_id": "1677:1446",
-      "description_number_node_id": null,
+      "source_page": "v.3A.1",
+      "description_text_node_id": "68:773",
+      "description_number_node_id": "68:776",
       "scenario_text_node_ids": [
-        "1677:1445"
+        "68:772"
       ],
       "marker_node_ids": [
-        "1677:1494"
+        "133:105"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "6",
+        "v.3A.1": "6"
+      },
+      "description_source": "v.3A.1",
+      "previous_versions": [
+        {
+          "version": "v.3.9",
+          "name": "안내 툴팁",
+          "description_text_node_id": "1677:1446",
+          "description_number_node_id": null,
+          "scenario_text_node_ids": [
+            "1677:1445"
+          ],
+          "marker_node_ids": [
+            "1677:1494"
+          ],
+          "marker_scope": "section"
+        }
+      ]
     },
     {
       "element_ref": "SCR-032#7",
@@ -329,7 +415,10 @@
         "1677:1497"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "7"
+      }
     },
     {
       "element_ref": "SCR-032#7-1",
@@ -344,7 +433,10 @@
         "1677:1597"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "7-1"
+      }
     },
     {
       "element_ref": "SCR-032#8",
@@ -362,7 +454,10 @@
         "1677:1500"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "8"
+      }
     },
     {
       "element_ref": "SCR-032#9",
@@ -379,7 +474,31 @@
         "1677:1503"
       ],
       "marker_scope": "section",
-      "status": "matched"
+      "status": "matched",
+      "labels": {
+        "v.3.9": "9"
+      }
+    },
+    {
+      "element_ref": "SCR-032#10",
+      "screen_id": "SCR-032",
+      "source_label": "10",
+      "name": "요청 처리 실패 토스트 메세지",
+      "source_page": "v.3A.1",
+      "description_text_node_id": "42:358",
+      "description_number_node_id": "42:361",
+      "scenario_text_node_ids": [
+        "42:357"
+      ],
+      "marker_node_ids": [
+        "133:109"
+      ],
+      "marker_scope": "section",
+      "status": "matched",
+      "labels": {
+        "v.3A.1": "10"
+      },
+      "description_source": "v.3A.1"
     }
   ]
 }
