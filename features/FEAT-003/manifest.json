@@ -47,9 +47,9 @@
       "previous_source_url": "https://app.notion.com/p/a2866be5909b837eb36481911d9703b0",
       "source_page_id": "41f66be5-909b-80bc-b8d6-d1c0b5e51cad",
       "source_title": "에이전트 요구사항",
-      "source_last_edited_at": "2026-12-11T16:57:05.768Z",
-      "collected_at": "2026-12-11T17:08:00Z",
-      "source_content_sha256": "b806d370c50e388aac3964c5af7029bca394a90a5f85baafd54bdf75edd9fa16",
+      "source_last_edited_at": "2026-12-11T17:23:23.459Z",
+      "collected_at": "2026-12-11T17:25:00Z",
+      "source_content_sha256": "89fba5790a2ea47ab2a4334e05cbde05f8d7347a2d615c121a021f34bc180b6b",
       "source_content_basis": "Notion 페이지 블록 트리를 Markdown 형태 텍스트로 변환한 UTF-8 전문. 표는 열 순서대로 「| 셀 |」 행, 코드 블록은 언어명 포함. 목록 들여쓰기 2칸·번호 목록 순번 표기, 빈 문단·목차 블록 제외",
       "version_note": "원문 버전 표기 없음. 함께 등록한 v.3A 화면설계서 v.3A.1을 적용 버전으로 기록",
       "transform_note": "FEAT-002 블록 정책과 중복되는 글자 수·위계·기본 카테고리 이름 규칙은 FEAT-002 링크로 대체. 원문 「[에이전트X]」 표기는 「백엔드 처리」로 표기. 템플릿 Notion 링크는 레포 경로로 연결. Notion 열 배치의 Tool 명세는 순서대로 나열",
@@ -70,8 +70,8 @@
         "133:245"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-11T17:08:00Z",
-      "source_content_sha256": "9929b8250297d6bdc64622fbf13d4569d73b0177ea091a31ed37259dc37d8b6b",
+      "collected_at": "2026-12-11T17:25:00Z",
+      "source_content_sha256": "252640c64f65be3b9cacaab4e2f72802f1277245e7f929bf15a95d0c0ee93d67",
       "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.1에 연결",
       "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회",
@@ -395,9 +395,9 @@
       "path": "assets/wireframes/overview.png",
       "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245",
       "source_node_id": "133:245",
-      "captured_at": "2026-12-11T17:28:18Z",
+      "captured_at": "2026-12-11T17:42:53Z",
       "width": 1040,
-      "height": 4113,
+      "height": 4159,
       "capture_note": "Figma download_assets로 Section 133:245 전체를 긴 변 약 4096px(배율 0.4819)로 렌더. 화면 설명 패널 포함. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
     }
   ]
