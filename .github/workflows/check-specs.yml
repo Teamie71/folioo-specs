@@ -20,3 +20,11 @@ jobs:
           python-version: "3.12"
       - name: 정합성 검사
         run: python3 scripts/check_specs.py
+      - name: 커밋 규칙 검사
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.head_ref }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: python3 scripts/check_commits.py

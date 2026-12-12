@@ -80,10 +80,11 @@ folioo-specs/
 │   ├── screens.json                         # 화면 ID와 위치
 │   └── documents.json                       # 문서 ID와 위치
 ├── scripts/
-│   └── check_specs.py                       # 기획 정합성 검사 (읽기 전용)
+│   ├── check_specs.py                       # 기획 정합성 검사 (읽기 전용)
+│   └── check_commits.py                     # PR 커밋·브랜치·제목 규칙 검사 (읽기 전용)
 ├── .github/
 │   └── workflows/
-│       └── check-specs.yml                  # PR·main 정합성 검사 실행
+│       └── check-specs.yml                  # PR·main 정합성 검사, PR 커밋 규칙 검사 실행
 ├── README.md                                # 레포 소개와 문서 탐색
 ├── AGENTS.md                                # 문서 편집·관리·커밋·PR 기준
 ├── .coderabbit.yaml                         # CodeRabbit 설정
