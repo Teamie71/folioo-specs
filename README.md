@@ -28,8 +28,9 @@
 | `✨ add` | 기획 내용 추가 | 확인 |
 | `✏️ change` | 기획 내용 변경 | 확인 |
 | `🩹 fix` | 기획 오류 정정 | 확인 |
+| `🔍 clarify` | 기획 표현 명확화 | 확인. 만들 것은 그대로이며 이해가 맞는지 확인 |
 | `📌 decision` | 결정 기록 추가·수정 | 결정 이유가 필요할 때 확인 |
-| `🔧 chore` | 레포 관리 (구조·기록 방식·링크·색인 등) | 확인하지 않아도 됨. 기획 내용 변경 없음 |
+| `🔧 chore` | 레포 관리 (구조·기록 방식·링크·색인, 기획 변경에 따른 출처·버전 기록 등) | 확인하지 않아도 됨. 기획 내용 변경 없음 |
 
 - PR 목록에서 기능 라벨로 필터하면 해당 기능의 기획 문서가 바뀐 PR만 모아서 조회. 라벨 도입 이전 PR에는 라벨이 없으므로 전체 변경은 History로 확인. 대체 관계에 있는 기능은 같은 라벨 사용.
 - 업데이트 단위로 기능별 변경을 볼 때는 업데이트 `manifest.json`의 `features[]`와 각 `changes[]`의 요약·PR 확인.
@@ -79,10 +80,11 @@ folioo-specs/
 │   ├── screens.json                         # 화면 ID와 위치
 │   └── documents.json                       # 문서 ID와 위치
 ├── scripts/
-│   └── check_specs.py                       # 기획 정합성 검사 (읽기 전용)
+│   ├── check_specs.py                       # 기획 정합성 검사 (읽기 전용)
+│   └── check_commits.py                     # PR 커밋·브랜치·제목 규칙 검사 (읽기 전용)
 ├── .github/
 │   └── workflows/
-│       └── check-specs.yml                  # PR·main 정합성 검사 실행
+│       └── check-specs.yml                  # PR·main 정합성 검사, PR 커밋 규칙 검사 실행
 ├── README.md                                # 레포 소개와 문서 탐색
 ├── AGENTS.md                                # 문서 편집·관리·커밋·PR 기준
 ├── .coderabbit.yaml                         # CodeRabbit 설정
