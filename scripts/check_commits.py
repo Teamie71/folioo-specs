@@ -21,7 +21,9 @@ CONTENT_TYPES = ("add", "change", "fix", "clarify")
 RECORD = re.compile(r"(^|/)(manifest\.json|elements\.json|wireframe\.json)$|^registry/")
 PLANNING_MD = re.compile(r"^(features|updates|policies)/.*\.md$")
 FRONT_MATTER_KEY = re.compile(r"^[+-](version|source_version|update_id|document_id|document_type|feature_id):")
-BRANCH = re.compile(r"^(planning/([A-Z]+-\d{3}[A-Z]?-)?[a-z0-9]+(-[a-z0-9]+)*|chore/[a-z0-9]+(-[a-z0-9]+)*)$")
+# planning/<대상>-<작업명>: 대상은 기능·문서 ID(FEAT-003·UPD-003A)나 대문자로 시작하는 문서명(IA·PRD), 생략 가능.
+# 작업명은 영문 소문자·숫자·하이픈. chore/<작업명>.
+BRANCH = re.compile(r"^(planning/([A-Z][A-Za-z0-9]*(-\d{3}[A-Z]?)?-)?[a-z0-9]+(-[a-z0-9]+)*|chore/[a-z0-9]+(-[a-z0-9]+)*)$")
 
 errors, warnings = [], []
 
