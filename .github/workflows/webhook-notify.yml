@@ -1,0 +1,59 @@
+name: 웹후크 알림
+
+# 작업 브랜치 커밋 push·PR 생성·PR 머지를 한 번씩 알린다.
+# main push는 PR 머지 알림으로 대신하므로 받지 않는다(AGENTS: main 직접 push 금지).
+# 🔧 chore 커밋·PR은 알리지 않는다(README: 확인하지 않아도 되는 변경).
+# 웹후크 주소는 저장소 Actions secret `WEBHOOK_URL`에 등록한다.
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    types: [opened, closed]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    if: >-
+      (github.event_name == 'push' && github.event.deleted != true && github.event.commits[0] != null) ||
+      (github.event_name == 'pull_request' && (github.event.action == 'opened' || github.event.pull_request.merged == true))
+    steps:
+      - name: 알림 전송
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WEBHOOK_URL:-}" ]; then
+            echo "WEBHOOK_URL 미등록 또는 사용 불가: 알림 생략"
+            exit 0
+          fi
+          chore='^🔧 chore'
+          # 이벤트 내용은 GitHub가 저장한 이벤트 파일에서 읽고, 스크립트에 직접 끼워 넣지 않음
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            text=$(jq -r --arg chore "$chore" '
+              [.commits[] | .message | split("\n")[0] | select(test($chore) | not)] as $subjects
+              | if ($subjects | length) == 0 then ""
+                else "[커밋] \(.ref | sub("refs/heads/"; "")) · \(.pusher.name)\n"
+                  + ($subjects | map("- " + .) | join("\n"))
+                  + "\n\(.compare)"
+                end' "$GITHUB_EVENT_PATH")
+          else
+            text=$(jq -r --arg chore "$chore" '
+              if (.pull_request.title | test($chore)) then ""
+              else (if .action == "opened" then "[PR 생성] " else "[머지] " end)
+                + "#\(.number) \(.pull_request.title)\n\(.pull_request.html_url)"
+              end' "$GITHUB_EVENT_PATH")
+          fi
+          if [ -z "$text" ]; then
+            echo "chore 변경만 있어 알림 생략"
+            exit 0
+          fi
+          # 디스코드 웹후크는 content, 그 외(슬랙 등)는 text 필드 사용
+          case "$WEBHOOK_URL" in
+            *discord.com/api/webhooks*|*discordapp.com/api/webhooks*) field=content ;;
+            *) field=text ;;
+          esac
+          jq -n --arg f "$field" --arg text "$text" '{($f): $text}' \
+            | curl -fsS -X POST -H 'Content-Type: application/json' --data @- "$WEBHOOK_URL"
