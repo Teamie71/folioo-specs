@@ -84,7 +84,8 @@ folioo-specs/
 │   └── check_commits.py                     # PR 커밋·브랜치·제목 규칙 검사 (읽기 전용)
 ├── .github/
 │   └── workflows/
-│       └── check-specs.yml                  # PR·main 정합성 검사, PR 커밋 규칙 검사 실행
+│       ├── check-specs.yml                  # PR·main 정합성 검사, PR 커밋 규칙 검사 실행
+│       └── webhook-notify.yml               # 작업 브랜치 커밋·PR 생성·머지 웹후크 알림 (chore 제외)
 ├── README.md                                # 레포 소개와 문서 탐색
 ├── AGENTS.md                                # 문서 편집·관리·커밋·PR 기준
 ├── .coderabbit.yaml                         # CodeRabbit 설정
