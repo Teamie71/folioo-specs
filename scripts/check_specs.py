@@ -297,6 +297,164 @@ for ref, item in all_elements.items():
     if target and target not in all_elements:
         err(f"elements.json: {ref} replaced_by 대상 없음 ({target})")
 
+# 8. 문서 속 ID·화면요소 참조
+def registry_items(name):
+    data = load_json(f"registry/{name}.json") or {}
+    return next((v for v in data.values() if isinstance(v, list)), [])
+
+
+REG_UPDATES = {i["update_id"]: i for i in registry_items("updates")}
+REG_FEATURES = {i["feature_id"]: i for i in registry_items("features")}
+REG_SCREENS = {i["screen_id"]: i for i in registry_items("screens")}
+REG_DOCUMENTS = {i["document_id"]: i for i in registry_items("documents")}
+UPDATE_BY_TITLE = {i["title"]: uid for uid, i in REG_UPDATES.items()}
+
+
+def update_key(title):
+    """업데이트 표기(v.3·v.3A)의 순서 키. 숫자 → 접미사 없음·A·B …"""
+    m = re.fullmatch(r"v\.(\d+)([A-Z]?)", title or "")
+    return (int(m.group(1)), m.group(2)) if m else None
+
+
+ID_PATTERNS = (("FEAT", REG_FEATURES), ("SCR", REG_SCREENS), ("DOC", REG_DOCUMENTS), ("UPD", REG_UPDATES))
+for path in md_files + sorted(glob.glob("**/*.json", recursive=True)):
+    text = open(path, encoding="utf-8").read()
+    for prefix, reg in ID_PATTERNS:
+        for ident in sorted(set(re.findall(prefix + r"-\d{3}[A-Z]?(?!\d)", text))):
+            if ident not in reg:
+                err(f"{path}: 색인에 없는 ID 언급 ({ident})")
+    if path.endswith(".md"):
+        for ref in sorted(set(re.findall(r"SCR-\d{3}#\d+(?:-\d+)*", text))):
+            item = all_elements.get(ref)
+            if not item:
+                err(f"{path}: 화면요소 참조 {ref}가 elements.json에 없음")
+            elif item.get("status") == "removed" and path.endswith("spec.md"):
+                warn(f"{path}: 기능명세가 삭제된 요소 {ref} 참조")
+
+# 9. 업데이트 배지·전면 개편 표기
+for md in sorted(glob.glob("features/*/spec.md") + glob.glob("features/*/policies/*.md") + glob.glob("policies/*.md")):
+    text = open(md, encoding="utf-8").read()
+    intro = re.search(r"도입: (v\.\d+[A-Z]?)", text)
+    revamp = re.search(r"전면 개편: (v\.\d+[A-Z]?)", text)
+    base = (revamp or intro).group(1) if (revamp or intro) else None
+    for badge in re.findall(r"^\s*(?:[-*]|\d+\.|\|)\s*`(v\.\d+[A-Z]?)`", text, re.M):
+        if badge not in UPDATE_BY_TITLE:
+            err(f"{md}: 색인에 없는 업데이트 배지 ({badge})")
+        elif base and update_key(badge) <= update_key(base):
+            err(f"{md}: 배지 {badge}가 기준 업데이트 {base} 이후가 아님 (도입·개편 업데이트 항목은 배지 없음)")
+
+# 10. 폐기·대체 관계와 결정 기록 파일
+for fid, item in REG_FEATURES.items():
+    if not os.path.exists(f"decisions/{fid}.md"):
+        err(f"decisions/{fid}.md: 결정 기록 파일 없음")
+    if item.get("status") == "deprecated":
+        if item.get("deprecated_in") not in REG_UPDATES:
+            err(f"registry/features.json: {fid} deprecated_in 오류 ({item.get('deprecated_in')})")
+        if "replaced_by" not in item:
+            err(f"registry/features.json: {fid} replaced_by 누락 (대체 기능 없으면 null)")
+        target = item.get("replaced_by")
+        if target and fid not in (REG_FEATURES.get(target, {}).get("replaces") or []):
+            err(f"registry/features.json: {fid}→{target} 대체 관계가 {target}의 replaces에 없음")
+        if os.path.exists(item.get("path", "")) and not re.search(r"^> \*\*폐기\*\*", open(item["path"], encoding="utf-8").read(), re.M):
+            err(f"{item['path']}: 폐기 기능 문서 상단에 폐기 표시 없음")
+    for replaced in item.get("replaces") or []:
+        if REG_FEATURES.get(replaced, {}).get("replaced_by") != fid:
+            err(f"registry/features.json: {fid}의 replaces {replaced}가 replaced_by로 연결되지 않음")
+for path in glob.glob("decisions/*.md"):
+    if os.path.basename(path)[:-3] not in REG_FEATURES:
+        err(f"{path}: 색인에 없는 기능의 결정 기록")
+for sid, item in REG_SCREENS.items():
+    if item.get("feature_id") not in REG_FEATURES:
+        err(f"registry/screens.json: {sid} 기능 ID 없음 ({item.get('feature_id')})")
+    if item.get("status") == "deprecated" and item.get("deprecated_in") not in REG_UPDATES:
+        err(f"registry/screens.json: {sid} deprecated_in 오류 ({item.get('deprecated_in')})")
+
+# 11. 업데이트 manifest 변경 기록
+CHANGE_TYPES = ("신규", "유지", "일부 수정", "전면 개편", "폐기")
+last_changed = {}
+for path in sorted(glob.glob("updates/*/manifest.json")):
+    data = load_json(path) or {}
+    uid = data.get("update_id")
+    for feature in data.get("features", []):
+        fid, kind, changes = feature.get("feature_id"), feature.get("change_type"), feature.get("changes", [])
+        if fid not in REG_FEATURES:
+            err(f"{path}: 색인에 없는 기능 ({fid})")
+            continue
+        if kind not in CHANGE_TYPES:
+            err(f"{path}: {fid} 변경 유형 값 오류 ({kind})")
+        if kind == "유지" and changes:
+            err(f"{path}: {fid} 「유지」인데 changes[] 기록 있음")
+        if kind != "유지" and not changes:
+            err(f"{path}: {fid} 「{kind}」인데 changes[] 비어 있음")
+        prs = [c.get("pull_request") for c in changes if c.get("pull_request")]
+        for pr in sorted({p for p in prs if prs.count(p) > 1}):
+            err(f"{path}: {fid} 같은 PR #{pr}의 changes[] 중복 (하나로 갱신)")
+        inherited = feature.get("inherited_from") or {}
+        if inherited.get("update_id") and inherited["update_id"] not in REG_UPDATES:
+            err(f"{path}: {fid} 계승 업데이트 없음 ({inherited['update_id']})")
+        if kind == "전면 개편" and inherited and uid in REG_UPDATES:
+            spec = REG_FEATURES[fid].get("path", "")
+            title = REG_UPDATES[uid]["title"]
+            if os.path.exists(spec) and f"전면 개편: {title}" not in open(spec, encoding="utf-8").read():
+                err(f"{spec}: 같은 ID 전면 개편인데 상단 「전면 개편: {title}」 표기 없음")
+        if changes and uid in REG_UPDATES:
+            prev = last_changed.get(fid)
+            if not prev or update_key(REG_UPDATES[uid]["title"]) > update_key(REG_UPDATES[prev]["title"]):
+                last_changed[fid] = uid
+
+# 12. 기능 manifest·front matter·이미지 기록
+def png_size(path):
+    with open(path, "rb") as f:
+        head = f.read(24)
+    return tuple(int.from_bytes(head[i:i + 4], "big") for i in (16, 20)) if head[:8] == b"\x89PNG\r\n\x1a\n" else None
+
+
+ASSET_KEYS = ("path", "source_url", "source_node_id", "captured_at", "width", "height")
+for path in sorted(glob.glob("features/*/manifest.json") + glob.glob("updates/*/manifest.json")):
+    data = load_json(path) or {}
+    base = os.path.dirname(path)
+    for asset in data.get("assets", []):
+        missing = [k for k in ASSET_KEYS if k not in asset]
+        if missing:
+            err(f"{path}: {asset.get('path')} 수집 정보 누락 ({', '.join(missing)})")
+        image = os.path.join(base, asset.get("path", ""))
+        if image.endswith(".png") and os.path.exists(image):
+            size = png_size(image)
+            if size and (asset.get("width"), asset.get("height")) != size:
+                err(f"{path}: {asset['path']} 기록 크기 {asset.get('width')}x{asset.get('height')}와 실제 {size[0]}x{size[1]} 불일치")
+    if not path.startswith("features/"):
+        continue
+    fid = data.get("feature_id")
+    if data.get("last_changed_update_id") not in REG_UPDATES:
+        err(f"{path}: last_changed_update_id가 색인에 없음 ({data.get('last_changed_update_id')})")
+    elif fid in last_changed and last_changed[fid] != data["last_changed_update_id"]:
+        err(f"{path}: last_changed_update_id {data['last_changed_update_id']}가 마지막 변경 업데이트 {last_changed[fid]}와 다름")
+    for ref in data.get("planning_refs", []):
+        doc = REG_DOCUMENTS.get(ref.get("document_id"))
+        if not doc or doc.get("path") != ref.get("path"):
+            err(f"{path}: planning_refs {ref.get('document_id')}의 경로가 색인과 다름 ({ref.get('path')})")
+    for image in glob.glob(os.path.join(base, "assets", "wireframes", "**", "*.png"), recursive=True):
+        name = os.path.basename(image)
+        if name == "overview.png":
+            continue
+        m = re.fullmatch(r"(SCR-\d{3})(?:-[a-z0-9.-]+)?\.png", name)
+        if not m:
+            err(f"{image}: 이미지 파일명 규칙 위반 (<SCR-ID>.png·<SCR-ID>-<state-name>.png·overview.png)")
+        elif REG_SCREENS.get(m.group(1), {}).get("feature_id") != fid:
+            err(f"{image}: 다른 기능 화면({m.group(1)})의 이미지")
+
+for md in sorted(glob.glob("features/*/*.md") + glob.glob("features/*/policies/*.md") + glob.glob("updates/*/*.md") + glob.glob("policies/*.md")):
+    fm = front_matter(md)
+    if not fm.get("document_id"):
+        continue
+    doc = REG_DOCUMENTS.get(fm["document_id"])
+    if not doc:
+        err(f"{md}: front matter document_id가 색인에 없음 ({fm['document_id']})")
+    elif doc.get("path") != md:
+        err(f"{md}: front matter document_id {fm['document_id']}의 색인 경로가 다름 ({doc.get('path')})")
+    if md.startswith("features/") and fm.get("feature_id") and fm["feature_id"] != md.split("/")[1]:
+        err(f"{md}: front matter feature_id {fm['feature_id']}가 폴더와 다름")
+
 for w in warnings:
     print(f"경고: {w}")
 for e in errors:

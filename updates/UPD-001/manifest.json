@@ -102,19 +102,7 @@
           ]
         },
         {
-          "summary": "포트폴리오 선택 ‘다음으로’ 버튼(PDF)의 활성화 조건에 텍스트 추출 완료 이후 명시",
-          "pull_request": 19,
-          "documents": [
-            {
-              "document_id": "DOC-020",
-              "path": "features/FEAT-005/screen-description.md",
-              "version_before": "v.1.17",
-              "version_after": "v.1.17"
-            }
-          ]
-        },
-        {
-          "summary": "포트폴리오 구조화 품질 평가 JSON 예시의 기간 변경 사례를 감점 기준표의 팩트 왜곡(-15점)으로 분류하고 total_score 82·assessment B로 정정",
+          "summary": "포트폴리오 선택 ‘다음으로’ 버튼(PDF)의 활성화 조건에 텍스트 추출 완료 이후 명시. 포트폴리오 구조화 품질 평가 JSON 예시의 기간 변경 사례를 감점 기준표의 팩트 왜곡(-15점)으로 분류하고 total_score 82·assessment B로 정정",
           "pull_request": 19,
           "documents": [
             {
@@ -122,6 +110,12 @@
               "path": "features/FEAT-005/spec.md",
               "version_before": null,
               "version_after": null
+            },
+            {
+              "document_id": "DOC-020",
+              "path": "features/FEAT-005/screen-description.md",
+              "version_before": "v.1.17",
+              "version_after": "v.1.17"
             }
           ]
         }
