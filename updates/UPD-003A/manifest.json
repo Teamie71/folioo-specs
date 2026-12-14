@@ -130,6 +130,30 @@
               "version_after": "v.3A.1"
             }
           ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.2 반영. 파일 첨부 크기 제한(파일당 100MB)과 크기 초과 토스트 메세지(12-3) 추가, 여러 파일 첨부 시 제외 순서·토스트 표시 순서 정리. 기능명세에 경험정리 조회 Tool의 변경안 조회 내부 함수화·반영 이력 조회 제외, 블록 편집 Tool의 변경안 폐기 삭제·변경안 보정 추가, 대화 조회 맥락을 최근 1턴으로 한정, 파일 형식별 추출 방식(파서·VLM), 요청 결합 판단 기준과 되돌리기 불가 안내 반영",
+          "pull_request": null,
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": "v.3A.1",
+              "version_after": "v.3A.2"
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3A.1",
+              "version_after": "v.3A.2"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": "v.3A.1",
+              "version_after": "v.3A.2"
+            }
+          ]
         }
       ]
     },
