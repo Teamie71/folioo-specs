@@ -283,6 +283,20 @@ def element_node_keys(value):
     return set()
 
 
+NODE_ID_TEXT = re.compile(r"(?<![\w.])\d+:\d+(?![\w.])")
+
+
+def element_node_texts(value):
+    """elements.json 문자열 값에 남은 Figma node ID 형식(예: 3347:146)을 찾는다."""
+    if isinstance(value, dict):
+        return set().union(*(element_node_texts(v) for v in value.values())) if value else set()
+    if isinstance(value, list):
+        return set().union(*(element_node_texts(v) for v in value)) if value else set()
+    if isinstance(value, str):
+        return set(NODE_ID_TEXT.findall(value))
+    return set()
+
+
 for path in glob.glob("features/*/elements.json"):
     data = load_json(path) or {}
     for key in ("reference_rule", "label_rule"):
@@ -291,11 +305,20 @@ for path in glob.glob("features/*/elements.json"):
     node_keys = element_node_keys(data)
     if node_keys:
         err(f"{path}: 화면요소 단위 Figma 노드 기록 ({', '.join(sorted(node_keys))}). 노드 ID는 wireframe.json·assets[]에만 기록")
+    node_texts = element_node_texts(data)
+    if node_texts:
+        err(f"{path}: 문자열 값에 Figma node ID 기록 ({', '.join(sorted(node_texts))}). 노드 ID는 wireframe.json·assets[]에만 기록")
+    for item in data.get("unmarked_descriptions", []):
+        source = item.get("description_source")
+        if source is not None and not version_key(source):
+            err(f"{path}: {item.get('screen_id')} {item.get('name')} description_source 버전 형식 오류 ({source})")
     for item in data.get("elements", []):
         ref = item.get("element_ref")
         if "revisions" in item:
             err(f"{path}: {ref} revisions[] 대신 previous_versions[] 사용")
         source = item.get("description_source")
+        if source is not None and not version_key(source):
+            err(f"{path}: {ref} description_source 버전 형식 오류 ({source})")
         keys = []
         for prev in item.get("previous_versions", []):
             pv = prev.get("version")
