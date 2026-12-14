@@ -47,7 +47,9 @@ SCREEN_VERSION = re.compile(r"v\.(\d+)([A-Z]?)\.(\d+)")
 
 def version_key(value):
     """업데이트 순서(숫자 → 접미사 없음·A·B …) 다음 순번 순으로 비교할 키."""
-    m = SCREEN_VERSION.fullmatch(value or "")
+    if not isinstance(value, str):
+        return None
+    m = SCREEN_VERSION.fullmatch(value)
     if not m:
         return None
     return (int(m.group(1)), m.group(2), int(m.group(3)))
@@ -268,26 +270,66 @@ for sd in sorted(glob.glob("features/*/screen-description.md")):
             if m and f"v.{m.group(1)}" not in versions_in_rows:
                 err(f"{sd}: {image} 해당 버전 번호를 쓰는 행이 없음 (삭제 대상)")
 
+ELEMENT_NODE_KEY = re.compile(r"node_ids?$|^marker_scope|^source_page$")
+
+
+def element_node_keys(value):
+    """elements.json 안의 화면요소 단위 Figma 노드 기록 키를 찾는다."""
+    if isinstance(value, dict):
+        found = {k for k in value if ELEMENT_NODE_KEY.search(k)}
+        for v in value.values():
+            found |= element_node_keys(v)
+        return found
+    if isinstance(value, list):
+        return set().union(*(element_node_keys(v) for v in value)) if value else set()
+    return set()
+
+
+NODE_ID_TEXT = re.compile(r"(?<![0-9A-Za-z_.])\d+:\d+(?![0-9A-Za-z_]|\.\d)")
+NODE_ID_URL = re.compile(r"node-id=(\d+(?:-|:|%3A)\d+)", re.I)
+
+
+def element_node_texts(value):
+    """elements.json 문자열 값에 남은 Figma node ID(예: 3347:146, URL의 node-id=3347-146)를 찾는다."""
+    if isinstance(value, dict):
+        return set().union(*(element_node_texts(v) for v in value.values())) if value else set()
+    if isinstance(value, list):
+        return set().union(*(element_node_texts(v) for v in value)) if value else set()
+    if isinstance(value, str):
+        return set(NODE_ID_TEXT.findall(value)) | set(NODE_ID_URL.findall(value))
+    return set()
+
+
 for path in glob.glob("features/*/elements.json"):
     data = load_json(path) or {}
     for key in ("reference_rule", "label_rule"):
         if key in data:
             err(f"{path}: 규칙 설명문 {key}는 AGENTS에만 기록")
+    node_keys = element_node_keys(data)
+    if node_keys:
+        err(f"{path}: 화면요소 단위 Figma 노드 기록 ({', '.join(sorted(node_keys))}). 노드 ID는 wireframe.json·assets[]에만 기록")
+    node_texts = element_node_texts(data)
+    if node_texts:
+        err(f"{path}: 문자열 값에 Figma node ID 기록 ({', '.join(sorted(node_texts))}). 노드 ID는 wireframe.json·assets[]에만 기록")
+    for item in data.get("unmarked_descriptions", []):
+        source = item.get("description_source")
+        if source is not None and not version_key(source):
+            err(f"{path}: {item.get('screen_id')} {item.get('name')} description_source 버전 형식 오류 ({source})")
     for item in data.get("elements", []):
         ref = item.get("element_ref")
         if "revisions" in item:
             err(f"{path}: {ref} revisions[] 대신 previous_versions[] 사용")
         source = item.get("description_source")
-        if item.get("status") != "removed" and source and item.get("source_page") and source != item.get("source_page"):
-            err(f"{path}: {ref} 기본 칸 노드 버전 {item.get('source_page')}와 설명 출처 {source} 불일치")
+        if source is not None and not version_key(source):
+            err(f"{path}: {ref} description_source 버전 형식 오류 ({source})")
         keys = []
         for prev in item.get("previous_versions", []):
             pv = prev.get("version")
             if not version_key(pv):
                 err(f"{path}: {ref} previous_versions 버전 형식 오류 ({pv})")
                 continue
-            if version_key(item.get("source_page")) and version_key(pv) >= version_key(item.get("source_page")):
-                err(f"{path}: {ref} previous_versions {pv}가 기본 칸 버전보다 이전이 아님")
+            if version_key(source) and version_key(pv) >= version_key(source):
+                err(f"{path}: {ref} previous_versions {pv}가 설명 출처 버전 {source}보다 이전이 아님")
             keys.append(version_key(pv))
         if keys != sorted(keys, reverse=True):
             err(f"{path}: {ref} previous_versions[]는 최신 순으로 기록")
