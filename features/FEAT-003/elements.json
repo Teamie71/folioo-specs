@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-003",
-  "source_version": "v.3A.1",
+  "source_version": "v.3A.2",
   "source_versions": [
     "v.3.9",
-    "v.3A.1"
+    "v.3A.1",
+    "v.3A.2"
   ],
   "unmarked_descriptions": [
     {
@@ -179,9 +180,10 @@
       "status": "matched",
       "labels": {
         "v.3.9": "2-3",
-        "v.3A.1": "12"
+        "v.3A.1": "12",
+        "v.3A.2": "12"
       },
-      "description_source": "v.3A.1",
+      "description_source": "v.3A.2",
       "previous_versions": [
         {
           "version": "v.3.9",
@@ -247,6 +249,7 @@
       "labels": {
         "v.3.9": "2-3-4"
       },
+      "replaced_by": "SCR-033#12-3",
       "description_source": "v.3.9"
     },
     {
@@ -719,6 +722,17 @@
         "v.3A.1": "12-2"
       },
       "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#12-3",
+      "screen_id": "SCR-033",
+      "source_label": "12-3",
+      "name": "크기 초과 토스트 메세지",
+      "status": "matched",
+      "labels": {
+        "v.3A.2": "12-3"
+      },
+      "description_source": "v.3A.2"
     },
     {
       "element_ref": "SCR-033#13-1",

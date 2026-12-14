@@ -3,28 +3,26 @@ document_id: DOC-043
 document_type: screen-description
 feature_id: FEAT-003
 update_id: UPD-003A
-version: "v.3A.1"
-revision_status: source-synced
+version: "v.3A.2"
 ---
 
 # 경험정리 에이전트 화면 설명
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3A · v.3A.1](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v.3A · v.3A.2](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=220-54) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: Section 렌더에서 화면 영역을 화면요소 번호 마킹과 함께 추출
 
-Figma 화면설계서 v.3A.1 「에이전트」 Section의 화면 설명. v.3A 전면 개편에 따라 화면 설명 전체를 v.3A.1 원문 기준으로 작성. 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../FEAT-002/screen-description.md) 화면 안에 표시
+Figma 화면설계서 v.3A.2 「에이전트」 Section의 화면 설명. v.3A 전면 개편에 따라 화면 설명 전체를 v.3A.1 원문 기준으로 작성하고 v.3A.2 변경을 반영. 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../FEAT-002/screen-description.md) 화면 안에 표시
 
-- 번호 읽기: 「번호」는 v.3A.1 원문 마킹 번호, 설명 속 번호 참조도 v.3A.1 번호
-- 요소 키: 레포 고정 ID(`<SCR-ID>#<요소 키>`). v.3.9에서 처음 등록한 요소는 v.3.9 번호를 유지하고, v.3A.1 새 요소는 쓰지 않은 번호를 부여. 버전별 번호는 [elements.json](elements.json)의 `labels`
+- 번호 읽기: 「번호」는 v.3A.2 원문 마킹 번호(v.3A.1 번호와 같음), 설명 속 번호 참조도 v.3A.2 번호
+- 요소 키: 레포 고정 ID(`<SCR-ID>#<요소 키>`). v.3.9에서 처음 등록한 요소는 v.3.9 번호를 유지하고, v.3A.1 이후 새 요소는 쓰지 않은 번호를 부여. 버전별 번호는 [elements.json](elements.json)의 `labels`
 - 공통 참조: 「(공통 N)」은 [공통(FEAT-012)](../FEAT-012/screen-description.md) SCR-032의 N번 요소
 - v.3.9 「카카오톡 연동」(SCR-034) 요소는 v.3A.1에서 에이전트 Section으로 이동하여 SCR-033 요소로 등록
 
 ## SCR-033 에이전트
 
-- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245) · [화면 설명](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=80-521)
-- 화면 Frame: [에이전트 채팅 - 시작 전](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-745) · [에이전트 리스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-788) · [에이전트 채팅 - 진행 중](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-815) · [에이전트 채팅 - 조회 실패](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-115) · [에이전트 응답 (반영 완료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-838) · [에이전트 응답 (되돌리기 완료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-429) · [에이전트 응답 (대기 중)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-368) · [사용자 입력 (hover 시)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-425) · [사용자 입력 (카카오톡으로 전송 시)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-376) · [사용자 입력 (파일 첨부)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-439) · [에이전트 응답 (질문 이후)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-821) · [에이전트 응답 (파일 처리 실패)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=73-597) · [에이전트 응답 (질문 이후, 사용자 선택)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-831) · [에이전트 응답 (질문 이후, 시간 만료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-855) · [에이전트 응답 (실패)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=41-295) · [에이전트 응답 (대기 중 질문)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=46-291) · [에이전트 리스트 - 조회 실패](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-166) · [에이전트 응답 (중지)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-101)
+- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=220-98)
 
 ![SCR-033 에이전트 채팅 - 시작 전](assets/wireframes/SCR-033.png)
 
@@ -72,9 +70,10 @@ Figma 화면설계서 v.3A.1 「에이전트」 Section의 화면 설명. v.3A �
 | 10-6-2 | 10-6-2 | 질문 대기 시간이 만료되어 사용자가 답을 선택하지 않은 경우 |  |
 | 10-7 | 10-7 | 에이전트 응답 (중지) |  |
 | 11 | 2-2 | 채팅 입력 필드 | 입력<br>모든 문자 입력이 가능<br>글자수 제한 없음<br>입력 중 자동 줄바꿈 및 세로 확장 기능 적용<br>전송<br>엔터 또는 채팅 전송 버튼 (13)클릭 시 전송<br>전송 시 해당 활동을 read-only로 전환, 에이전트 응답 완료 시 해제 |
-| 12 | 2-3 | 파일 업로드 아이콘 | 클릭 시<br>파일 탐색기 열림<br>업로드 진행 중<br>채팅 입력 필드 (11) 내에 파일 카드 - 업로드 중 (9-2) 표시<br>업로드 완료 시<br>채팅 입력 필드 (11) 내에 파일 카드 - 전송 전 (9-3) 표시<br>업로드 실패 시<br>요청 처리 실패 토스트 메세지 (공통 10) 표시: “업로드”<br>파일 제한<br>형식<br>PDF, PNG, JPG/JPEG, DOCX, PPTX, TXT, MD 첨부 가능<br>미지원 형식 첨부 시도 시 파일이 첨부되지 않고, 형식 미준수 토스트 메세지 (12-1) 표시<br>개수<br>턴 당 최대 5개 첨부 가능<br>용량 제한 없음<br>턴 당 최대 개수를 초과하여 첨부 시도 시 최대 개수까지만 첨부되고, 개수 초과 토스트 메세지 (12-2) 표시 |
+| 12 | 2-3 | 파일 업로드 아이콘 | 클릭 시<br>파일 탐색기 열림<br>업로드 진행 중<br>채팅 입력 필드 (11) 내에 파일 카드 - 업로드 중 (9-2) 표시<br>업로드 완료 시<br>채팅 입력 필드 (11) 내에 파일 카드 - 전송 전 (9-3) 표시<br>업로드 실패 시<br>요청 처리 실패 토스트 메세지 (공통 10) 표시: “업로드”<br>파일 제한<br>형식<br>PDF, PNG, JPG/JPEG, DOCX, PPTX, TXT, MD 첨부 가능<br>미지원 형식 첨부 시도 시 해당 파일이 첨부되지 않고, 형식 미준수 토스트 메세지 (12-1) 표시<br>개수<br>턴 당 최대 5개 첨부 가능<br>턴 당 최대 개수를 초과하여 첨부 시도 시 최대 개수까지만 첨부되고, 개수 초과 토스트 메세지 (12-2) 표시<br>크기<br>건당 최대 100MB까지 첨부 가능<br>최대 크기를 초과한 파일 첨부 시도 시 해당 파일이 첨부되지 않고, 크기 초과 토스트 메세지 (12-3) 표시 |
 | 12-1 | 2-3-3 | 형식 미준수 토스트 메세지 |  |
 | 12-2 | 12-2 | 개수 초과 토스트 메세지 |  |
+| 12-3 | 12-3 | 크기 초과 토스트 메세지 |  |
 | 13 | 2-4 | 채팅 전송 버튼 | 활성화 조건<br>입력값 또는 첨부파일이 있고 해당 활동의 작업이 진행 중이지 않은 경우 전송 버튼 - 활성화 (13-1) 표시<br>입력값과 첨부파일이 모두 없는 경우 비활성화<br>업로드 중인 파일 카드 (9-2)가 있는 경우 비활성화<br>비로그인 상태에서도 같은 활성화 조건 적용<br>작업 진행 중<br>해당 활동의 에이전트 작업 중에는 전송 버튼 - 중지 (13-2) 표시 |
 | 13-1 | 13-1 | 전송 버튼 - 활성화 | 클릭 시<br>로그인 상태의 사용자<br>입력한 텍스트와 첨부파일을 전송하고 사용자 입력 (8)을 대화 내역에 표시<br>에이전트 응답 - 대기 중 (10-4) 표시<br>비로그인 상태의 사용자<br>로그인 안내 모달 (공통 5)을 표시하고, [로그인] 페이지로 이동<br>로그인 후 해당 에이전트 채팅으로 돌아오면 로그인 전 입력한 텍스트와 첨부파일 유지<br>전송 실패 시 요청 처리 실패 토스트 메세지 (공통 10) 표시: “전송” |
 | 13-2 | 2-4-1 | 전송 버튼 - 중지 | 클릭 시<br>현재 활동에서 진행 중인 작업에 중지 요청 전송<br>경험 선택 대기 중 (10-5)에도 중지 가능하며, 해당 선택 요청은 종료<br>중지 접수 시<br>에이전트 응답 (중지) (10-7) 표시<br>채팅 전송 버튼 (13)으로 전환되어 새 요청 전송 가능하며, 해당 활동의 편집 제한 해제<br>중지 실패 시<br>요청 처리 실패 토스트 메세지 (공통 10) 표시: “중지”, 작업은 계속 진행 |
@@ -87,17 +86,17 @@ Figma 화면설계서 v.3A.1 「에이전트」 Section의 화면 설명. v.3A �
 
 ### v.3A.1에서 삭제된 요소
 
-| 이전 번호 | 요소 키 | 화면요소 |
-| --- | --- | --- |
-| v.3.9 2-1 | 2-1 | 에이전트 이름 |
-| v.3.9 2-2-1 | 2-2-1 | 글자수 초과 토스트 메세지 |
-| v.3.9 2-3-1 | 2-3-1 | 파일이 포함된 채팅 입력 필드 |
-| v.3.9 2-3-4 | 2-3-4 | 용량 초과 토스트 메세지 |
-| v.3.9 2-4-2 | 2-4-2 | 병렬 작업 제한 토스트 메세지 |
-| v.3.9 6 | 6 | 일일 채팅 한도 표시 |
-| v.3.9 6-1 | 6-1 | 채팅 한도 표시 (10회) |
-| v.3.9 6-2 | 6-2 | 채팅 한도 표시 (7회 이후) |
-| v.3.9 6-3 | 6-3 | 한도 초과 토스트 메세지 |
+| 이전 번호 | 요소 키 | 화면요소 | 대체 요소 |
+| --- | --- | --- | --- |
+| v.3.9 2-1 | 2-1 | 에이전트 이름 |  |
+| v.3.9 2-2-1 | 2-2-1 | 글자수 초과 토스트 메세지 |  |
+| v.3.9 2-3-1 | 2-3-1 | 파일이 포함된 채팅 입력 필드 |  |
+| v.3.9 2-3-4 | 2-3-4 | 용량 초과 토스트 메세지 | SCR-033#12-3 (v.3A.2) |
+| v.3.9 2-4-2 | 2-4-2 | 병렬 작업 제한 토스트 메세지 |  |
+| v.3.9 6 | 6 | 일일 채팅 한도 표시 |  |
+| v.3.9 6-1 | 6-1 | 채팅 한도 표시 (10회) |  |
+| v.3.9 6-2 | 6-2 | 채팅 한도 표시 (7회 이후) |  |
+| v.3.9 6-3 | 6-3 | 한도 초과 토스트 메세지 |  |
 
 ## SCR-034 카카오톡 연동
 
@@ -118,186 +117,192 @@ SCR-033의 다른 화면과 응답·입력·토스트 상태. 각 이미지에 �
 
 ### SCR-033 list
 
-- Figma: [에이전트 리스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=36-788) · 번호 1, 2, 3
+- 번호 1, 2, 3
 
 ![SCR-033 list](assets/wireframes/SCR-033-list.png)
 
 ### SCR-033 chat
 
-- Figma: [에이전트 채팅 - 진행 중](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-815) · 번호 6-1, 10, 11
+- 번호 6-1, 10, 11
 
 ![SCR-033 chat](assets/wireframes/SCR-033-chat.png)
 
 ### SCR-033 list-error
 
-- Figma: [에이전트 리스트 - 조회 실패](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-166) · 번호 3-1
+- 번호 3-1
 
 ![SCR-033 list-error](assets/wireframes/SCR-033-list-error.png)
 
 ### SCR-033 chat-error
 
-- Figma: [에이전트 채팅 - 조회 실패](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-115) · 번호 6-2
+- 번호 6-2
 
 ![SCR-033 chat-error](assets/wireframes/SCR-033-chat-error.png)
 
 ### SCR-033 kakao-modal
 
-- Figma: [카톡 이동 모달](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-362) · 번호 2-1
+- 번호 2-1
 
 ![SCR-033 kakao-modal](assets/wireframes/SCR-033-kakao-modal.png)
 
 ### SCR-033 input-hover
 
-- Figma: [사용자 입력 (hover 시)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-425) · 번호 8-1
+- 번호 8-1
 
 ![SCR-033 input-hover](assets/wireframes/SCR-033-input-hover.png)
 
 ### SCR-033 input-file
 
-- Figma: [사용자 입력 (파일 첨부)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-439) · 번호 8-2
+- 번호 8-2
 
 ![SCR-033 input-file](assets/wireframes/SCR-033-input-file.png)
 
 ### SCR-033 input-kakao
 
-- Figma: [사용자 입력 (카카오톡으로 전송 시)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=90-376) · 번호 8-3
+- 번호 8-3
 
 ![SCR-033 input-kakao](assets/wireframes/SCR-033-input-kakao.png)
 
 ### SCR-033 response-applied
 
-- Figma: [에이전트 응답 (반영 완료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=39-838) · 번호 10-1
+- 번호 10-1
 
 ![SCR-033 response-applied](assets/wireframes/SCR-033-response-applied.png)
 
 ### SCR-033 undo-button-waiting
 
-- Figma: [‘이전으로 되돌리기’ 버튼 (대기)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=74-614) · 번호 10-1-1
+- 번호 10-1-1
 
 ![SCR-033 undo-button-waiting](assets/wireframes/SCR-033-undo-button-waiting.png)
 
 ### SCR-033 response-undone
 
-- Figma: [에이전트 응답 (되돌리기 완료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-429) · 번호 10-1-2
+- 번호 10-1-2
 
 ![SCR-033 response-undone](assets/wireframes/SCR-033-response-undone.png)
 
 ### SCR-033 response-file-failed
 
-- Figma: [에이전트 응답 (파일 처리 실패)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=73-597) · 번호 10-2
+- 번호 10-2
 
 ![SCR-033 response-file-failed](assets/wireframes/SCR-033-response-file-failed.png)
 
 ### SCR-033 response-failed
 
-- Figma: [에이전트 응답 (실패)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=41-295) · 번호 10-3
+- 번호 10-3
 
 ![SCR-033 response-failed](assets/wireframes/SCR-033-response-failed.png)
 
 ### SCR-033 response-waiting
 
-- Figma: [에이전트 응답 (대기 중)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-368) · 번호 10-4
+- 번호 10-4
 
 ![SCR-033 response-waiting](assets/wireframes/SCR-033-response-waiting.png)
 
 ### SCR-033 response-question
 
-- Figma: [에이전트 응답 (대기 중 질문)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=46-291) · 번호 10-5
+- 번호 10-5
 
 ![SCR-033 response-question](assets/wireframes/SCR-033-response-question.png)
 
 ### SCR-033 done-button-waiting
 
-- Figma: [‘완료’ 버튼 대기 중](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-845) · 번호 10-5-2
+- 번호 10-5-2
 
 ![SCR-033 done-button-waiting](assets/wireframes/SCR-033-done-button-waiting.png)
 
 ### SCR-033 response-answered
 
-- Figma: [에이전트 응답 (질문 이후)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-821) · 번호 10-6
+- 번호 10-6
 
 ![SCR-033 response-answered](assets/wireframes/SCR-033-response-answered.png)
 
 ### SCR-033 response-answered-selected
 
-- Figma: [에이전트 응답 (질문 이후, 사용자 선택)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-831) · 번호 10-6-1
+- 번호 10-6-1
 
 ![SCR-033 response-answered-selected](assets/wireframes/SCR-033-response-answered-selected.png)
 
 ### SCR-033 response-answered-expired
 
-- Figma: [에이전트 응답 (질문 이후, 시간 만료)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=72-855) · 번호 10-6-2
+- 번호 10-6-2
 
 ![SCR-033 response-answered-expired](assets/wireframes/SCR-033-response-answered-expired.png)
 
 ### SCR-033 response-stopped
 
-- Figma: [에이전트 응답 (중지)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-101) · 번호 10-7
+- 번호 10-7
 
 ![SCR-033 response-stopped](assets/wireframes/SCR-033-response-stopped.png)
 
 ### SCR-033 file-card-uploading
 
-- Figma: [파일 카드 - 업로드 중](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-696) · 번호 9-2
+- 번호 9-2
 
 ![SCR-033 file-card-uploading](assets/wireframes/SCR-033-file-card-uploading.png)
 
 ### SCR-033 file-card-ready
 
-- Figma: [파일 카드 - 전송 전](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=131-46) · 번호 9-3
+- 번호 9-3
 
 ![SCR-033 file-card-ready](assets/wireframes/SCR-033-file-card-ready.png)
 
 ### SCR-033 format-error-toast
 
-- Figma: [형식 미준수 토스트 메세지](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-669) · 번호 12-1
+- 번호 12-1
 
 ![SCR-033 format-error-toast](assets/wireframes/SCR-033-format-error-toast.png)
 
 ### SCR-033 count-limit-toast
 
-- Figma: [개수 초과 토스트 메세지](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-677) · 번호 12-2
+- 번호 12-2
 
 ![SCR-033 count-limit-toast](assets/wireframes/SCR-033-count-limit-toast.png)
 
+### SCR-033 size-limit-toast
+
+- 번호 12-3
+
+![SCR-033 size-limit-toast](assets/wireframes/SCR-033-size-limit-toast.png)
+
 ### SCR-033 send-button-active
 
-- Figma: [전송 버튼 - 활성화](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=80-474) · 번호 13-1
+- 번호 13-1
 
 ![SCR-033 send-button-active](assets/wireframes/SCR-033-send-button-active.png)
 
 ### SCR-033 send-button-stop
 
-- Figma: [전송 버튼 - 중지](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=79-390) · 번호 13-2
+- 번호 13-2
 
 ![SCR-033 send-button-stop](assets/wireframes/SCR-033-send-button-stop.png)
 
 ### SCR-033 task-done-toast
 
-- Figma: [작업 완료 토스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=69-799) · 번호 14
+- 번호 14
 
 ![SCR-033 task-done-toast](assets/wireframes/SCR-033-task-done-toast.png)
 
 ### SCR-033 task-failed-toast
 
-- Figma: [작업 실패 토스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-77) · 번호 14-1
+- 번호 14-1
 
 ![SCR-033 task-failed-toast](assets/wireframes/SCR-033-task-failed-toast.png)
 
 ### SCR-033 selection-waiting-toast
 
-- Figma: [경험 선택 대기 토스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-84) · 번호 15
+- 번호 15
 
 ![SCR-033 selection-waiting-toast](assets/wireframes/SCR-033-selection-waiting-toast.png)
 
 ### SCR-033 edit-lock-toast
 
-- Figma: [편집 제한 토스트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=141-91) · 번호 16
+- 번호 16
 
 ![SCR-033 edit-lock-toast](assets/wireframes/SCR-033-edit-lock-toast.png)
 
 ## Section 전체 이미지
 
-- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245)
+- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=220-98)
 
 ![에이전트 Section 전체](assets/wireframes/overview.png)
