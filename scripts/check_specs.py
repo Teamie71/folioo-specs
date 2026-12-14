@@ -47,7 +47,9 @@ SCREEN_VERSION = re.compile(r"v\.(\d+)([A-Z]?)\.(\d+)")
 
 def version_key(value):
     """업데이트 순서(숫자 → 접미사 없음·A·B …) 다음 순번 순으로 비교할 키."""
-    m = SCREEN_VERSION.fullmatch(value or "")
+    if not isinstance(value, str):
+        return None
+    m = SCREEN_VERSION.fullmatch(value)
     if not m:
         return None
     return (int(m.group(1)), m.group(2), int(m.group(3)))
@@ -283,7 +285,7 @@ def element_node_keys(value):
     return set()
 
 
-NODE_ID_TEXT = re.compile(r"(?<![\w.])\d+:\d+(?![\w.])")
+NODE_ID_TEXT = re.compile(r"(?<![0-9A-Za-z_.])\d+:\d+(?![0-9A-Za-z_]|\.\d)")
 
 
 def element_node_texts(value):
