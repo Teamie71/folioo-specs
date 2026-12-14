@@ -286,16 +286,17 @@ def element_node_keys(value):
 
 
 NODE_ID_TEXT = re.compile(r"(?<![0-9A-Za-z_.])\d+:\d+(?![0-9A-Za-z_]|\.\d)")
+NODE_ID_URL = re.compile(r"node-id=(\d+(?:-|:|%3A)\d+)", re.I)
 
 
 def element_node_texts(value):
-    """elements.json 문자열 값에 남은 Figma node ID 형식(예: 3347:146)을 찾는다."""
+    """elements.json 문자열 값에 남은 Figma node ID(예: 3347:146, URL의 node-id=3347-146)를 찾는다."""
     if isinstance(value, dict):
         return set().union(*(element_node_texts(v) for v in value.values())) if value else set()
     if isinstance(value, list):
         return set().union(*(element_node_texts(v) for v in value)) if value else set()
     if isinstance(value, str):
-        return set(NODE_ID_TEXT.findall(value))
+        return set(NODE_ID_TEXT.findall(value)) | set(NODE_ID_URL.findall(value))
     return set()
 
 
