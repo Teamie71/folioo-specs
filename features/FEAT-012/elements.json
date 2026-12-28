@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-012",
-  "source_version": "v.3A.1",
+  "source_version": "v.3A.3",
   "unmarked_descriptions": [
     {
       "screen_id": "SCR-032",
@@ -23,6 +23,12 @@
     },
     {
       "screen_id": "SCR-032",
+      "name": "토스트 메세지 공통 인터랙션 처리",
+      "status": "description_only",
+      "description_source": "v.3A.3"
+    },
+    {
+      "screen_id": "SCR-032",
       "name": "카드 공통 페이징",
       "status": "description_only",
       "description_source": "v.3.9"
@@ -31,7 +37,8 @@
   "marker_only": [],
   "source_versions": [
     "v.3.9",
-    "v.3A.1"
+    "v.3A.1",
+    "v.3A.3"
   ],
   "elements": [
     {

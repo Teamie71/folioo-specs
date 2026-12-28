@@ -202,6 +202,24 @@
               "version_after": "v.3A.3"
             }
           ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.3의 복사 완료 표시 반영. 사용자 입력(8)의 복사 아이콘 클릭 시 복사 완료 아이콘(8-1-1)을 2초간 표시하는 동작 추가",
+          "pull_request": 44,
+          "documents": [
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3A.3",
+              "version_after": "v.3A.3"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": "v.3A.3",
+              "version_after": "v.3A.3"
+            }
+          ]
         }
       ]
     },
@@ -270,6 +288,30 @@
               "path": "features/FEAT-012/wireframe.json",
               "version_before": "v.3.9",
               "version_after": "v.3A.1"
+            }
+          ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.3 공통 Section 반영. 토스트 메세지 공통 인터랙션 처리 추가(2초 후 자동 닫힘, 페이드, 여러 토스트 표시 순서, 텍스트 링크 클릭). 로그인 안내 모달(5)·안내 툴팁(6)·요청 처리 실패 토스트 메세지(10)는 내용 동일",
+          "pull_request": 44,
+          "documents": [
+            {
+              "document_id": "DOC-040",
+              "path": "features/FEAT-012/spec.md",
+              "version_before": null,
+              "version_after": null
+            },
+            {
+              "document_id": "DOC-041",
+              "path": "features/FEAT-012/screen-description.md",
+              "version_before": "v.3A.1",
+              "version_after": "v.3A.3"
+            },
+            {
+              "document_id": "DOC-042",
+              "path": "features/FEAT-012/wireframe.json",
+              "version_before": "v.3A.1",
+              "version_after": "v.3A.3"
             }
           ]
         }

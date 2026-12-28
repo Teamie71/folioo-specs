@@ -3,7 +3,7 @@ document_id: DOC-041
 document_type: screen-description
 feature_id: FEAT-012
 update_id: UPD-003A
-version: "v.3A.1"
+version: "v.3A.3"
 revision_status: source-synced
 ---
 
@@ -11,21 +11,21 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3A · v.3A.1](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1) · [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
-- 화면 이미지: 최신 원문(v.3A.1) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
+- 원문: [Figma 화면설계서 v.3A · v.3A.3](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60) · [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
+- 화면 이미지: 최신 원문(v.3A.3) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
 
-v.3.9·v.3A.1 화면설계서를 합친 문서. v.3A.1 「공통」 Section은 5·6(기존과 동일)과 10(추가)만 포함하여 설명이 있는 요소는 v.3A.1, 나머지는 v.3.9 설명 유지. 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
+v.3.9·v.3A.3 화면설계서를 합친 문서. v.3A.3 「공통」 Section은 토스트 메세지 공통 인터랙션 처리(추가)와 5·6·10(v.3A.1과 동일)만 포함하여 설명이 있는 요소는 v.3A.3, 나머지는 v.3.9 설명 유지. 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
 
-- 번호 읽기: 버전 없는 번호는 최신 원문(v.3A.1) 마킹 번호. 「v.3.9 1」처럼 버전이 붙은 번호는 해당 버전 이미지의 마킹 번호이며 설명도 해당 버전 기준
+- 번호 읽기: 버전 없는 번호는 최신 원문(v.3A.3) 마킹 번호. 「v.3.9 1」처럼 버전이 붙은 번호는 해당 버전 이미지의 마킹 번호이며 설명도 해당 버전 기준
 - 요소 키: 레포 고정 ID(`<SCR-ID>#<요소 키>`). 처음 등록한 원문 번호를 유지하며 버전별 번호는 [elements.json](elements.json)의 `labels`
 
 ## SCR-032 공통
 
-- Figma v.3A.1: [Section 공통 (5, 6은 기존과 동일/ 10은 추가)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114) · [화면 설명](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-75)
+- Figma v.3A.3: [Section 공통 (5, 6은 기존과 동일/ 10은 추가)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61) · [화면 설명](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-81)
 - Figma v.3.9: [Section 공통](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) · [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1317)
 - 화면 Frame: [사이드바 최대화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1162) · [사이드바 최대화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1209) · [사이드바 최소화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1134) · [사이드바 최소화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1148) · [상단 네브바](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1506) · [상단 네브바](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1507) · [피드백 요청 배너](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1508) · [Group 1047](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1515) · [공통 오류](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1251) · [Footer](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1276)
 
-![SCR-032 공통 (v.3A.1)](assets/wireframes/SCR-032.png)
+![SCR-032 공통 (v.3A.3)](assets/wireframes/SCR-032.png)
 
 ![SCR-032 공통 (v.3.9 번호)](assets/wireframes/SCR-032-v3.9.png)
 
@@ -34,6 +34,7 @@ v.3.9·v.3A.1 화면설계서를 합친 문서. v.3A.1 「공통」 Section은 5
 | v.3.9 번호 없음 | - | 드롭다운 공통 인터랙션 처리 | 옵션 선택 또는 모달 외부 영역 클릭 시 닫힌다. |
 | v.3.9 번호 없음 | - | 모달 공통 인터랙션 처리 |  일반적인 모달의 경우<br>모달은 딤처리된 화면 정중앙에 표시되며, 우측 상단의 X 버튼 클릭 또는 모달 외부 영역 클릭 시 닫힌다.<br>우측 상단에 X 버튼이 존재하지 않는 모달의 경우<br>모달 내부에 버튼이 존재하지 않는 경우 2초 간 표시 후 닫히며, 모달 내부에 버튼이 존재하는 경우 사용자가 버튼 클릭 시까지 닫히지 않는다.<br>두 경우 모두 딤처리된 화면 정중앙에 표시한다.<br>모두 사용자가 닫을 수 없으며, 외부 영역 클릭 시에도 닫히지 않는다.<br>모달 내의 버튼 등을 통해 새로운 모달을 표시해야 하는 경우, 기존 모달은 닫는다.<br>모달은 한 번에 한 개만 표시 가능하다. |
 | v.3.9 번호 없음 | - | 툴팁 공통 인터랙션 처리 | 툴팁은 다른 모든 UI 요소 위에 위치하며, 외부 영역 클릭 시 사라진다. |
+| 번호 없음 | - | 토스트 메세지 공통 인터랙션 처리 | 2초간 표시 후 자동으로 닫힘<br>노출 시 페이드 인, 종료 시 페이드 아웃 적용<br>여러 개의 토스트를 노출하는 경우<br>신규 토스트를 기존 토스트 하단에 추가<br>기존 토스트 종료 시 하단 토스트를 위로 슬라이드 이동하여 빈 공간 제거<br>내부의 텍스트 링크를 클릭한 경우<br>개별 명시된 위치로 이동 및 해당 토스트 즉시 닫힘 |
 | v.3.9 번호 없음 | - | 카드 공통 페이징 | 무한스크롤로, 10개씩 불러온다.<br>첨삭 카드에 적용된다. |
 | v.3.9 1 | 1 | 네비게이션 바 - 로그인 상태 | 로고 클릭 - [랜딩페이지] 페이지로 이동<br>사이드바 아이콘 클릭 - 네비게이션 바 - 최소화 (공통 1-2)로 전환<br>‘직무 찾기’ 영역 클릭 - 저장된 테스트 결과가 있는 로그인 상태의 사용자는 [직무 찾기 - 결과], 이외의 사용자는 [직무 찾기 - 메인] 페이지로 이동<br>‘경험 정리’ 영역 클릭 - [경험 정리] 페이지로 이동<br>‘포트폴리오 첨삭’ 영역 클릭 - [포트폴리오 첨삭 - 메인] 페이지로 이동<br>‘피드백’ 영역 클릭 - [피드백] 페이지로 이동<br>이름 영역 클릭 - 프로필 모달 (공통 3) 표시<br>이메일 옆에는 연결된 소셜의 로고 표시<br>‘로그아웃’ 영역 클릭 - 로그아웃 확인 모달 (공통 4) 표시 |
 | v.3.9 1-1 | 1-1 | 네비게이션 바 - 비로그인 상태 | ‘로그인’ 영역 클릭 - [로그인] 페이지로 이동<br>이외의 영역은 네비게이션 바 - 로그인 상태 (공통 1)와 동일 |

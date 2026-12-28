@@ -73,7 +73,7 @@
       "collected_at": "2026-12-28T16:14:49Z",
       "source_content_sha256": "0c13ff02d65dee348740cee304a748f6435531b49ba87e79cd70f66f79c331e6",
       "source_content_basis": "화면별 화면 설명 컴포넌트 [번호, 화면요소명, 설명 목록] 배열 JSON (node ID 제외, Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.3에 연결. 복사 완료 아이콘(8-1-1) 변경은 미반영",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.3에 연결",
       "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
     },
     {
@@ -92,7 +92,7 @@
       ],
       "source_file_version_id": null,
       "collected_at": "2026-12-28T16:08:41Z",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.3에 연결. 복사 완료 아이콘(8-1-1) 변경은 미반영",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.3에 연결",
       "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
     },
     {
@@ -181,6 +181,15 @@
       "width": 441,
       "height": 70,
       "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 사용자 입력 (hover 시)(79:425) 영역(Section 기준 x 611–1052, y 2628–2698)을 화면요소 번호 마킹 8-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-copy-done-icon.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=351-1052",
+      "source_node_id": "351:1052",
+      "captured_at": "2026-12-28T16:08:41Z",
+      "width": 75,
+      "height": 59,
+      "capture_note": "Figma get_screenshot 1x로 Section 350:104 전체(렌더 여백 50px 포함)를 렌더한 뒤 복사 완료 아이콘(351:1052) 영역(Section 기준 x 611–686, y 2728–2787)을 화면요소 번호 마킹 8-1-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 get_screenshot 응답에 포함된 PNG로 반입"
     },
     {
       "path": "assets/wireframes/SCR-033-input-file.png",

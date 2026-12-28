@@ -2,21 +2,21 @@
   "schema_version": 1,
   "document_id": "DOC-042",
   "feature_id": "FEAT-012",
-  "version": "v.3A.1",
+  "version": "v.3A.3",
   "figma": {
     "file_key": "8xFZdRpIsZUy0amDVY8SrN",
     "file_name": "화면설계서 v.3A",
     "file_version_id": null,
     "page": {
-      "node_id": "0:1",
-      "name": "v.3A.1",
-      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1"
+      "node_id": "350:60",
+      "name": "v.3A.3",
+      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60"
     },
     "sections": [
       {
-        "node_id": "133:114",
+        "node_id": "350:61",
         "name": "공통 (5, 6은 기존과 동일/ 10은 추가)",
-        "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114"
+        "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61"
       }
     ]
   },
@@ -24,10 +24,10 @@
     {
       "screen_id": "SCR-032",
       "name": "공통",
-      "section_node_id": "133:114",
+      "section_node_id": "350:61",
       "frame_node_id": null,
-      "description_node_id": "133:75",
-      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114",
+      "description_node_id": "350:81",
+      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61",
       "image_path": "assets/wireframes/SCR-032.png",
       "image_region": {
         "basis": "section",
@@ -39,26 +39,73 @@
       "auxiliary_nodes": [
         {
           "name": "Group 399",
-          "node_id": "74:594",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=74-594",
+          "node_id": "350:69",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-69",
           "image_path": "assets/wireframes/SCR-032.png"
         },
         {
           "name": "Group 1044",
-          "node_id": "68:763",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-763",
+          "node_id": "350:66",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-66",
           "image_path": "assets/wireframes/SCR-032.png"
         },
         {
           "name": "Group 1140",
-          "node_id": "42:339",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=42-339",
+          "node_id": "350:62",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-62",
           "image_path": "assets/wireframes/SCR-032.png"
         }
       ]
     }
   ],
   "previous_versions": [
+    {
+      "version": "v.3A.1",
+      "figma": {
+        "file_key": "8xFZdRpIsZUy0amDVY8SrN",
+        "file_name": "화면설계서 v.3A",
+        "file_version_id": null,
+        "page": {
+          "node_id": "0:1",
+          "name": "v.3A.1",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1"
+        },
+        "sections": [
+          {
+            "node_id": "133:114",
+            "name": "공통 (5, 6은 기존과 동일/ 10은 추가)",
+            "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114"
+          }
+        ]
+      },
+      "screens": [
+        {
+          "screen_id": "SCR-032",
+          "name": "공통",
+          "section_node_id": "133:114",
+          "frame_node_id": null,
+          "description_node_id": "133:75",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114",
+          "auxiliary_nodes": [
+            {
+              "name": "Group 399",
+              "node_id": "74:594",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=74-594"
+            },
+            {
+              "name": "Group 1044",
+              "node_id": "68:763",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=68-763"
+            },
+            {
+              "name": "Group 1140",
+              "node_id": "42:339",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=42-339"
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "v.3.9",
       "figma": {
@@ -156,6 +203,6 @@
   ],
   "source_notes": [
     "공통 Section은 하나의 화면 설명 Frame으로 네비게이션·프로필·모달·툴팁·배너·공통 오류·Footer를 설명. 하나의 화면(SCR-032)으로 등록",
-    "v.3A.1 「공통」 Section은 5·6(기존과 동일)과 10(추가)만 포함하는 부분 변경 원문. 화면 Frame 없이 요소 그룹만 배치"
+    "v.3A.3 「공통」 Section은 토스트 메세지 공통 인터랙션 처리(추가)와 5·6·10(v.3A.1과 동일)만 포함하는 부분 변경 원문. 화면 Frame 없이 요소 그룹만 배치"
   ]
 }

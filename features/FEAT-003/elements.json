@@ -533,9 +533,10 @@
       "name": "사용자 입력",
       "status": "matched",
       "labels": {
-        "v.3A.1": "8"
+        "v.3A.1": "8",
+        "v.3A.3": "8"
       },
-      "description_source": "v.3A.1"
+      "description_source": "v.3A.3"
     },
     {
       "element_ref": "SCR-033#8-1",
@@ -547,6 +548,17 @@
         "v.3A.1": "8-1"
       },
       "description_source": "v.3A.1"
+    },
+    {
+      "element_ref": "SCR-033#8-1-1",
+      "screen_id": "SCR-033",
+      "source_label": "8-1-1",
+      "name": "복사 완료 아이콘",
+      "status": "matched",
+      "labels": {
+        "v.3A.3": "8-1-1"
+      },
+      "description_source": "v.3A.3"
     },
     {
       "element_ref": "SCR-033#8-3",
