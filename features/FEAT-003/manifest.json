@@ -94,6 +94,40 @@
       "collected_at": "2026-12-14T10:58:00Z",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3A.2에 연결",
       "previous_source_note": "v.3 화면설계서 v.3.9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
+    },
+    {
+      "document_id": "DOC-045",
+      "type": "feature-policy",
+      "path": "policies/kakao-channel.md",
+      "version": null,
+      "source_version": null,
+      "source_type": "notion",
+      "sources": [
+        {
+          "source_type": "notion",
+          "source_url": "https://app.notion.com/p/4dc66be5909b827a90ed81d3e23db66a",
+          "previous_source_url": null,
+          "source_page_id": "4dc66be5-909b-827a-90ed-81d3e23db66a",
+          "source_title": "카톡",
+          "source_last_edited_at": "2026-10-05T05:31:18.156Z",
+          "collected_at": "2026-12-28T14:52:00Z",
+          "source_content_sha256": "ee7ceb44e058fbaba52860565ac7c1cbf2adc9bc62b2d3befd0e9bfc2d804c19",
+          "source_content_basis": "[참고 1–7 본문을 순서대로 이은 텍스트(번호·서식·공백 제외), 확정 문구 표 2개의 [상황, 표시 문구, 버튼·이동] 행 배열] JSON. 표 머리글 제외, 공백 없는 UTF-8 직렬화"
+        },
+        {
+          "source_type": "figjam",
+          "source_url": "https://www.figma.com/board/7KZyDbT432ax4paLTIbQCB/?node-id=88-134",
+          "source_file_key": "7KZyDbT432ax4paLTIbQCB",
+          "source_node_id": "88:134",
+          "source_title": "카톡 플로우 「카카오톡 챗봇」 Section",
+          "collected_at": "2026-12-28T14:52:00Z",
+          "source_content_sha256": "5731e5ff95a90b63c4a907697874ac9f3c40e443dbd6b6ba7df6bd258f0cc07d",
+          "source_content_basis": "[도형 텍스트 정렬 배열, 연결선 [시작 도형 텍스트, 끝 도형 텍스트, 연결선 텍스트] 정렬 배열] JSON (node ID 제외, 도형 안 줄바꿈은 <br/>, 공백 없는 UTF-8 직렬화)"
+        }
+      ],
+      "version_note": "원문 버전 미기록. 별도 버전 임의 부여 없음",
+      "transform_note": "Notion 참고 1–7을 주제별 항목으로 나누고 「아래 문구」는 문서 내 링크로 연결. FigJam 흐름은 Mermaid 3개로 분할. FigJam의 관리자센터 설정·연동 대기 상태(색상·점선 범례, 현재 연결 경계)는 개발 진행 상태이므로 제외",
+      "collection_note": "Notion 상단 외부 임베드 블록 1개는 조회 도구 미지원으로 내용 미확인"
     }
   ],
   "related_files": {

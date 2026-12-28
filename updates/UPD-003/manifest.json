@@ -221,6 +221,18 @@
               "version_after": "v.3.9"
             }
           ]
+        },
+        {
+          "summary": "v.3 카카오톡 채널 정책 레거시 최초 등록. Notion 카톡 문서의 이용 정책·확정 문구와 FigJam 카톡 플로우의 챗봇 흐름 반영",
+          "pull_request": 41,
+          "documents": [
+            {
+              "document_id": "DOC-045",
+              "path": "features/FEAT-003/policies/kakao-channel.md",
+              "version_before": null,
+              "version_after": null
+            }
+          ]
         }
       ]
     },

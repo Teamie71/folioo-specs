@@ -264,6 +264,12 @@
       "type": "wireframe",
       "feature_id": "FEAT-003",
       "path": "features/FEAT-003/wireframe.json"
+    },
+    {
+      "document_id": "DOC-045",
+      "type": "feature-policy",
+      "feature_id": "FEAT-003",
+      "path": "features/FEAT-003/policies/kakao-channel.md"
     }
   ]
 }
