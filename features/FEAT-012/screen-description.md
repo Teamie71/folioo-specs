@@ -3,7 +3,7 @@ document_id: DOC-041
 document_type: screen-description
 feature_id: FEAT-012
 update_id: UPD-003A
-version: "v.3A.1"
+version: "v.3A.3"
 revision_status: source-synced
 ---
 
@@ -11,21 +11,21 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3A · v.3A.1](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1) · [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
-- 화면 이미지: 최신 원문(v.3A.1) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
+- 원문: [Figma 화면설계서 v.3A · v.3A.3](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60) · [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
+- 화면 이미지: 최신 원문(v.3A.3) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
 
-v.3.9·v.3A.1 화면설계서를 합친 문서. v.3A.1 「공통」 Section은 5·6(기존과 동일)과 10(추가)만 포함하여 설명이 있는 요소는 v.3A.1, 나머지는 v.3.9 설명 유지. 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
+v.3.9·v.3A.3 화면설계서를 합친 문서. v.3A.3 「공통」 Section은 토스트 메세지 공통 인터랙션 처리(추가)와 5·6·10(v.3A.1과 동일)만 포함하여 설명이 있는 요소는 v.3A.3, 나머지는 v.3.9 설명 유지. 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
 
-- 번호 읽기: 버전 없는 번호는 최신 원문(v.3A.1) 마킹 번호. 「v.3.9 1」처럼 버전이 붙은 번호는 해당 버전 이미지의 마킹 번호이며 설명도 해당 버전 기준
+- 번호 읽기: 버전 없는 번호는 최신 원문(v.3A.3) 마킹 번호. 「v.3.9 1」처럼 버전이 붙은 번호는 해당 버전 이미지의 마킹 번호이며 설명도 해당 버전 기준
 - 요소 키: 레포 고정 ID(`<SCR-ID>#<요소 키>`). 처음 등록한 원문 번호를 유지하며 버전별 번호는 [elements.json](elements.json)의 `labels`
 
 ## SCR-032 공통
 
-- Figma v.3A.1: [Section 공통 (5, 6은 기존과 동일/ 10은 추가)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-114) · [화면 설명](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-75)
+- Figma v.3A.3: [Section 공통 (5, 6은 기존과 동일/ 10은 추가)](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61) · [화면 설명](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-81)
 - Figma v.3.9: [Section 공통](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133) · [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1317)
 - 화면 Frame: [사이드바 최대화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1162) · [사이드바 최대화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1209) · [사이드바 최소화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1134) · [사이드바 최소화](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1148) · [상단 네브바](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1506) · [상단 네브바](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1507) · [피드백 요청 배너](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1508) · [Group 1047](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1515) · [공통 오류](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1251) · [Footer](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1276)
 
-![SCR-032 공통 (v.3A.1)](assets/wireframes/SCR-032.png)
+![SCR-032 공통 (v.3A.3)](assets/wireframes/SCR-032.png)
 
 ![SCR-032 공통 (v.3.9 번호)](assets/wireframes/SCR-032-v3.9.png)
 

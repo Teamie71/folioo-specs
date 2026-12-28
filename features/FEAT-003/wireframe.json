@@ -74,6 +74,12 @@
           "image_path": "assets/wireframes/SCR-033-input-hover.png"
         },
         {
+          "name": "복사 완료 아이콘",
+          "node_id": "351:1052",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=351-1052",
+          "image_path": "assets/wireframes/SCR-033-copy-done-icon.png"
+        },
+        {
           "name": "사용자 입력 (파일 첨부)",
           "node_id": "350:307",
           "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-307",
