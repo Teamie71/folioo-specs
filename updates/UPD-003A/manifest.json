@@ -178,6 +178,30 @@
               "version_after": null
             }
           ]
+        },
+        {
+          "summary": "v.3A 화면설계서 v.3A.3의 경험 선택 문구 반영. 경험 선택 카드(10-5)와 시간 만료 안내(10-6-2) 문구에서 파일 한정 표현 삭제. 기능명세에 경험 여부 판단 기준(모호하면 경험으로 간주하고 사전 질문 없이 정리)과 좋은 경험정리의 기준 추가, 명시적 요청이 없을 때의 미처리 안내 대상을 명시적 요청이 필요한 작업으로 한정",
+          "pull_request": null,
+          "documents": [
+            {
+              "document_id": "DOC-013",
+              "path": "features/FEAT-003/spec.md",
+              "version_before": "v.3A.2",
+              "version_after": "v.3A.3"
+            },
+            {
+              "document_id": "DOC-043",
+              "path": "features/FEAT-003/screen-description.md",
+              "version_before": "v.3A.2",
+              "version_after": "v.3A.3"
+            },
+            {
+              "document_id": "DOC-044",
+              "path": "features/FEAT-003/wireframe.json",
+              "version_before": "v.3A.2",
+              "version_after": "v.3A.3"
+            }
+          ]
         }
       ]
     },

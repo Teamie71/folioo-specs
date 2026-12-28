@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-003",
-  "source_version": "v.3A.2",
+  "source_version": "v.3A.3",
   "source_versions": [
     "v.3.9",
     "v.3A.1",
-    "v.3A.2"
+    "v.3A.2",
+    "v.3A.3"
   ],
   "unmarked_descriptions": [
     {
@@ -609,9 +610,10 @@
       "name": "에이전트 응답",
       "status": "matched",
       "labels": {
-        "v.3A.1": "10"
+        "v.3A.1": "10",
+        "v.3A.3": "10"
       },
-      "description_source": "v.3A.1"
+      "description_source": "v.3A.3"
     },
     {
       "element_ref": "SCR-033#10-1-1",
