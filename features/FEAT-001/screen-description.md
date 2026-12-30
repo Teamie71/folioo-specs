@@ -10,7 +10,7 @@ version: "v.3.11"
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.11 (26.12.30) · 직무 찾기 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v.3 · v.3.11 (26.12.30)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1144) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 화면별 이미지는 각 화면 항목, Section 전체는 [overview.png](assets/wireframes/overview.png). 원문 Frame 밖 번호 마킹 포함
 
 원문 Section의 화면 옆 「화면 설명」 프레임 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 「컴포넌트 + 액션」과 「시나리오 : 예상 결과」는 원문 문구 그대로 유지.
@@ -25,8 +25,7 @@ version: "v.3.11"
 
 ## SCR-001 직무 찾기 - 메인
 
-- Figma: [직무 찾기 - 메인](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4431)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4626)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-001 직무 찾기 - 메인](assets/wireframes/SCR-001.png)
 
@@ -39,8 +38,7 @@ version: "v.3.11"
 
 ## SCR-002 직무 찾기 - 전공
 
-- Figma: [직무 찾기 - 전공](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4134)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4641)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-002 직무 찾기 - 전공](assets/wireframes/SCR-002.png)
 
@@ -51,8 +49,7 @@ version: "v.3.11"
 
 ## SCR-003 직무 찾기 - 흥미
 
-- Figma: [직무 찾기 - 흥미](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4256)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4672)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-003 직무 찾기 - 흥미](assets/wireframes/SCR-003.png)
 
@@ -63,8 +60,7 @@ version: "v.3.11"
 
 ## SCR-004 직무 찾기 - 가치관
 
-- Figma: [직무 찾기 - 가치관](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4205)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4657)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-004 직무 찾기 - 가치관](assets/wireframes/SCR-004.png)
 
@@ -75,8 +71,7 @@ version: "v.3.11"
 
 ## SCR-005 직무 찾기 - 대기
 
-- Figma: [직무 찾기 - 대기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4234)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4689)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-005 직무 찾기 - 대기](assets/wireframes/SCR-005.png)
 
@@ -88,9 +83,7 @@ version: "v.3.11"
 
 ## SCR-006 직무 찾기 - 결과
 
-- Figma: [직무 찾기 - 결과](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4457)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4841)
-- 보조 요소: [전체 유형 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4996) · [비로그인 직무 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-5026) · [비로그인 기업 형태 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4966) · [링크 복사 토스트 메세지](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4965)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-006 직무 찾기 - 결과](assets/wireframes/SCR-006.png)
 
@@ -126,11 +119,11 @@ version: "v.3.11"
 
 - 결과 저장·11·12번 규칙: 기능 정책 [결과 저장](policies/result-storage.md)
 - 0번의 「직무 찾기 DB」 레포 보관본: [spec.md의 직무 찾기 DB](spec.md#직무-찾기-db)
-- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1145)의 5번 [로그인 안내 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1563). 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번(`SCR-032#5`)
+- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1145)의 5번 로그인 안내 모달. 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번(`SCR-032#5`)
 
 ## SCR-007 직무 찾기 - 결과 공유
 
-- Figma: [직무 찾기 - 결과 공유](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4708)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 - 원문 설명 위치: 별도 화면 설명 프레임 없음. [SCR-006](#scr-006-직무-찾기---결과)의 11·11-2·11-3 설명에 포함
 
 ![SCR-007 직무 찾기 - 결과 공유](assets/wireframes/SCR-007.png)
