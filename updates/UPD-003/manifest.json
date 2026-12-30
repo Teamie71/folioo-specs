@@ -135,6 +135,24 @@
               "version_after": "v.3.10"
             }
           ]
+        },
+        {
+          "summary": "화면설계서 v.3.11: 직무 찾기 결과·결과 공유 화면의 「전체 유형별 특성 보기」 버튼 문구를 「전체 유형 보기」로 변경",
+          "pull_request": 46,
+          "documents": [
+            {
+              "document_id": "DOC-003",
+              "path": "features/FEAT-001/screen-description.md",
+              "version_before": "v.3.10",
+              "version_after": "v.3.11"
+            },
+            {
+              "document_id": "DOC-004",
+              "path": "features/FEAT-001/wireframe.json",
+              "version_before": "v.3.10",
+              "version_after": "v.3.11"
+            }
+          ]
         }
       ]
     },

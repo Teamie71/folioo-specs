@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-001",
-  "source_version": "v.3.10",
+  "source_version": "v.3.11",
   "elements": [
     {
       "element_ref": "SCR-001#0",
@@ -108,8 +108,14 @@
       "element_ref": "SCR-006#5",
       "screen_id": "SCR-006",
       "source_label": "5",
-      "name": "‘전체 유형별 특성 보기’ 버튼",
-      "status": "matched"
+      "name": "‘전체 유형 보기’ 버튼",
+      "status": "matched",
+      "previous_versions": [
+        {
+          "version": "v.3.10",
+          "name": "‘전체 유형별 특성 보기’ 버튼"
+        }
+      ]
     },
     {
       "element_ref": "SCR-006#5-1",

@@ -3,14 +3,14 @@ document_id: DOC-003
 document_type: screen-description
 feature_id: FEAT-001
 update_id: UPD-003
-version: "v.3.10"
+version: "v.3.11"
 ---
 
 # 직무 찾기 화면 설명
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.10 (26.12.08) · 직무 찾기 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4133) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v.3 · v.3.11 (26.12.30)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1144) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 화면별 이미지는 각 화면 항목, Section 전체는 [overview.png](assets/wireframes/overview.png). 원문 Frame 밖 번호 마킹 포함
 
 원문 Section의 화면 옆 「화면 설명」 프레임 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 「컴포넌트 + 액션」과 「시나리오 : 예상 결과」는 원문 문구 그대로 유지.
@@ -25,8 +25,7 @@ version: "v.3.10"
 
 ## SCR-001 직무 찾기 - 메인
 
-- Figma: [직무 찾기 - 메인](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4431)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4626)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-001 직무 찾기 - 메인](assets/wireframes/SCR-001.png)
 
@@ -39,8 +38,7 @@ version: "v.3.10"
 
 ## SCR-002 직무 찾기 - 전공
 
-- Figma: [직무 찾기 - 전공](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4134)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4641)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-002 직무 찾기 - 전공](assets/wireframes/SCR-002.png)
 
@@ -51,8 +49,7 @@ version: "v.3.10"
 
 ## SCR-003 직무 찾기 - 흥미
 
-- Figma: [직무 찾기 - 흥미](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4256)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4672)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-003 직무 찾기 - 흥미](assets/wireframes/SCR-003.png)
 
@@ -63,8 +60,7 @@ version: "v.3.10"
 
 ## SCR-004 직무 찾기 - 가치관
 
-- Figma: [직무 찾기 - 가치관](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4205)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4657)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-004 직무 찾기 - 가치관](assets/wireframes/SCR-004.png)
 
@@ -75,8 +71,7 @@ version: "v.3.10"
 
 ## SCR-005 직무 찾기 - 대기
 
-- Figma: [직무 찾기 - 대기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4234)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4689)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-005 직무 찾기 - 대기](assets/wireframes/SCR-005.png)
 
@@ -88,9 +83,7 @@ version: "v.3.10"
 
 ## SCR-006 직무 찾기 - 결과
 
-- Figma: [직무 찾기 - 결과](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4457)
-- 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4841)
-- 보조 요소: [전체 유형 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4996) · [비로그인 직무 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-5026) · [비로그인 기업 형태 카드](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4966) · [링크 복사 토스트 메세지](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4965)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 
 ![SCR-006 직무 찾기 - 결과](assets/wireframes/SCR-006.png)
 
@@ -109,7 +102,7 @@ version: "v.3.10"
 | 2 | 제목 영역 | 사용자의 ‘{1순위 근무 조건 텍스트}\n{흥미 유형 1순위 텍스트} 인재’로 구성한다. |
 | 3 | 전공 영역 | 사용자가 선택한 전공 태그 내의 텍스트를 표시한다.<br>선택한 태그가 ‘전공과 관계없이 찾기’ 또는 ‘기타’인 경우, ‘전공과 관계없이 찾기’로 표시한다. |
 | 4 | 흥미 유형 영역 | 사용자의 흥미 유형 그래프와 상위 흥미 유형 설명을 표시한다.<br>1순위 흥미 유형 점수의 85% 이상인 유형을 최대 3개까지 표시한다. |
-| 5 | ‘전체 유형별 특성 보기’ 버튼 | 클릭 시 전체 유형 모달 (5-1)을 표시한다. |
+| 5 | ‘전체 유형 보기’ 버튼 | 클릭 시 전체 유형 모달 (5-1)을 표시한다. |
 | 5-1 | 전체 유형 모달 |  |
 | 6 | 선호 근무 조건 영역 | 사용자의 선호 근무 조건 1~3위를 순위대로 표시한다. |
 | 7 | 직무 카드 | 로그인 상태: 전체 내용을 확인할 수 있다.<br>비로그인 상태: 비로그인 직무 카드 (7-1)와 같이 표시한다. 직무명과 아코디언 내의 내용은 Blur 처리하며, 적합도 태그는 표시한다. ’로그인하고 결과 확인하기’ 버튼 클릭 시 [로그인] 페이지로 이동한다.<br><br>아코디언을 통해 전체 내용을 확인할 수 있으며, default는 아코디언이 닫힌 상태로 한다.<br>적합도 태그 내의 변수에는 해당 직무에 대한 사용자의 최종 점수 x100을 표시한다. |
@@ -126,11 +119,11 @@ version: "v.3.10"
 
 - 결과 저장·11·12번 규칙: 기능 정책 [결과 저장](policies/result-storage.md)
 - 0번의 「직무 찾기 DB」 레포 보관본: [spec.md의 직무 찾기 DB](spec.md#직무-찾기-db)
-- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-1145)의 5번 [로그인 안내 모달](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-1563). 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번(`SCR-032#5`)
+- 10·11번의 「로그인 안내 모달 (공통 5)」: 같은 Figma 페이지 [공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1145)의 5번 로그인 안내 모달. 레포 문서: [FEAT-012 공통 SCR-032](../FEAT-012/screen-description.md#scr-032-공통) 5번(`SCR-032#5`)
 
 ## SCR-007 직무 찾기 - 결과 공유
 
-- Figma: [직무 찾기 - 결과 공유](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2217-4708)
+- Figma: [Section 직무 찾기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-4133)
 - 원문 설명 위치: 별도 화면 설명 프레임 없음. [SCR-006](#scr-006-직무-찾기---결과)의 11·11-2·11-3 설명에 포함
 
 ![SCR-007 직무 찾기 - 결과 공유](assets/wireframes/SCR-007.png)
