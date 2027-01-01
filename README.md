@@ -33,24 +33,53 @@ Figma·Notion 원문과 이전 PR에는 옛 버전 표기가 남아 있을 수 �
 ## 폴더
 
 ```text
-versions/<서비스 버전>.md        # 그 버전의 기준 문서 목록 (자동 생성)
-updates/<서비스 버전>/           # PRD.md, IA.md
-features/<기능>/<서비스 버전>/   # 그 버전에서 바뀐 문서만
-├── spec.md                      # 기능명세
-├── screen-description.md        # 화면 설명
-├── quality-rubric.md            # 품질 평가 기준
-├── policies/                    # 정책
-├── assets/wireframes/           # 화면 이미지
-├── assets/data/                 # 참고 데이터
-├── wireframe.json               # Figma 위치
-├── elements.json                # 화면요소 ID와 원문 번호
-└── manifest.json                # 원문 출처, 문서 삭제·기능 폐기 기록
-decisions/<기능>.md              # 결정 기록
-registry/                        # 기능 목록, 취소한 서비스 버전
-scripts/ · tests/ · .github/     # 문서 관리 도구와 자동 검사
+folioo-specs/
+├── versions/                                     # 서비스 버전별 기준 문서 목록 (자동 생성)
+│   ├── README.md                                 # 서비스 버전 목록
+│   └── <서비스 버전>.md                          # 그 버전의 기준 문서와 링크 주의
+├── updates/                                      # 서비스 버전별 전체 계획
+│   └── <서비스 버전>/                            # PRD나 IA가 바뀐 버전만
+│       ├── PRD.md                                # 목적·범위
+│       ├── IA.md                                 # 메뉴·화면 구조
+│       ├── manifest.json                         # 원문 출처·수집 정보
+│       └── assets/
+│           ├── ia.png                            # IA 전체 이미지
+│           └── prd/                              # PRD 본문 이미지
+├── features/                                     # 기능별 상세 기획
+│   └── <FEAT-ID>-<영문 이름>/
+│       └── <서비스 버전>/                        # 그 버전에서 바뀐 문서만
+│           ├── spec.md                           # 기능명세. 상위 기획·관련 문서 링크 포함
+│           ├── quality-rubric.md                 # 품질 평가 기준
+│           ├── screen-description.md             # 화면 설명
+│           ├── wireframe.json                    # Figma 화면 위치와 이미지 경로
+│           ├── elements.json                     # 화면요소 ID와 버전별 원문 번호
+│           ├── manifest.json                     # 원문 출처·수집 정보, 문서 삭제·기능 폐기 기록
+│           ├── policies/
+│           │   └── <정책 이름>.md                # 정책
+│           └── assets/
+│               ├── data/                         # 참고 데이터 (CSV)
+│               ├── diagrams/                     # 구조도 이미지
+│               └── wireframes/
+│                   ├── <SCR-ID>.png              # 화면 이미지
+│                   ├── <SCR-ID>-<상태 이름>.png  # 상태·모달 이미지
+│                   ├── <SCR-ID>-<문서 버전>.png  # 이전 번호를 함께 쓰는 화면의 이전 이미지
+│                   ├── overview.png              # 기능 전체 화면 이미지
+│                   └── <구역 이름>/overview.png  # 구역이 여러 개인 기능의 구역별 전체 이미지
+├── decisions/
+│   └── <FEAT-ID>-<영문 이름>.md                  # 기능별 결정 내용과 이유
+├── registry/
+│   ├── features.json                             # 기능 ID·한글 이름·폴더
+│   └── canceled.json                             # 취소한 서비스 버전과 이유
+├── scripts/                                      # 문서 조회·수정·검사 도구
+├── tests/                                        # 도구 테스트
+├── .github/workflows/                            # PR 자동 검사, 커밋·PR 알림
+├── README.md                                     # 레포 소개와 문서 조회 방법
+├── AGENTS.md                                     # 문서 편집·커밋·PR 기준
+├── .coderabbit.yaml                              # CodeRabbit 리뷰 설정
+└── .gitignore                                    # 로컬 파일 제외 규칙
 ```
 
-`<기능>`은 `<FEAT-ID>-<영문 이름>` 형식. 한글 이름은 [기능 목록](registry/features.json)에서 확인.
+기능의 한글 이름은 [기능 목록](registry/features.json)에서 확인. 버전 폴더에 없는 문서는 앞 버전의 문서가 기준이며, 정확한 위치는 `versions/` 목록에서 확인.
 
 ## ID
 
