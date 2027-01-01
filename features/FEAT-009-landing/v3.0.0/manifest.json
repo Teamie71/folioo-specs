@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-009",
+  "planning_refs": [
+    {
+      "document_id": "DOC-014",
+      "type": "prd"
+    },
+    {
+      "document_id": "DOC-015",
+      "type": "ia"
+    },
+    {
+      "document_id": "DOC-001",
+      "type": "prd"
+    },
+    {
+      "document_id": "DOC-007",
+      "type": "ia"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-031",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "source_type": "repository",
+      "source_version": null,
+      "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
+    },
+    {
+      "document_id": "DOC-032",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v3.0.0-9 (26.09.23)",
+      "source_section_node_ids": [
+        "1677:5800"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T13:15:00Z",
+      "source_content_sha256": "18dc774ef3b5987ca691b4bb2d4f2165ac89de8051360c677d739d9050d265e8",
+      "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      },
+      "previous_source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "sources": [
+        {
+          "source_type": "figma",
+          "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+          "previous_source_url": null,
+          "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+          "source_page_node_ids": [
+            "3132:4255"
+          ],
+          "source_page_names": [
+            "v1.0.0-16 (2026.03.01)"
+          ],
+          "source_frame_node_ids": [
+            "3132:7445"
+          ],
+          "source_file_version_id": null,
+          "collected_at": "2026-12-07T10:20:00Z",
+          "source_content_sha256": "d2f6defd76aa033fb2829dad1ce6fa8b56a0354e0d938d9ebb6b68e0978b007c",
+          "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명] 배열 JSON (v1.0.0-17 병합·정정 반영 후, 공백 없는 UTF-8 직렬화)",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+          "local_revision": {
+            "status": "source-synced",
+            "date": "2026-12-07",
+            "source_updated": true,
+            "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+          },
+          "source_version": "v1.0.0-16"
+        },
+        {
+          "source_type": "figma",
+          "source_version": "v3.0.0-9",
+          "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+          "source_file_key": "190ub4CA8flVwOniEWAXRd",
+          "source_page_node_id": "1677:1132",
+          "source_page_name": "v3.0.0-9 (26.09.23)",
+          "source_section_node_ids": [
+            "1677:5800"
+          ],
+          "source_file_version_id": null,
+          "collected_at": "2026-12-07T13:15:00Z",
+          "source_content_sha256": "18dc774ef3b5987ca691b4bb2d4f2165ac89de8051360c677d739d9050d265e8",
+          "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
+          "local_revision": {
+            "status": "source-synced",
+            "date": "2026-12-07",
+            "source_updated": true,
+            "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+          }
+        }
+      ],
+      "source_note": "부분 변경 원문. v3.0.0-9 설명이 있는 요소만 갱신하고 나머지는 이전 원문 유지. sources[]에 버전별 원문 수집 정보",
+      "source_change_note": "2026-12-07 원문 정정(v3.0.0-9): 머리말 페이지명 「직무 찾기」를 「랜딩페이지」로 정정"
+    },
+    {
+      "document_id": "DOC-033",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "source_file_key": "190ub4CA8flVwOniEWAXRd",
+      "source_page_node_id": "1677:1132",
+      "source_page_name": "v3.0.0-9 (26.09.23)",
+      "source_section_node_ids": [
+        "1677:5800"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T13:15:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      },
+      "previous_source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "sources": [
+        {
+          "source_type": "figma",
+          "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+          "previous_source_url": null,
+          "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+          "source_page_node_ids": [
+            "3132:4255"
+          ],
+          "source_page_names": [
+            "v1.0.0-16 (2026.03.01)"
+          ],
+          "source_frame_node_ids": [
+            "3132:7445"
+          ],
+          "source_file_version_id": null,
+          "collected_at": "2026-12-07T10:20:00Z",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+          "local_revision": {
+            "status": "source-synced",
+            "date": "2026-12-07",
+            "source_updated": true,
+            "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+          },
+          "source_version": "v1.0.0-16"
+        },
+        {
+          "source_type": "figma",
+          "source_version": "v3.0.0-9",
+          "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+          "source_file_key": "190ub4CA8flVwOniEWAXRd",
+          "source_page_node_id": "1677:1132",
+          "source_page_name": "v3.0.0-9 (26.09.23)",
+          "source_section_node_ids": [
+            "1677:5800"
+          ],
+          "source_file_version_id": null,
+          "collected_at": "2026-12-07T13:15:00Z",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
+          "local_revision": {
+            "status": "source-synced",
+            "date": "2026-12-07",
+            "source_updated": true,
+            "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+          }
+        }
+      ],
+      "source_note": "부분 변경 원문. v3.0.0-9 설명이 있는 요소만 갱신하고 나머지는 이전 원문 유지. sources[]에 버전별 원문 수집 정보"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-027-v1.0.0-16.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-7445",
+      "source_node_id": "3132:7445",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 16649,
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출. v3.0.0-9 반영 후 이전 원문 번호 이미지로 이름 변경 (SCR-027.png → SCR-027-v1.0.0-16.png)"
+    },
+    {
+      "path": "assets/wireframes/SCR-027.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5800",
+      "source_node_id": "1677:5800",
+      "captured_at": "2026-12-07T13:15:00Z",
+      "width": 2000,
+      "height": 15993,
+      "capture_note": "Figma get_screenshot 1x로 Section 1677:5800 전체를 렌더한 뒤 화면 영역(Section 기준 x 60–2060, y 60–16053)을 화면요소 번호 마킹과 함께 추출"
+    }
+  ]
+}

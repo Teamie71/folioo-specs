@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-007",
+  "documents": [],
+  "assets": [],
+  "deprecated": {
+    "reason": "이용권 거래 내역·환불 신청도 함께 폐기. v1.0.0에서도 PG 연동 미완료로 미출시"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-006",
+  "planning_refs": [
+    {
+      "document_id": "DOC-014",
+      "type": "prd"
+    },
+    {
+      "document_id": "DOC-015",
+      "type": "ia"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-022",
+      "type": "feature-spec",
+      "path": "spec.md",
+      "source_type": "repository",
+      "source_version": null,
+      "source_note": "레포 작성 진입 문서. 상위 PRD·IA와 화면 설명 연결만 포함하며 별도 요구사항 원문 없음"
+    },
+    {
+      "document_id": "DOC-023",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255"
+      ],
+      "source_page_names": [
+        "v1.0.0-16 (2026.03.01)"
+      ],
+      "source_frame_node_ids": [
+        "3132:12030",
+        "3132:8866"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T11:09:00Z",
+      "source_content_sha256": "e4c44143cc744183c7394d1172b4319626164c47fcd0e25f8cf2b4067c8832c4",
+      "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명] 배열 JSON (v1.0.0-17 병합·정정 반영 후, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    },
+    {
+      "document_id": "DOC-024",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255",
+      "previous_source_url": null,
+      "source_file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
+      "source_page_node_ids": [
+        "3132:4255"
+      ],
+      "source_page_names": [
+        "v1.0.0-16 (2026.03.01)"
+      ],
+      "source_frame_node_ids": [
+        "3132:12030",
+        "3132:8866"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-07T11:09:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 버전에 연결",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-07",
+        "source_updated": true,
+        "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-021.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-12030",
+      "source_node_id": "3132:12030",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 10092,
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    },
+    {
+      "path": "assets/wireframes/SCR-022.png",
+      "source_url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-8866",
+      "source_node_id": "3132:8866",
+      "captured_at": "2026-12-07T10:20:00Z",
+      "width": 2114,
+      "height": 1640,
+      "capture_note": "Figma get_screenshot 1x 직접 PNG 수집. 화면 설명 Frame 안 화면 영역(오른쪽 화면 설명 열 제외)을 화면요소 번호 마킹 포함 추출"
+    }
+  ]
+}

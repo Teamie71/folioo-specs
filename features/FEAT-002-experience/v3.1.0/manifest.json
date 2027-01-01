@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-002",
+  "documents": [
+    {
+      "document_id": "DOC-009",
+      "type": "screen-description",
+      "path": "screen-description.md",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v3.1.0-1",
+      "source_section_node_ids": [
+        "133:245"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-11T17:08:00Z",
+      "source_content_sha256": "5e7f74a299352dc025696c553ffd4568e7e5bba6bcc2ac3517400d223fd5c261",
+      "source_content_basis": "v3.1.0-1 「에이전트」 Section의 에이전트 탭 아이콘(1) 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-1에 연결. v3.1.0-1에는 경험 정리 Section이 없어 에이전트 탭 아이콘(4)만 「에이전트」 Section 1 설명 적용",
+      "previous_source_note": "화면설계서 v3.0.0-9 「경험 정리 - 맵 뷰」·「경험 정리 - 리스트 뷰」·「경험 정리 - 대기」 Section(1677:1632·1677:3326·1677:3981, 수집 2026-12-05T07:58:08.486535Z). v3.1.0-1에 없는 요소는 v3.0.0-9 설명·이미지 유지. v3.0.0-9 원문 해시 0597d40fce95352cbf622665b4466bc93dff3f6ac67b3e4533b8c306d5a9b8bb(화면 설명 Frame 1677:2958·1677:3611의 [id, name, texts(id,text)] 배열 JSON. 대기 Section은 별도 화면 설명 없음)",
+      "previous_source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-11",
+        "source_updated": true,
+        "version_note": "v3.1.0-1 원문 그대로 반영. 에이전트 릴리즈로 준비 중 안내(4-1)·피드백 링크(4-2) 삭제"
+      }
+    },
+    {
+      "document_id": "DOC-010",
+      "type": "wireframe",
+      "path": "wireframe.json",
+      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "source_type": "figma",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=0-1",
+      "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
+      "source_page_node_id": "0:1",
+      "source_page_name": "v3.1.0-1",
+      "source_section_node_ids": [
+        "133:245"
+      ],
+      "source_file_version_id": null,
+      "collected_at": "2026-12-11T17:08:00Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-1에 연결. v3.1.0-1에는 경험 정리 Section이 없어 에이전트 탭 아이콘(4)만 「에이전트」 Section 1 설명 적용",
+      "previous_source_note": "화면설계서 v3.0.0-9 「경험 정리 - 맵 뷰」·「경험 정리 - 리스트 뷰」·「경험 정리 - 대기」 Section(1677:1632·1677:3326·1677:3981, 수집 2026-12-05T07:58:08.486535Z). v3.1.0-1에 없는 요소는 v3.0.0-9 설명·이미지 유지",
+      "previous_source_change_note": "2026-12-05 원문 동기화: 비로그인 데이터 처리·기본 진입 뷰·메뉴 조건·이동 규칙·빈 그룹·선택 삭제·키보드 삭제·화면 참조 및 마킹 정정; 모든 활동 생성 경로의 템플릿 적용과 로그인 합산 50개 초과 시 생성 시각 최신 순 폐기 명시; 로그인 합산 50개 초과 그룹 해제·하위 활동 미분류 이동 명시",
+      "local_revision": {
+        "status": "source-synced",
+        "date": "2026-12-11",
+        "source_updated": true,
+        "version_note": "v3.1.0-1 원문 그대로 반영. 에이전트 릴리즈로 준비 중 안내(4-1)·피드백 링크(4-2) 삭제"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/wireframes/SCR-008.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1633",
+      "source_node_id": "1677:1633",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-no-sidebar.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2184",
+      "source_node_id": "1677:2184",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-selection.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2407",
+      "source_node_id": "1677:2407",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-drag-drop.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2513",
+      "source_node_id": "1677:2513",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-minimized.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2614",
+      "source_node_id": "1677:2614",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-preview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1865",
+      "source_node_id": "1677:1865",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-preview-no-agent.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2657",
+      "source_node_id": "1677:2657",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-mid-zoom.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3260",
+      "source_node_id": "1677:3260",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3859",
+      "source_node_id": "1677:3859",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-no-sidebar.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3384",
+      "source_node_id": "1677:3384",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-group.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3444",
+      "source_node_id": "1677:3444",
+      "captured_at": "2026-12-04T23:05:18.887Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 수정한 빈 그룹 화면 1920×1080 렌더"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-activity.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3475",
+      "source_node_id": "1677:3475",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-empty-category.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3513",
+      "source_node_id": "1677:3513",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-008-loading.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3982",
+      "source_node_id": "1677:3982",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/SCR-009-skeleton.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-4033",
+      "source_node_id": "1677:4033",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 1920,
+      "height": 1080,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    },
+    {
+      "path": "assets/wireframes/map/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632",
+      "source_node_id": "1677:1632",
+      "captured_at": "2026-12-05T07:58:08.486535Z",
+      "width": 1001,
+      "height": 4096,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 원문 주석·마킹 정정 반영, 긴 변 4096px 렌더"
+    },
+    {
+      "path": "assets/wireframes/list/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3326",
+      "source_node_id": "1677:3326",
+      "captured_at": "2026-12-04T23:05:18.887Z",
+      "width": 1490,
+      "height": 4096,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집, 원문 주석·마킹 정정 반영, 긴 변 4096px 렌더"
+    },
+    {
+      "path": "assets/wireframes/wait/overview.png",
+      "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-3981",
+      "source_node_id": "1677:3981",
+      "captured_at": "2026-12-04T19:04:35Z",
+      "width": 2135,
+      "height": 2508,
+      "capture_note": "Figma get_screenshot 직접 PNG 수집"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-008",
+  "documents": [],
+  "assets": [],
+  "deprecated": {
+    "reason": "v3.0.0 공통으로 통합",
+    "replaced_by": "FEAT-012"
+  }
+}
