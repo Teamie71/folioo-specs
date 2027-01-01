@@ -1,3 +1,12 @@
+---
+document_id: DOC-046
+document_type: quality-rubric
+feature_id: FEAT-003
+update_id: UPD-003A
+version: "v.3A"
+source_version: null
+---
+
 # Folioo 경험정리 에이전트 Quality Rubric
 
 - 대상: FEAT-003 경험정리 에이전트 v.3A.3

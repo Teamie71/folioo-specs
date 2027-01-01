@@ -12,7 +12,7 @@
 
 1. [업데이트 색인](registry/updates.json)에서 대상 업데이트의 PRD·IA를 찾아 목적·범위와 기능·화면 구조 확인. IA가 없는 업데이트는 IA 변경이 없는 업데이트이므로 그 이전 업데이트 중 가장 최신 IA 기준.
 2. [기능 색인](registry/features.json)에서 기능의 `spec.md`로 이동. 명세 상단의 상위 기획·관련 문서 링크와 상세 요구사항 확인. 색인의 `status`가 `deprecated`인 기능은 폐기된 기능이며, 문서 상단에 폐기 업데이트와 대체 기능 표시.
-3. 화면 동작은 `screen-description.md`, 화면 이미지와 Figma 원문 위치는 `assets/wireframes/`·`wireframe.json`에서 확인. 기능 전용 정책은 기능 폴더의 `policies/`, 여러 기능에 공통으로 적용되는 정책은 루트 `policies/` 참조.
+3. 기능별 품질 평가 기준은 기능명세 상단의 Quality Rubric 링크에서 확인. 화면 동작은 `screen-description.md`, 화면 이미지와 Figma 원문 위치는 `assets/wireframes/`·`wireframe.json`에서 확인. 기능 전용 정책은 기능 폴더의 `policies/`, 여러 기능에 공통으로 적용되는 정책은 루트 `policies/` 참조.
 4. 기획 결정의 이유는 `decisions/<FEAT-ID>.md`에서 확인. 기록이 없는 결정도 있음.
 
 여러 기능이 함께 쓰는 공통 화면·요소도 하나의 기능으로 등록되어 있어 같은 방법으로 조회.
@@ -54,6 +54,7 @@ folioo-specs/
 ├── features/                                # 기능별 상세 문서
 │   └── <FEAT-ID>/
 │       ├── spec.md                          # 기능 개요·관련 문서·기능명세
+│       ├── quality-rubric.md                # 기능별 품질 평가 기준
 │       ├── screen-description.md            # 화면 설명·정책·예외
 │       ├── wireframe.json                   # Figma 화면설계서 위치·버전과 화면 이미지 경로
 │       ├── elements.json                    # 화면요소 참조 ID와 버전별 원문 번호
@@ -112,6 +113,7 @@ folioo-specs/
 | 파일 | 내용 |
 | --- | --- |
 | `spec.md` | 상단의 기능 개요·상위 기획·관련 문서 링크와 상세 요구사항 |
+| `quality-rubric.md` | 기능별 품질 평가 기준. 기능명세의 요구사항을 평가하기 위한 기준 |
 | `screen-description.md` | 화면 설명·정책·예외와 화면요소 참조 ID |
 | `wireframe.json` | Figma 파일·페이지·기능 Section·화면 Frame·화면설계서 버전과 이미지 경로. `screens[]`는 최신 화면, 여러 버전이 반영된 기능의 이전 버전 화면은 `previous_versions[]` |
 | `elements.json` | 화면 설명에서 참조하는 화면요소의 요소 키·버전별 원문 번호·설명 출처 버전·삭제·대체 상태 |

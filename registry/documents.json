@@ -270,6 +270,12 @@
       "type": "feature-policy",
       "feature_id": "FEAT-003",
       "path": "features/FEAT-003/policies/kakao-channel.md"
+    },
+    {
+      "document_id": "DOC-046",
+      "type": "quality-rubric",
+      "feature_id": "FEAT-003",
+      "path": "features/FEAT-003/quality-rubric.md"
     }
   ]
 }
