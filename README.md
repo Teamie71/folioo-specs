@@ -79,7 +79,7 @@ folioo-specs/
 └── .gitignore                                    # 로컬 파일 제외 규칙
 ```
 
-기능의 한글 이름은 [기능 목록](registry/features.json)에서 확인. 버전 폴더에 없는 문서는 앞 버전의 문서가 기준이며, 정확한 위치는 `versions/` 목록에서 확인.
+기능의 한글 이름은 [기능 목록](registry/features.json)에서 확인. 버전 폴더에 없는 문서는 앞 버전의 문서가 기준. 삭제·폐기된 문서는 이어받지 않으므로 `versions/` 목록에 있는 문서인지 확인.
 
 ## ID
 
