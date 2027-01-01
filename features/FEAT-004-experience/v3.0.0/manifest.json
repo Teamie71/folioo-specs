@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-004",
+  "documents": [],
+  "assets": [],
+  "deprecated": {
+    "reason": "v3.0.0 PRD 2.1 「2. 경험 정리 → 개편」에 따라 새 경험 정리로 통합",
+    "replaced_by": "FEAT-002"
+  }
+}

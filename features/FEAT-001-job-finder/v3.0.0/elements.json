@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-001",
+  "source_version": "v3.0.0-11",
+  "elements": [
+    {
+      "element_ref": "SCR-001#0",
+      "screen_id": "SCR-001",
+      "source_label": "0",
+      "name": "기능 진입 시 표시할 페이지",
+      "status": "description_only",
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+    },
+    {
+      "element_ref": "SCR-001#1",
+      "screen_id": "SCR-001",
+      "source_label": "1",
+      "name": "‘테스트 시작하기’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-002#1",
+      "screen_id": "SCR-002",
+      "source_label": "1",
+      "name": "전공 태그",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-002#2",
+      "screen_id": "SCR-002",
+      "source_label": "2",
+      "name": "‘다음 단계로 →’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-003#1",
+      "screen_id": "SCR-003",
+      "source_label": "1",
+      "name": "흥미 테스트 문항",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-003#2",
+      "screen_id": "SCR-003",
+      "source_label": "2",
+      "name": "‘다음 단계로 →’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-004#1",
+      "screen_id": "SCR-004",
+      "source_label": "1",
+      "name": "가치관 밸런스게임 카드",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-004#2",
+      "screen_id": "SCR-004",
+      "source_label": "2",
+      "name": "‘이전 문항’ 텍스트 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-005#0",
+      "screen_id": "SCR-005",
+      "source_label": "0",
+      "name": "페이지 이탈",
+      "status": "description_only",
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+    },
+    {
+      "element_ref": "SCR-006#0",
+      "screen_id": "SCR-006",
+      "source_label": "0",
+      "name": "결과 텍스트",
+      "status": "description_only",
+      "note": "원문 화면 마킹 없음"
+    },
+    {
+      "element_ref": "SCR-006#1",
+      "screen_id": "SCR-006",
+      "source_label": "1",
+      "name": "사용자 이름",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#2",
+      "screen_id": "SCR-006",
+      "source_label": "2",
+      "name": "제목 영역",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#3",
+      "screen_id": "SCR-006",
+      "source_label": "3",
+      "name": "전공 영역",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#4",
+      "screen_id": "SCR-006",
+      "source_label": "4",
+      "name": "흥미 유형 영역",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#5",
+      "screen_id": "SCR-006",
+      "source_label": "5",
+      "name": "‘전체 유형 보기’ 버튼",
+      "status": "matched",
+      "previous_versions": [
+        {
+          "version": "v3.0.0-10",
+          "name": "‘전체 유형별 특성 보기’ 버튼"
+        }
+      ]
+    },
+    {
+      "element_ref": "SCR-006#5-1",
+      "screen_id": "SCR-006",
+      "source_label": "5-1",
+      "name": "전체 유형 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#6",
+      "screen_id": "SCR-006",
+      "source_label": "6",
+      "name": "선호 근무 조건 영역",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#7",
+      "screen_id": "SCR-006",
+      "source_label": "7",
+      "name": "직무 카드",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#7-1",
+      "screen_id": "SCR-006",
+      "source_label": "7-1",
+      "name": "비로그인 직무 카드",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#8",
+      "screen_id": "SCR-006",
+      "source_label": "8",
+      "name": "기업 형태 카드",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#8-1",
+      "screen_id": "SCR-006",
+      "source_label": "8-1",
+      "name": "비로그인 기업 형태 카드",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#9",
+      "screen_id": "SCR-006",
+      "source_label": "9",
+      "name": "경험 정리 소개 영상",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#10",
+      "screen_id": "SCR-006",
+      "source_label": "10",
+      "name": "‘경험 정리 시작하기’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#11",
+      "screen_id": "SCR-006",
+      "source_label": "11",
+      "name": "‘결과 공유하기’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#11-1",
+      "screen_id": "SCR-006",
+      "source_label": "11-1",
+      "name": "링크 복사 토스트 메세지",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-006#11-2",
+      "screen_id": "SCR-006",
+      "source_label": "11-2",
+      "name": "[직무 찾기 - 결과 공유] 페이지",
+      "status": "matched",
+      "note": "SCR-007 화면에 대응"
+    },
+    {
+      "element_ref": "SCR-006#11-3",
+      "screen_id": "SCR-006",
+      "source_label": "11-3",
+      "name": "‘직무 찾기 테스트 시작하기’ 버튼",
+      "status": "matched",
+      "note": "SCR-007 화면 내 요소"
+    },
+    {
+      "element_ref": "SCR-006#12",
+      "screen_id": "SCR-006",
+      "source_label": "12",
+      "name": "‘테스트 다시 하기’ 버튼",
+      "status": "matched"
+    }
+  ]
+}

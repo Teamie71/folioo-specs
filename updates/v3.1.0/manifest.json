@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "service_version": "v3.1.0",
+  "documents": [
+    {
+      "document_id": "DOC-012",
+      "type": "prd",
+      "path": "PRD.md",
+      "source_type": "repository",
+      "source_url": null,
+      "previous_source_url": null,
+      "source_note": "레포 직접 작성. 별도 원문 없음"
+    }
+  ],
+  "assets": []
+}

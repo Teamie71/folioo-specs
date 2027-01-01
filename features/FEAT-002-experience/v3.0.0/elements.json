@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-002",
+  "source_version": "v3.0.0-9",
+  "elements": [
+    {
+      "element_ref": "SCR-008#0-1",
+      "screen_id": "SCR-008",
+      "source_label": "0-1",
+      "name": "로그인 안내 스낵바",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#0-2",
+      "screen_id": "SCR-008",
+      "source_label": "0-2",
+      "name": "이탈 방지 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#0",
+      "screen_id": "SCR-008",
+      "source_label": "0",
+      "name": "초기 생성 데이터",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#1",
+      "screen_id": "SCR-008",
+      "source_label": "1",
+      "name": "뷰 전환 세그먼트 컨트롤",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#2",
+      "screen_id": "SCR-008",
+      "source_label": "2",
+      "name": "‘실행 취소’, ‘다시 실행’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3",
+      "screen_id": "SCR-008",
+      "source_label": "3",
+      "name": "‘블록 선택 삭제’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-1",
+      "screen_id": "SCR-008",
+      "source_label": "3-1",
+      "name": "선택 삭제 상태 - 미선택",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-2",
+      "screen_id": "SCR-008",
+      "source_label": "3-2",
+      "name": "선택 삭제 상태 - 선택",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-3",
+      "screen_id": "SCR-008",
+      "source_label": "3-3",
+      "name": "‘선택한 {N}개의 블록 삭제’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-4",
+      "screen_id": "SCR-008",
+      "source_label": "3-4",
+      "name": "‘삭제 취소’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-5",
+      "screen_id": "SCR-008",
+      "source_label": "3-5",
+      "name": "선택 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#3-6",
+      "screen_id": "SCR-008",
+      "source_label": "3-6",
+      "name": "그룹 포함 선택 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4",
+      "screen_id": "SCR-008",
+      "source_label": "4",
+      "name": "에이전트 탭 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-1",
+      "screen_id": "SCR-008",
+      "source_label": "4-1",
+      "name": "준비 중 안내",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-2",
+      "screen_id": "SCR-008",
+      "source_label": "4-2",
+      "name": "‘피드백’ 텍스트 링크",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#4-3",
+      "screen_id": "SCR-008",
+      "source_label": "4-3",
+      "name": "맵 뷰 (사이드바 탭 X)",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5",
+      "screen_id": "SCR-008",
+      "source_label": "5",
+      "name": "맵 뷰 블록",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-1",
+      "name": "맵 뷰 블록 클릭 시",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-1",
+      "name": "개별 삭제 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-2",
+      "name": "활동 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-1-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-1-3",
+      "name": "그룹 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-2",
+      "name": "맵 뷰 블록 호버 시",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-1",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-1",
+      "name": "블록 추가 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-2",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-2",
+      "name": "3단계 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-3",
+      "name": "담당업무 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-2-4",
+      "screen_id": "SCR-008",
+      "source_label": "5-2-4",
+      "name": "문제해결 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-3",
+      "screen_id": "SCR-008",
+      "source_label": "5-3",
+      "name": "활동 개수 제한 안내 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#5-4",
+      "screen_id": "SCR-008",
+      "source_label": "5-4",
+      "name": "맵 뷰 드래그 앤 드롭",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6",
+      "screen_id": "SCR-008",
+      "source_label": "6",
+      "name": "‘리스트로 확인하기’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6-1",
+      "screen_id": "SCR-008",
+      "source_label": "6-1",
+      "name": "활동 미리보기 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#6-2",
+      "screen_id": "SCR-008",
+      "source_label": "6-2",
+      "name": "활동 미리보기 모달 (에이전트 X)",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-008#7",
+      "screen_id": "SCR-008",
+      "source_label": "7",
+      "name": "맵 뷰 확대/ 축소",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1",
+      "screen_id": "SCR-009",
+      "source_label": "1",
+      "name": "나의 경험 탭 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-1",
+      "name": "아코디언",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-2",
+      "screen_id": "SCR-009",
+      "source_label": "1-2",
+      "name": "케밥 메뉴 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-3",
+      "screen_id": "SCR-009",
+      "source_label": "1-3",
+      "name": "1단계 블록 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-3-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-3-1",
+      "name": "그룹 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-4",
+      "screen_id": "SCR-009",
+      "source_label": "1-4",
+      "name": "그룹 추가 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-5",
+      "screen_id": "SCR-009",
+      "source_label": "1-5",
+      "name": "그룹 개수 제한 안내 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-6",
+      "screen_id": "SCR-009",
+      "source_label": "1-6",
+      "name": "나의 경험 드래그 앤 드롭",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7",
+      "screen_id": "SCR-009",
+      "source_label": "1-7",
+      "name": "2단계 블록 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7-1",
+      "screen_id": "SCR-009",
+      "source_label": "1-7-1",
+      "name": "그룹 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-7-2",
+      "screen_id": "SCR-009",
+      "source_label": "1-7-2",
+      "name": "활동 삭제 확인 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-8",
+      "screen_id": "SCR-009",
+      "source_label": "1-8",
+      "name": "활동 추가 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#1-9",
+      "screen_id": "SCR-009",
+      "source_label": "1-9",
+      "name": "활동 개수 제한 안내 모달",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#2",
+      "screen_id": "SCR-009",
+      "source_label": "2",
+      "name": "‘이 활동 삭제’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3",
+      "screen_id": "SCR-009",
+      "source_label": "3",
+      "name": "리스트 뷰 블록",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-1",
+      "screen_id": "SCR-009",
+      "source_label": "3-1",
+      "name": "케밥 메뉴 아이콘",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2",
+      "screen_id": "SCR-009",
+      "source_label": "3-2",
+      "name": "템플릿 블록 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-1",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-1",
+      "name": "3단계 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-2",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-2",
+      "name": "담당업무 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-2-3",
+      "screen_id": "SCR-009",
+      "source_label": "3-2-3",
+      "name": "문제해결 템플릿 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-3",
+      "screen_id": "SCR-009",
+      "source_label": "3-3",
+      "name": "자유 블록 드롭다운",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#3-4",
+      "screen_id": "SCR-009",
+      "source_label": "3-4",
+      "name": "리스트뷰 드래그 앤 드롭",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#4",
+      "screen_id": "SCR-009",
+      "source_label": "4",
+      "name": "리스트 뷰 (에이전트 탭 X)",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#5",
+      "screen_id": "SCR-009",
+      "source_label": "5",
+      "name": "하위에 활동이 없는 그룹을 표시하는 경우",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#6",
+      "screen_id": "SCR-009",
+      "source_label": "6",
+      "name": "하위에 3단계 블록이 없는 활동을 표시하는 경우",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#6-1",
+      "screen_id": "SCR-009",
+      "source_label": "6-1",
+      "name": "‘새로운 블록 추가’ 버튼",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#7",
+      "screen_id": "SCR-009",
+      "source_label": "7",
+      "name": "하위에 4단계 블록이 없는 3단계 블록을 표시하는 경우",
+      "status": "matched"
+    },
+    {
+      "element_ref": "SCR-009#7-1",
+      "screen_id": "SCR-009",
+      "source_label": "7-1",
+      "name": "‘새로운 블록 추가’ 버튼",
+      "status": "matched"
+    }
+  ],
+  "unmarked_descriptions": [
+    {
+      "name": "페이지 권한",
+      "status": "description_only"
+    },
+    {
+      "name": "블록 정책",
+      "status": "description_only"
+    }
+  ],
+  "auxiliary_markers": [
+    {
+      "screen_id": "SCR-008",
+      "source_label": "7-1"
+    },
+    {
+      "screen_id": "SCR-008",
+      "source_label": "7-2"
+    }
+  ]
+}

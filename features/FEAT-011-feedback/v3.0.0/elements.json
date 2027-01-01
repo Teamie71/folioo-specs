@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-011",
+  "source_version": "v3.0.0-9",
+  "elements": [
+    {
+      "element_ref": "SCR-031#0",
+      "screen_id": "SCR-031",
+      "source_label": "0",
+      "name": "페이지 권한 및 경로",
+      "status": "description_only",
+      "note": "v3.0.0-9는 화면 머리말(페이지 경로·페이지 권한)에 기재",
+      "labels": {
+        "v1.0.0-17": "0"
+      },
+      "description_source": "v3.0.0-9",
+      "previous_versions": [
+        {
+          "version": "v1.0.0-17",
+          "note": "화면 전체 대상 설명. 원문 화면 마킹 없음"
+        }
+      ]
+    },
+    {
+      "element_ref": "SCR-031#1",
+      "screen_id": "SCR-031",
+      "source_label": "1",
+      "name": "뒤로가기 아이콘",
+      "status": "matched",
+      "labels": {
+        "v1.0.0-17": "1",
+        "v3.0.0-9": "1"
+      },
+      "description_source": "v3.0.0-9"
+    },
+    {
+      "element_ref": "SCR-031#2",
+      "screen_id": "SCR-031",
+      "source_label": "2",
+      "name": "답변 수집",
+      "status": "matched",
+      "labels": {
+        "v1.0.0-17": "2",
+        "v3.0.0-9": "2"
+      },
+      "description_source": "v3.0.0-9"
+    },
+    {
+      "element_ref": "SCR-031#3",
+      "screen_id": "SCR-031",
+      "source_label": "3",
+      "name": "텍스트 에어리어",
+      "status": "matched",
+      "labels": {
+        "v1.0.0-17": "3",
+        "v3.0.0-9": "3"
+      },
+      "description_source": "v3.0.0-9"
+    },
+    {
+      "element_ref": "SCR-031#4",
+      "screen_id": "SCR-031",
+      "source_label": "4",
+      "name": "‘제출하기’ 버튼",
+      "status": "matched",
+      "labels": {
+        "v1.0.0-17": "4",
+        "v3.0.0-9": "4"
+      },
+      "description_source": "v3.0.0-9"
+    },
+    {
+      "element_ref": "SCR-031#4-1",
+      "screen_id": "SCR-031",
+      "source_label": "4-1",
+      "name": "보상 지급 안내 모달",
+      "status": "removed",
+      "removed_in": "v3.0.0-9",
+      "labels": {
+        "v1.0.0-17": "4-1"
+      },
+      "description_source": "v1.0.0-17"
+    },
+    {
+      "element_ref": "SCR-031#4-2",
+      "screen_id": "SCR-031",
+      "source_label": "4-2",
+      "name": "피드백 제출 완료 모달",
+      "status": "matched",
+      "labels": {
+        "v1.0.0-17": "4-2",
+        "v3.0.0-9": "4-1"
+      },
+      "description_source": "v3.0.0-9"
+    },
+    {
+      "element_ref": "SCR-031#4-3",
+      "screen_id": "SCR-031",
+      "source_label": "4-3",
+      "name": "미선택 오류메세지",
+      "status": "removed",
+      "removed_in": "v3.0.0-9",
+      "labels": {
+        "v1.0.0-17": "4-3"
+      },
+      "description_source": "v1.0.0-17"
+    }
+  ],
+  "source_versions": [
+    "v1.0.0-17",
+    "v3.0.0-9"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-006",
+  "documents": [],
+  "assets": [],
+  "deprecated": {
+    "reason": "v3.0.0 PRD 2.1 「1. 인사이트 로그 → 제거」. 인사이트 로그 작성 챌린지도 함께 폐기"
+  }
+}

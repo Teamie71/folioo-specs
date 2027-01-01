@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "feature_id": "FEAT-007",
+  "source_version": "v1.0.0-17",
+  "elements": [
+    {
+      "element_ref": "SCR-023#1",
+      "screen_id": "SCR-023",
+      "source_label": "1",
+      "name": "무료 이용권 증정 이벤트 영역",
+      "status": "matched",
+      "description_source": "v1.0.0-17"
+    },
+    {
+      "element_ref": "SCR-023#2",
+      "screen_id": "SCR-023",
+      "source_label": "2",
+      "name": "첫 피드백 제출 이벤트 영역",
+      "status": "matched",
+      "note": "v1.0.0-17 화면 설명 컴포넌트와 같은 요소. 설명은 v1.0.0-17 기준으로 v1.0.0-16 원문 동기화",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-023#3",
+      "screen_id": "SCR-023",
+      "source_label": "3",
+      "name": "‘구매하기’ 버튼",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-023#4",
+      "screen_id": "SCR-023",
+      "source_label": "4",
+      "name": "이용권 만료 안내",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-023#4-1",
+      "screen_id": "SCR-023",
+      "source_label": "4-1",
+      "name": "상세 안내 툴팁",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-023#5",
+      "screen_id": "SCR-023",
+      "source_label": "5",
+      "name": "이벤트 영역",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-024#0",
+      "screen_id": "SCR-024",
+      "source_label": "0",
+      "name": "표 규칙",
+      "status": "description_only",
+      "note": "화면 전체 대상 설명. 원문 화면 마킹 없음",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-024#1",
+      "screen_id": "SCR-024",
+      "source_label": "1",
+      "name": "뒤로가기 아이콘",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-024#2",
+      "screen_id": "SCR-024",
+      "source_label": "2",
+      "name": "조회 기간",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-024#2-1",
+      "screen_id": "SCR-024",
+      "source_label": "2-1",
+      "name": "조회 기간 드롭다운",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-024#3",
+      "screen_id": "SCR-024",
+      "source_label": "3",
+      "name": "‘환불 신청’ 버튼",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#1",
+      "screen_id": "SCR-025",
+      "source_label": "1",
+      "name": "뒤로가기 아이콘",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#2",
+      "screen_id": "SCR-025",
+      "source_label": "2",
+      "name": "결제 요약",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#2-1",
+      "screen_id": "SCR-025",
+      "source_label": "2-1",
+      "name": "‘서비스 이용약관’ 텍스트 링크",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#3",
+      "screen_id": "SCR-025",
+      "source_label": "3",
+      "name": "환불 신청 사유",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#3-1",
+      "screen_id": "SCR-025",
+      "source_label": "3-1",
+      "name": "환불 신청 사유 드롭다운",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#4",
+      "screen_id": "SCR-025",
+      "source_label": "4",
+      "name": "‘환불 신청하기’ 버튼",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#4-1",
+      "screen_id": "SCR-025",
+      "source_label": "4-1",
+      "name": "환불 신청 확인 모달",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#4-2",
+      "screen_id": "SCR-025",
+      "source_label": "4-2",
+      "name": "환불 신청 완료 모달",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#5",
+      "screen_id": "SCR-025",
+      "source_label": "5",
+      "name": "환급 계좌 정보",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#5-1",
+      "screen_id": "SCR-025",
+      "source_label": "5-1",
+      "name": "은행명 드롭다운",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#5-2",
+      "screen_id": "SCR-025",
+      "source_label": "5-2",
+      "name": "예금주 텍스트 필드",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    },
+    {
+      "element_ref": "SCR-025#5-3",
+      "screen_id": "SCR-025",
+      "source_label": "5-3",
+      "name": "계좌번호 텍스트 필드",
+      "status": "matched",
+      "description_source": "v1.0.0-16"
+    }
+  ]
+}
