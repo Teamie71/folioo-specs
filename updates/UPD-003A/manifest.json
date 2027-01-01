@@ -220,6 +220,18 @@
               "version_after": "v.3A.3"
             }
           ]
+        },
+        {
+          "summary": "경험정리 에이전트 v.3A Quality Rubric 최초 등록 (기능 동작 변경 없음)",
+          "pull_request": 47,
+          "documents": [
+            {
+              "document_id": "DOC-046",
+              "path": "features/FEAT-003/quality-rubric.md",
+              "version_before": null,
+              "version_after": "v.3A"
+            }
+          ]
         }
       ]
     },
