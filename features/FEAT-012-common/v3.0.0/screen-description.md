@@ -10,10 +10,10 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.0.0-9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: Section 렌더에서 화면 영역을 화면요소 번호 마킹과 함께 추출
 
-Figma 화면설계서 v.3.9 「공통」 Section의 화면 설명. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
+Figma 화면설계서 v3.0.0-9 「공통」 Section의 화면 설명. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소
 
 ## SCR-032 공통
 

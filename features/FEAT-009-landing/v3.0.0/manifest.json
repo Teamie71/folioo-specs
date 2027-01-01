@@ -36,7 +36,7 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_page_name": "v3.0.0-9 (26.09.23)",
       "source_section_node_ids": [
         "1677:5800"
       ],
@@ -44,7 +44,7 @@
       "collected_at": "2026-12-07T13:15:00Z",
       "source_content_sha256": "18dc774ef3b5987ca691b4bb2d4f2165ac89de8051360c677d739d9050d265e8",
       "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
       "local_revision": {
         "status": "source-synced",
         "date": "2026-12-07",
@@ -62,7 +62,7 @@
             "3132:4255"
           ],
           "source_page_names": [
-            "v.1.16 (2026.03.01)"
+            "v1.0.0-16 (2026.03.01)"
           ],
           "source_frame_node_ids": [
             "3132:7445"
@@ -78,15 +78,15 @@
             "source_updated": true,
             "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
           },
-          "source_version": "v.1.16"
+          "source_version": "v1.0.0-16"
         },
         {
           "source_type": "figma",
-          "source_version": "v.3.9",
+          "source_version": "v3.0.0-9",
           "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
           "source_file_key": "190ub4CA8flVwOniEWAXRd",
           "source_page_node_id": "1677:1132",
-          "source_page_name": "v.3.9 (26.09.23)",
+          "source_page_name": "v3.0.0-9 (26.09.23)",
           "source_section_node_ids": [
             "1677:5800"
           ],
@@ -94,7 +94,7 @@
           "collected_at": "2026-12-07T13:15:00Z",
           "source_content_sha256": "18dc774ef3b5987ca691b4bb2d4f2165ac89de8051360c677d739d9050d265e8",
           "source_content_basis": "화면별 화면 설명 컴포넌트 [컴포넌트 node ID, 번호, 화면요소명, 설명 목록] 배열 JSON (Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
-          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
           "local_revision": {
             "status": "source-synced",
             "date": "2026-12-07",
@@ -114,13 +114,13 @@
       "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
       "source_file_key": "190ub4CA8flVwOniEWAXRd",
       "source_page_node_id": "1677:1132",
-      "source_page_name": "v.3.9 (26.09.23)",
+      "source_page_name": "v3.0.0-9 (26.09.23)",
       "source_section_node_ids": [
         "1677:5800"
       ],
       "source_file_version_id": null,
       "collected_at": "2026-12-07T13:15:00Z",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
       "local_revision": {
         "status": "source-synced",
         "date": "2026-12-07",
@@ -138,7 +138,7 @@
             "3132:4255"
           ],
           "source_page_names": [
-            "v.1.16 (2026.03.01)"
+            "v1.0.0-16 (2026.03.01)"
           ],
           "source_frame_node_ids": [
             "3132:7445"
@@ -152,21 +152,21 @@
             "source_updated": true,
             "version_note": "기획 담당자 확정 정정 사항을 Figma 원문과 함께 반영"
           },
-          "source_version": "v.1.16"
+          "source_version": "v1.0.0-16"
         },
         {
           "source_type": "figma",
-          "source_version": "v.3.9",
+          "source_version": "v3.0.0-9",
           "source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
           "source_file_key": "190ub4CA8flVwOniEWAXRd",
           "source_page_node_id": "1677:1132",
-          "source_page_name": "v.3.9 (26.09.23)",
+          "source_page_name": "v3.0.0-9 (26.09.23)",
           "source_section_node_ids": [
             "1677:5800"
           ],
           "source_file_version_id": null,
           "collected_at": "2026-12-07T13:15:00Z",
-          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v.3.9에 연결",
+          "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.0.0-9에 연결",
           "local_revision": {
             "status": "source-synced",
             "date": "2026-12-07",

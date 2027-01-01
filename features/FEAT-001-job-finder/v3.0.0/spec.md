@@ -3,7 +3,7 @@ document_id: DOC-002
 document_type: feature-spec
 feature_id: FEAT-001
 version: "v3.0.0-1"
-source_version: "v.1"
+source_version: "v1.0.0"
 ---
 
 # 직무 찾기 기능명세

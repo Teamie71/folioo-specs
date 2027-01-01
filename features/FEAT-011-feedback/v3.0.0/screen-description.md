@@ -10,7 +10,7 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · [Figma 화면설계서 v.1 · v.1.16 (2026.03.01)](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v.1.17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.0.0-9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · [Figma 화면설계서 v1.0.0-16 (2026.03.01)](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v1.0.0-17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 최신 원문(v3.0.0-9) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
 
 v1.0.0-17·v3.0.0-9 화면설계서를 합친 문서. v3.0.0-9는 바뀐 요소에만 설명이 있어 설명이 있는 요소는 v3.0.0-9, 나머지는 이전 원문 설명 유지. v3.0.0-9 화면에서 사라진 요소는 각 화면의 「v3.0.0-9에서 삭제된 요소」에 분리
@@ -22,7 +22,7 @@ v1.0.0-17·v3.0.0-9 화면설계서를 합친 문서. v3.0.0-9는 바뀐 요소�
 ## SCR-031 피드백
 
 - Figma v3.0.0-9: [Section 피드백](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5059) · [화면 Frame · folioo 사용 후기](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5103) · [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-5060)
-- Figma v1.0.0-17: [v.1.17 · 피드백 Frame](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51) · [보상 지급 안내 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205) · [피드백 제출 완료 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234)
+- Figma v1.0.0-17: [v1.0.0-17 · 피드백 Frame](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51) · [보상 지급 안내 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205) · [피드백 제출 완료 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234)
 
 | 항목 | 내용 |
 | --- | --- |

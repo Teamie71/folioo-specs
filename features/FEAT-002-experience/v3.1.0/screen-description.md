@@ -19,7 +19,7 @@ v3.0.0-9·v3.1.0-1 화면설계서를 합친 문서. v3.1.0-1에는 경험 정�
 - Figma: [경험 정리 - 맵 뷰](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1633)
 - 원문 설명 위치: [화면 설명](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-2958)
 - Section 전체: [경험 정리 - 맵 뷰](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1632)
-- Figma v3.1.0-1: [화면설계서 v.3A · 에이전트 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245) (에이전트 탭 아이콘 1 설명)
+- Figma v3.1.0-1: [화면설계서 v3.1.0 · 에이전트 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=133-245) (에이전트 탭 아이콘 1 설명)
 
 | 항목 | 내용 |
 | --- | --- |

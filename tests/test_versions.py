@@ -658,6 +658,18 @@ class VersionTest(unittest.TestCase):
         self.py("build_versions")
         self.assertClean()
 
+    def test_old_notation(self):
+        frame, spec = f"{A}/v1.0.0/wireframe.json", f"{A}/v1.0.0/spec.md"
+        self.py("refresh_figma_nodes", "FEAT-001", "--from", "10", "--to", "20", "--page", "v.1.2 (26.01.01)", "--write")
+        data = json.loads(self.read(frame))
+        self.assertEqual((data["version"], data["figma"]["page"]["name"]), ("v1.0.0-2", "v.1.2 (26.01.01)"))
+        self.write(spec, self.read(spec) + "\n- 원문: 화면설계서 v.3A.3\n")
+        self.py("build_versions")
+        out = self.py("check_specs")
+        self.assertIn("v.1.2 → v1.0.0-2 변경 제안", out)
+        self.assertIn("v.3A.3 → v3.1.0-3 변경 제안", out)
+        self.assertIn("오류 0건", out)
+
 
 if __name__ == "__main__":
     unittest.main()

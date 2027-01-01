@@ -14,7 +14,7 @@ source_version: null
 - 이전 기획: [v1.0.0 공통 기능명세](../../FEAT-008-common/v1.0.0/spec.md). 옛 ID FEAT-008
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3A · v.3A.3 공통 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61) · [Figma 화면설계서 v.3 · 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)
+- 원문: [Figma 화면설계서 v3.1.0-3 공통 Section](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61) · [Figma 화면설계서 v3.0.0 · 공통 Section](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1133)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v3.0.0
 
@@ -26,7 +26,7 @@ source_version: null
   - `v3.1.0` 토스트 메세지 공통 인터랙션
   - `v3.1.0` 요청 처리 실패 토스트 메세지
 - 상세 범위: SCR-032 공통
-- 선택 원문: Figma 화면설계서 v.3 v.3.9, Figma 화면설계서 v.3A v.3A.3(5·6 갱신, 10·토스트 메세지 공통 인터랙션 처리 추가)
+- 선택 원문: Figma 화면설계서 v3.0.0-9, Figma 화면설계서 v3.1.0-3(5·6 갱신, 10·토스트 메세지 공통 인터랙션 처리 추가)
 - 다른 기능의 화면 설명에서 「(공통 N)」은 이 문서 SCR-032의 N번 요소
 
 ## 2. 상세 기획

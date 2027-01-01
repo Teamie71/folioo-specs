@@ -10,14 +10,14 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.1 · v.1.16 (2026.03.01)](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v.1.17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v1.0.0-16 (2026.03.01)](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v1.0.0-17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 화면 설명 Frame 안 화면 영역을 화면요소 번호 마킹과 함께 추출
 
-Figma 화면설계서 v.1의 화면 설명 Frame 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. v1.0.0-16 페이지를 기준으로 v1.0.0-17 페이지의 변경·추가 화면을 병합.
+Figma 화면설계서 v1.0.0의 화면 설명 Frame 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. v1.0.0-16 페이지를 기준으로 v1.0.0-17 페이지의 변경·추가 화면을 병합.
 
 ## SCR-031 피드백
 
-- Figma: [v.1.17 · 피드백 Frame](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51) · [보상 지급 안내 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205) · [피드백 제출 완료 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234)
+- Figma: [v1.0.0-17 · 피드백 Frame](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3322-51) · [보상 지급 안내 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3205) · [피드백 제출 완료 모달](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3423-3234)
 
 ![SCR-031 피드백](assets/wireframes/SCR-031.png)
 

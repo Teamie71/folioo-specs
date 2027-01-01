@@ -5,11 +5,11 @@
   "version": "v3.0.0-9",
   "figma": {
     "file_key": "190ub4CA8flVwOniEWAXRd",
-    "file_name": "화면설계서 v.3",
+    "file_name": "화면설계서 v3.0.0",
     "file_version_id": null,
     "page": {
       "node_id": "1677:1132",
-      "name": "v.3.9 (26.09.23)",
+      "name": "v3.0.0-9 (26.09.23)",
       "url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132"
     },
     "sections": [
@@ -68,12 +68,12 @@
       "version": "v1.0.0-16",
       "figma": {
         "file_key": "Vhl8JjF7WTTRWFTQbhmMxM",
-        "file_name": "화면설계서 v.1",
+        "file_name": "화면설계서 v1.0.0",
         "file_version_id": null,
         "pages": [
           {
             "node_id": "3132:4255",
-            "name": "v.1.16 (2026.03.01)",
+            "name": "v1.0.0-16 (2026.03.01)",
             "url": "https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255"
           }
         ]

@@ -19,9 +19,9 @@ DOCUMENT = re.compile(r"v(\d+)\.(\d+)\.(\d+)-([1-9]\d*)")
 # 기능 폴더 / 서비스 버전 / 나머지
 PLACE = re.compile(r"features/((FEAT-\d+)-[a-z0-9-]+)/(v\d+\.\d+\.\d+)(?:/(.*))?")
 SCREEN = ("screen-description.md", "wireframe.json")
-# 전환 전 Figma 페이지 이름(v.1.16·v.3.9·v.3A.3)의 서비스 버전 대응
-LEGACY_SERVICE = {"1": "v1.0.0", "3": "v3.0.0", "3A": "v3.1.0"}
-LEGACY_PAGE = re.compile(r"v\.(\d+[A-Z]?)\.(\d+)(?!\d)")
+# 원문에 남아 있는 옛 표기(v.3·v.3A.3)의 서비스 버전 대응
+LEGACY_SERVICE = {"1": "v1.0.0", "2": "v2.0.0", "3": "v3.0.0", "3A": "v3.1.0"}
+LEGACY = re.compile(r"(?<![\w.])v\.(1|2|3A|3)(?:\.(\d+))?(?![\dA-Za-z])")
 
 
 def service_key(value):
@@ -39,15 +39,15 @@ def service_of(value):
     return value.rsplit("-", 1)[0] if document_key(value) else None
 
 
+def new_notation(text):
+    """옛 버전 표기를 새 표기로 변환 (v.3A.3 → v3.1.0-3)"""
+    return LEGACY.sub(lambda m: LEGACY_SERVICE[m.group(1)] + (f"-{m.group(2)}" if m.group(2) else ""), text or "")
+
+
 def page_version(name):
-    """Figma 페이지 이름의 문서 버전. 전환 전 이름은 새 표기로 바꿔 반환."""
-    m = DOCUMENT.match(name or "")
-    if m:
-        return m.group(0)
-    m = LEGACY_PAGE.match(name or "")
-    if m and m.group(1) in LEGACY_SERVICE:
-        return f"{LEGACY_SERVICE[m.group(1)]}-{m.group(2)}"
-    return None
+    """Figma 페이지 이름의 문서 버전"""
+    m = DOCUMENT.match(new_notation(name))
+    return m.group(0) if m else None
 
 
 def front_matter(text):

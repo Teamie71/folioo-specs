@@ -9,7 +9,7 @@ version: "v3.0.0-11"
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.11 (26.12.30)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1144) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.0.0-11 (26.12.30)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=2318-1144) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 화면별 이미지는 각 화면 항목, Section 전체는 [overview.png](assets/wireframes/overview.png). 원문 Frame 밖 번호 마킹 포함
 
 원문 Section의 화면 옆 「화면 설명」 프레임 내용을 화면별로 옮긴 문서. 번호는 원문 마킹 번호, 「컴포넌트 + 액션」과 「시나리오 : 예상 결과」는 원문 문구 그대로 유지.

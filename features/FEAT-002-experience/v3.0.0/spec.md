@@ -3,7 +3,7 @@ document_id: DOC-008
 document_type: feature-spec
 feature_id: FEAT-002
 version: "v3.0.0-9"
-source_version: "v.3.9"
+source_version: "v3.0.0-9"
 revision_status: source-synced
 ---
 

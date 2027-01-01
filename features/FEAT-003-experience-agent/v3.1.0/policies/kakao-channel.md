@@ -3,13 +3,13 @@ document_id: DOC-045
 document_type: feature-policy
 feature_id: FEAT-003
 version: "v3.1.0-1"
-source_version: "v.3A"
+source_version: "v3.1.0"
 ---
 
 # 카카오톡 채널 정책
 
 - 기능명세: [경험정리 에이전트](../spec.md) · 화면 설명: [screen-description.md](../screen-description.md) (카카오톡 진입·표시: SCR-033#17, SCR-033#17-1, SCR-033#8-3)
-- 원문: [Notion v.3A 카톡](https://app.notion.com/p/44466be5909b80f4a4ecc909ac1711e3) · 원문 수집 정보: [manifest.json](../manifest.json)
+- 원문: [Notion v3.1.0 카톡](https://app.notion.com/p/44466be5909b80f4a4ecc909ac1711e3) · 원문 수집 정보: [manifest.json](../manifest.json)
 - 도입: v3.0.0 · 전면 개편: v3.1.0. 표시 없는 항목은 v3.1.0 기준
 - 이전 기획: [v3.0.0 카카오톡 채널 정책](../../v3.0.0/policies/kakao-channel.md)
 

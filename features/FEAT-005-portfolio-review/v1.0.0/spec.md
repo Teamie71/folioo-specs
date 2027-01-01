@@ -17,7 +17,7 @@ source_version: null
 - 요구사항 원문: [Notion 포트폴리오 첨삭 요구사항](https://app.notion.com/p/4a966be5909b83bbbd9501ddc6df55c1) — 각 페이지 1번 섹션부터 반영
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.1 · v.1.16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v.1.17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437)
+- 원문: [Figma 화면설계서 v1.0.0-16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255) · [v1.0.0-17](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3308-6437)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v1.0.0
 
@@ -27,7 +27,7 @@ source_version: null
   - 지원 정보·기업 분석을 바탕으로 공고 맞춤형 포트폴리오 첨삭 가이드 제공
   - 텍스트형 포트폴리오 또는 PDF 포트폴리오(OCR·구조화) 선택
 - 상세 범위: SCR-015 포트폴리오 첨삭 - 메인, SCR-016 포트폴리오 첨삭 - 지원 정보, SCR-017 포트폴리오 첨삭 - 포트폴리오 선택, SCR-018 포트폴리오 첨삭 - 기업 분석, SCR-019 포트폴리오 첨삭 - 첨삭 생성 대기, SCR-020 포트폴리오 첨삭 - 첨삭 결과
-- 선택 원문: Figma 화면설계서 v.1 v.1.16·v.1.17 병합
+- 선택 원문: Figma 화면설계서 v1.0.0-16·v1.0.0-17 병합
 - v3.0.0 적용: v3.0.0 PRD 2.1 「3. 포트폴리오 첨삭 → 유지」의 변경(텍스트형 포트폴리오 선택 제외 등)은 이후 반영 예정. 현재 본문은 v1.0.0 기준
 
 ## 2. 기업 분석 정보 생성

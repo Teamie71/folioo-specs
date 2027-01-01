@@ -10,7 +10,7 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3A · v.3A.3](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60) · [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.1.0-3](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60) · [Figma 화면설계서 v3.0.0-9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: 최신 원문(v3.1.0-3) 화면을 화면요소 번호 마킹과 함께 추출. 이전 원문 번호 이미지는 `<SCR-ID>-v<버전>.png`로 보관
 
 v3.0.0-9·v3.1.0-3 화면설계서를 합친 문서. v3.1.0-3 「공통」 Section은 토스트 메세지 공통 인터랙션 처리(추가)와 5·6·10(v3.1.0-1과 동일)만 포함하여 설명이 있는 요소는 v3.1.0-3, 나머지는 v3.0.0-9 설명 유지. 화면요소명과 설명은 원문 문구 유지. 다른 기능의 화면 설명에서 「(공통 N)」으로 참조하는 요소

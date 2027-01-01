@@ -13,7 +13,7 @@ source_version: null
 - 관련 기능: [FEAT-002 경험 정리 기능명세](../../FEAT-002-experience/v3.0.0/spec.md) — 블록 정책·활동 생성 공통 기준
 - 관련 정책: [블록 기본 데이터·템플릿·placeholder](../../FEAT-002-experience/v3.0.0/policies/block-templates.md) · [카카오톡 채널 정책](policies/kakao-channel.md)
 - 품질 평가 기준: [Quality Rubric](quality-rubric.md)
-- 화면 설명: [screen-description.md](screen-description.md) · 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json) — Figma 화면설계서 v.3A.3 기준
+- 화면 설명: [screen-description.md](screen-description.md) · 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json) — Figma 화면설계서 v3.1.0-3 기준
 - 원문: [Notion 에이전트 요구사항](https://app.notion.com/p/41f66be5909b80bcb8d6d1c0b5e51cad)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v3.0.0 · 전면 개편: v3.1.0. 표시 없는 항목은 v3.1.0 기준

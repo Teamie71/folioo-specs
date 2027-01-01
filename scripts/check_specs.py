@@ -12,7 +12,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import versioning  # noqa: E402
-from versioning import PLACE, Specs, document_key, page_version, service_key, service_of  # noqa: E402
+from versioning import LEGACY, PLACE, Specs, document_key, page_version, service_key, service_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -62,6 +62,13 @@ if errors:
         print(f"오류: {e}")
     print(f"검사 중단: 읽을 수 없는 파일 {len(errors)}건. 충돌을 해결한 뒤 다시 실행 (versions/는 build_versions.py로 다시 만들고, manifest.json·features.json은 양쪽 항목을 모두 남김)")
     sys.exit(1)
+
+# 옛 버전 표기
+for root in ("features", "updates", "decisions", "registry"):
+    for path in sorted(glob.glob(f"{root}/**/*.md", recursive=True) + glob.glob(f"{root}/**/*.json", recursive=True)):
+        old = sorted({m.group(0) for m in LEGACY.finditer(open(path, encoding="utf-8").read())})
+        if old:
+            warn(f"{path}: 버전 규칙과 다른 표기 {', '.join(f'{v} → {versioning.new_notation(v)}' for v in old)} 변경 제안 (기획 담당자가 승인하면 변경)")
 
 # 2. 상대 링크
 md_files = sorted(p for p in set(glob.glob("**/*.md", recursive=True)) if not p.startswith("versions/"))

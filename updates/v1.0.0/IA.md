@@ -2,12 +2,12 @@
 document_id: DOC-015
 document_type: ia
 version: "v1.0.0-1"
-source_version: "v.1"
+source_version: "v1.0.0"
 ---
 
 # v1.0.0 IA
 
-- 원문: [Figma IA v.1](https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=10-160)
+- 원문: [Figma IA v1.0.0](https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=10-160)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 상위 기획: [v1.0.0 PRD](PRD.md)
 
@@ -47,9 +47,9 @@ source_version: "v.1"
 
 ## 미출시 항목
 
-- 이용권 메뉴 미출시: v.1 출시 시 PG 연동 미완료로 이용권 정책과 관련 페이지 전체 제외
+- 이용권 메뉴 미출시: v1.0.0 출시 시 PG 연동 미완료로 이용권 정책과 관련 페이지 전체 제외
 - 해당 항목: 「이용권」 최상위메뉴와 컨텐츠(잔여 이용권 현황·프로모션 배너·상품 목록), 프로필의 「이용권 거래 내역」
-- 원문 IA에는 미출시 표시 없음. 관련 정책은 [v.1 PRD 6.1 비즈니스 모델](PRD.md#61-비즈니스-모델)의 미출시 안내 참조
+- 원문 IA에는 미출시 표시 없음. 관련 정책은 [v1.0.0 PRD 6.1 비즈니스 모델](PRD.md#61-비즈니스-모델)의 미출시 안내 참조
 
 ## 범례
 
@@ -65,4 +65,4 @@ source_version: "v.1"
 
 ## 원문 이미지
 
-![v.1 IA](assets/ia.png)
+![v1.0.0 IA](assets/ia.png)

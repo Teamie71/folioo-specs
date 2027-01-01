@@ -2,12 +2,12 @@
 document_id: DOC-007
 document_type: ia
 version: "v3.0.0-1"
-source_version: "v.3"
+source_version: "v3.0.0"
 ---
 
 # v3.0.0 IA
 
-- 원문: [Figma IA v.3](https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=4-195)
+- 원문: [Figma IA v3.0.0](https://www.figma.com/design/AAYZkVCC4agWvx9VH88zFL/IA?node-id=4-195)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 상위 기획: [v3.0.0 PRD](PRD.md)
 
@@ -54,4 +54,4 @@ source_version: "v.3"
 
 ## 원문 이미지
 
-![v.3 IA](assets/ia.png)
+![v3.0.0 IA](assets/ia.png)

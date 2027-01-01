@@ -2,12 +2,12 @@
 document_id: DOC-014
 document_type: prd
 version: "v1.0.0-1"
-source_version: "v.1"
+source_version: "v1.0.0"
 ---
 
 # v1.0.0 PRD
 
-- 원문: [Notion v.1 PRD](https://app.notion.com/p/v-1-PRD-66f66be5909b82628a5f01fc71ca874d)
+- 원문: [Notion v1.0.0 PRD](https://app.notion.com/p/v-1-PRD-66f66be5909b82628a5f01fc71ca874d)
 - 원문 수집 정보: [manifest.json](manifest.json)
 
 ## 1️⃣ 기본 정보
@@ -1313,7 +1313,7 @@ source_version: "v.1"
 
 ### 6.1 비즈니스 모델
 
-※ 이용권 미출시: v.1 출시 시 PG 연동 미완료로 이용권 정책과 관련 페이지 전체 제외. 5.1 지원 정보의 이용권 차감, 6.1 비즈니스 모델, 6.2 이용권 지급을 포함한 이용권 관련 내용은 준비만 하고 출시하지 않음
+※ 이용권 미출시: v1.0.0 출시 시 PG 연동 미완료로 이용권 정책과 관련 페이지 전체 제외. 5.1 지원 정보의 이용권 차감, 6.1 비즈니스 모델, 6.2 이용권 지급을 포함한 이용권 관련 내용은 준비만 하고 출시하지 않음
 
 - 기능별 이용권 판매
   - 1회권, 3회권, 5회권으로 구성

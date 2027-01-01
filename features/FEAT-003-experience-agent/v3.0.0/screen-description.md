@@ -10,10 +10,10 @@ revision_status: source-synced
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.3 · v.3.9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.0.0-9 (26.09.23)](https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: Section 렌더에서 화면 영역을 화면요소 번호 마킹과 함께 추출
 
-Figma 화면설계서 v.3.9 「에이전트」·「카카오톡 연동」 Section의 화면 설명. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../../FEAT-002-experience/v3.0.0/screen-description.md) 화면 안에 표시
+Figma 화면설계서 v3.0.0-9 「에이전트」·「카카오톡 연동」 Section의 화면 설명. 번호는 원문 마킹 번호, 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../../FEAT-002-experience/v3.0.0/screen-description.md) 화면 안에 표시
 
 ## SCR-033 에이전트
 
@@ -55,7 +55,7 @@ Figma 화면설계서 v.3.9 「에이전트」·「카카오톡 연동」 Sectio
 | 6-3 | 한도 초과 토스트 메세지 |  |
 | 7 | 에이전트 응답 알림 토스트 메세지 | 아래 상태에서 에이전트의 작업이 완료되어 응답을 수신하는 경우 표시한다.<br>에이전트 리스트 표시 중<br>타 에이전트 채팅 표시 중<br>에이전트 탭이 닫힌 상태<br>현재 표시하고 있는 에이전트의 작업이 완료되어 응답을 수신하는 경우에는 표시하지 않는다.<br>토스트 메세지 내의 ‘확인하기’ 클릭 시 해당 에이전트 채팅을 표시한다. |
 
-- 3번 작업 중 스트리밍 문구: 원문 링크 대상인 Notion 「에이전트」 4. 노드별 스트리밍 문구 → [v.3 기능명세 4. 노드별 스트리밍 문구](spec.md#4-노드별-스트리밍-문구)
+- 3번 작업 중 스트리밍 문구: 원문 링크 대상인 Notion 「에이전트」 4. 노드별 스트리밍 문구 → [v3.0.0 기능명세 4. 노드별 스트리밍 문구](spec.md#4-노드별-스트리밍-문구)
 
 ## SCR-034 카카오톡 연동
 

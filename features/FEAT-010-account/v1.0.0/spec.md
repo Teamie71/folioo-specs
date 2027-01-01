@@ -14,7 +14,7 @@ source_version: null
 - 공통 화면: [FEAT-008 공통](../../FEAT-008-common/v1.0.0/spec.md) — 내비게이션 바·공통 모달·제목 수정·Footer
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.1 · v.1.16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255)
+- 원문: [Figma 화면설계서 v1.0.0-16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v1.0.0
 
@@ -24,7 +24,7 @@ source_version: null
   - 소셜 로그인
   - 약관 조회·회원 탈퇴
 - 상세 범위: SCR-028 로그인, SCR-029 약관, SCR-030 회원 탈퇴
-- 선택 원문: Figma 화면설계서 v.1 v.1.16
+- 선택 원문: Figma 화면설계서 v1.0.0-16
 - v3.0.0 적용: v3.0.0 기준: 로그인·약관·회원 탈퇴 유지
 
 ## 2. 상세 기획

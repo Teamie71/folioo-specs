@@ -15,7 +15,7 @@ source_version: null
 - 요구사항 원문: [Notion 경험정리 요구사항](https://app.notion.com/p/61566be5909b8344bcd2013662e56a22) — 1번 섹션부터 반영
 - 화면 설명: [screen-description.md](screen-description.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v.1 · v.1.16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255)
+- 원문: [Figma 화면설계서 v1.0.0-16](https://www.figma.com/design/Vhl8JjF7WTTRWFTQbhmMxM/?node-id=3132-4255)
 - 원문 수집 정보: [manifest.json](manifest.json)
 - 도입: v1.0.0
 
@@ -25,7 +25,7 @@ source_version: null
   - AI 대화로 경험을 4단계에 걸쳐 수집하고 텍스트형 포트폴리오로 정리
   - 대화 중 인사이트 로그 멘션·유사도 높은 로그 자동 참고, 파일 첨부 지원
 - 상세 범위: SCR-010 경험 정리 - 메인, SCR-011 경험 정리 - 설정, SCR-012 경험 정리 - AI 대화, SCR-013 경험 정리 - 포트폴리오 생성 대기, SCR-014 경험 정리 - 포트폴리오
-- 선택 원문: Figma 화면설계서 v.1 v.1.16
+- 선택 원문: Figma 화면설계서 v1.0.0-16
 
 ## 2. AI 대화
 
