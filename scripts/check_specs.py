@@ -373,7 +373,7 @@ for path in md_files + sorted(glob.glob("**/*.json", recursive=True)):
         for ident in sorted(set(re.findall(prefix + r"-\d{3}(?!\d)", text))):
             if ident not in reg:
                 err(f"{path}: 레포에 없는 ID 언급 ({ident})")
-    if re.search(r"UPD-\d", text) and not path.startswith("updates/") and path != "README.md":
+    if re.search(r"UPD-\d", text) and not path.startswith("updates/") and path != "AGENTS.md":
         err(f"{path}: 삭제된 업데이트 ID(UPD) 언급")
     if path.endswith(".md"):
         for ref in sorted(set(re.findall(r"SCR-\d{3}#\d+(?:-\d+)*", text))):
