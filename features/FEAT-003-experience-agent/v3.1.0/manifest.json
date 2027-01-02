@@ -56,8 +56,8 @@
         "397:220"
       ],
       "source_file_version_id": null,
-      "collected_at": "2027-01-02T15:35:21Z",
-      "source_content_sha256": "364a9c804c2d1d40df69aba3ef784e78a06eeae7638547d7335b535546c7e220",
+      "collected_at": "2027-01-02T16:49:08Z",
+      "source_content_sha256": "26640c18027bbf294e8ce72ce85b985c1fb19a5cde7404b7abe9ebfdf8841312",
       "source_content_basis": "화면 설명 행별 [번호(미표기 시 null), 화면요소명, 설명 목록] 배열 JSON (node ID 제외, 설명 줄바꿈 단위로 목록화, Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-4에 연결",
       "previous_source_note": "화면설계서 v3.0.0-9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
@@ -76,7 +76,7 @@
         "397:220"
       ],
       "source_file_version_id": null,
-      "collected_at": "2027-01-02T15:35:21Z",
+      "collected_at": "2027-01-02T16:49:08Z",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-4에 연결",
       "previous_source_note": "화면설계서 v3.0.0-9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
     },
@@ -427,10 +427,10 @@
       "path": "assets/wireframes/overview.png",
       "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-220",
       "source_node_id": "397:220",
-      "captured_at": "2027-01-02T15:35:21Z",
-      "width": 923,
+      "captured_at": "2027-01-02T16:49:08Z",
+      "width": 916,
       "height": 4096,
-      "capture_note": "Figma get_screenshot로 Section 397:220 전체를 렌더하고 긴 변 4096px로 축소. 화면 설명 패널 포함. 네트워크 제한으로 get_screenshot 인라인 PNG 사용"
+      "capture_note": "Figma get_screenshot로 Section 397:220 전체를 긴 변 4096px로 렌더. 화면 설명 패널 포함. 네트워크 제한으로 get_screenshot 인라인 PNG 사용"
     }
   ]
 }

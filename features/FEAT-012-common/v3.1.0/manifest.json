@@ -34,8 +34,8 @@
         "397:171"
       ],
       "source_file_version_id": null,
-      "collected_at": "2027-01-02T15:35:21Z",
-      "source_content_sha256": "5c884d273818be57cc3f942334fc20bb48cc0e70db16c949eb6ed955710e881d",
+      "collected_at": "2027-01-02T16:49:08Z",
+      "source_content_sha256": "59835d317e40a89aad6e7fd3c7684995eda43bee831566c21528dbb9d9a2733e",
       "source_content_basis": "화면 설명 행별 [번호(미표기 시 null), 화면요소명, 설명 목록] 배열 JSON (node ID 제외, 설명 줄바꿈 단위로 목록화, Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
       "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-4에 연결. v3.1.0-4 「공통」 Section은 토스트 메세지 공통 인터랙션 처리와 5·6·10만 포함하는 부분 변경 원문",
       "previous_source_note": "화면설계서 v3.0.0-9 「공통」 Section(1677:1133). v3.1.0-3에 없는 요소는 v3.0.0-9 설명 유지",
