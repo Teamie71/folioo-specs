@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feature_id": "FEAT-012",
-  "source_version": "v3.1.0-3",
+  "source_version": "v3.1.0-4",
   "unmarked_descriptions": [
     {
       "screen_id": "SCR-032",
@@ -25,7 +25,7 @@
       "screen_id": "SCR-032",
       "name": "토스트 메세지 공통 인터랙션 처리",
       "status": "description_only",
-      "description_source": "v3.1.0-3"
+      "description_source": "v3.1.0-4"
     },
     {
       "screen_id": "SCR-032",
@@ -38,7 +38,8 @@
   "source_versions": [
     "v3.0.0-9",
     "v3.1.0-1",
-    "v3.1.0-3"
+    "v3.1.0-3",
+    "v3.1.0-4"
   ],
   "elements": [
     {
@@ -203,7 +204,8 @@
       "status": "matched",
       "labels": {
         "v3.0.0-9": "5",
-        "v3.1.0-1": "5"
+        "v3.1.0-1": "5",
+        "v3.1.0-4": "5"
       },
       "description_source": "v3.1.0-1",
       "previous_versions": [
@@ -221,7 +223,8 @@
       "status": "matched",
       "labels": {
         "v3.0.0-9": "6",
-        "v3.1.0-1": "6"
+        "v3.1.0-1": "6",
+        "v3.1.0-4": "6"
       },
       "description_source": "v3.1.0-1",
       "previous_versions": [
@@ -282,7 +285,8 @@
       "name": "요청 처리 실패 토스트 메세지",
       "status": "matched",
       "labels": {
-        "v3.1.0-1": "10"
+        "v3.1.0-1": "10",
+        "v3.1.0-4": "10"
       },
       "description_source": "v3.1.0-1"
     }

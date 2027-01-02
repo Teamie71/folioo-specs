@@ -2,21 +2,21 @@
   "schema_version": 1,
   "document_id": "DOC-042",
   "feature_id": "FEAT-012",
-  "version": "v3.1.0-3",
+  "version": "v3.1.0-4",
   "figma": {
     "file_key": "8xFZdRpIsZUy0amDVY8SrN",
     "file_name": "화면설계서 v3.1.0",
     "file_version_id": null,
     "page": {
-      "node_id": "350:60",
-      "name": "v3.1.0-3",
-      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60"
+      "node_id": "397:170",
+      "name": "v3.1.0-4",
+      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-170"
     },
     "sections": [
       {
-        "node_id": "350:61",
+        "node_id": "397:171",
         "name": "공통 (5, 6은 기존과 동일/ 10은 추가)",
-        "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61"
+        "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-171"
       }
     ]
   },
@@ -24,10 +24,10 @@
     {
       "screen_id": "SCR-032",
       "name": "공통",
-      "section_node_id": "350:61",
+      "section_node_id": "397:171",
       "frame_node_id": null,
-      "description_node_id": "350:81",
-      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61",
+      "description_node_id": "397:191",
+      "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-171",
       "image_path": "assets/wireframes/SCR-032.png",
       "image_region": {
         "basis": "section",
@@ -39,26 +39,84 @@
       "auxiliary_nodes": [
         {
           "name": "Group 399",
-          "node_id": "350:69",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-69",
+          "node_id": "397:179",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-179",
           "image_path": "assets/wireframes/SCR-032.png"
         },
         {
           "name": "Group 1044",
-          "node_id": "350:66",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-66",
+          "node_id": "397:176",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-176",
           "image_path": "assets/wireframes/SCR-032.png"
         },
         {
           "name": "Group 1140",
-          "node_id": "350:62",
-          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-62",
+          "node_id": "397:172",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-172",
           "image_path": "assets/wireframes/SCR-032.png"
         }
       ]
     }
   ],
   "previous_versions": [
+    {
+      "version": "v3.1.0-3",
+      "figma": {
+        "file_key": "8xFZdRpIsZUy0amDVY8SrN",
+        "file_name": "화면설계서 v3.1.0",
+        "file_version_id": null,
+        "page": {
+          "node_id": "350:60",
+          "name": "v3.1.0-3",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60"
+        },
+        "sections": [
+          {
+            "node_id": "350:61",
+            "name": "공통 (5, 6은 기존과 동일/ 10은 추가)",
+            "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61"
+          }
+        ]
+      },
+      "screens": [
+        {
+          "screen_id": "SCR-032",
+          "name": "공통",
+          "section_node_id": "350:61",
+          "frame_node_id": null,
+          "description_node_id": "350:81",
+          "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-61",
+          "image_path": "assets/wireframes/SCR-032.png",
+          "image_region": {
+            "basis": "section",
+            "x": 60,
+            "y": 60,
+            "width": 520,
+            "height": 400
+          },
+          "auxiliary_nodes": [
+            {
+              "name": "Group 399",
+              "node_id": "350:69",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-69",
+              "image_path": "assets/wireframes/SCR-032.png"
+            },
+            {
+              "name": "Group 1044",
+              "node_id": "350:66",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-66",
+              "image_path": "assets/wireframes/SCR-032.png"
+            },
+            {
+              "name": "Group 1140",
+              "node_id": "350:62",
+              "url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-62",
+              "image_path": "assets/wireframes/SCR-032.png"
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "v3.1.0-1",
       "figma": {
