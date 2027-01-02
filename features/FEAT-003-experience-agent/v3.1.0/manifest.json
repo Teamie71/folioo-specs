@@ -46,38 +46,38 @@
       "document_id": "DOC-043",
       "type": "screen-description",
       "path": "screen-description.md",
-      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "previous_source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-170",
       "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
-      "source_page_node_id": "350:60",
-      "source_page_name": "v3.1.0-3",
+      "source_page_node_id": "397:170",
+      "source_page_name": "v3.1.0-4",
       "source_section_node_ids": [
-        "350:104"
+        "397:220"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-28T16:14:49Z",
-      "source_content_sha256": "0c13ff02d65dee348740cee304a748f6435531b49ba87e79cd70f66f79c331e6",
-      "source_content_basis": "화면별 화면 설명 컴포넌트 [번호, 화면요소명, 설명 목록] 배열 JSON (node ID 제외, Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-3에 연결",
+      "collected_at": "2027-01-02T15:35:21Z",
+      "source_content_sha256": "364a9c804c2d1d40df69aba3ef784e78a06eeae7638547d7335b535546c7e220",
+      "source_content_basis": "화면 설명 행별 [번호(미표기 시 null), 화면요소명, 설명 목록] 배열 JSON (node ID 제외, 설명 줄바꿈 단위로 목록화, Figma 줄 구분 문자 U+2028 보존, 공백 없는 UTF-8 직렬화)",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-4에 연결",
       "previous_source_note": "화면설계서 v3.0.0-9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
     },
     {
       "document_id": "DOC-044",
       "type": "wireframe",
       "path": "wireframe.json",
-      "previous_source_url": "https://www.figma.com/design/190ub4CA8flVwOniEWAXRd/?node-id=1677-1132",
+      "previous_source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60",
       "source_type": "figma",
-      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-170",
       "source_file_key": "8xFZdRpIsZUy0amDVY8SrN",
-      "source_page_node_id": "350:60",
-      "source_page_name": "v3.1.0-3",
+      "source_page_node_id": "397:170",
+      "source_page_name": "v3.1.0-4",
       "source_section_node_ids": [
-        "350:104"
+        "397:220"
       ],
       "source_file_version_id": null,
-      "collected_at": "2026-12-28T16:08:41Z",
-      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-3에 연결",
+      "collected_at": "2027-01-02T15:35:21Z",
+      "version_note": "독립 설명 버전 없음. 함께 작성된 Figma 페이지 v3.1.0-4에 연결",
       "previous_source_note": "화면설계서 v3.0.0-9 「에이전트」(1677:6200)·「카카오톡 연동」(1677:6566) Section. 이전 내용은 변경 PR로 조회"
     },
     {
@@ -170,6 +170,15 @@
       "width": 709,
       "height": 340,
       "capture_note": "Figma get_screenshot 1x로 Section 133:245 전체(렌더 여백 50px 포함)를 렌더한 뒤 카톡 이동 모달(90:362) 영역(Section 기준 x 611–1320, y 349–689)을 화면요소 번호 마킹 2-1과 함께 추출. 작업 공간에서 figma.com 접근이 막혀 앱 내장 브라우저로 내려받아 반입"
+    },
+    {
+      "path": "assets/wireframes/SCR-033-scroll-to-bottom.png",
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=405-1086",
+      "source_node_id": "405:1086",
+      "captured_at": "2027-01-02T15:35:21Z",
+      "width": 99,
+      "height": 59,
+      "capture_note": "Figma get_screenshot로 Section 397:220 전체를 렌더한 뒤 최하단 이동 버튼과 화면요소 번호 마킹 6-1-1을 함께 추출 (Section 기준 x 611–711, y 2628–2688; 렌더 비율 반영)"
     },
     {
       "path": "assets/wireframes/SCR-033-input-hover.png",
@@ -416,12 +425,12 @@
     },
     {
       "path": "assets/wireframes/overview.png",
-      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-104",
-      "source_node_id": "350:104",
-      "captured_at": "2026-12-28T16:14:49Z",
-      "width": 993,
+      "source_url": "https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-220",
+      "source_node_id": "397:220",
+      "captured_at": "2027-01-02T15:35:21Z",
+      "width": 923,
       "height": 4096,
-      "capture_note": "Figma get_screenshot로 Section 350:104 전체를 긴 변 4096px로 렌더. 화면 설명 패널 포함. 작업 공간에서 figma.com 접근이 막혀 get_screenshot 응답에 포함된 PNG로 반입"
+      "capture_note": "Figma get_screenshot로 Section 397:220 전체를 렌더하고 긴 변 4096px로 축소. 화면 설명 패널 포함. 네트워크 제한으로 get_screenshot 인라인 PNG 사용"
     }
   ]
 }

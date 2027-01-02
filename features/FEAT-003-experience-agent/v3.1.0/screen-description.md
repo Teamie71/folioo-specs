@@ -2,26 +2,26 @@
 document_id: DOC-043
 document_type: screen-description
 feature_id: FEAT-003
-version: "v3.1.0-3"
+version: "v3.1.0-4"
 ---
 
 # 경험정리 에이전트 화면 설명
 
 - 기능명세: [spec.md](spec.md)
 - 와이어프레임: [wireframe.json](wireframe.json) · 화면요소 연결: [elements.json](elements.json)
-- 원문: [Figma 화면설계서 v3.1.0-3](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-60) · 원문 수집 정보: [manifest.json](manifest.json)
+- 원문: [Figma 화면설계서 v3.1.0-4](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-170) · 원문 수집 정보: [manifest.json](manifest.json)
 - 화면 이미지: Section 렌더에서 화면 영역을 화면요소 번호 마킹과 함께 추출
 
-Figma 화면설계서 v3.1.0-3 「에이전트」 Section의 화면 설명. v3.1.0 전면 개편에 따라 화면 설명 전체를 v3.1.0-1 원문 기준으로 작성하고 v3.1.0-2·v3.1.0-3 변경을 반영. 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../../FEAT-002-experience/v3.1.0/screen-description.md) 화면 안에 표시
+Figma 화면설계서 v3.1.0-4 「에이전트」 Section의 화면 설명. v3.1.0 전면 개편에 따라 화면 설명 전체를 v3.1.0-1 원문 기준으로 작성하고 v3.1.0-2·v3.1.0-3·v3.1.0-4 변경을 반영. 화면요소명과 설명은 원문 문구 유지. 에이전트 탭은 [경험 정리](../../FEAT-002-experience/v3.1.0/screen-description.md) 화면 안에 표시
 
-- 번호 읽기: 「번호」는 v3.1.0-3 원문 마킹 번호(v3.1.0-1·v3.1.0-2 번호와 같음), 설명 속 번호 참조도 v3.1.0-3 번호
+- 번호 읽기: 「번호」는 v3.1.0-4 원문 마킹 번호, 설명 속 번호 참조도 v3.1.0-4 번호
 - 요소 키: 레포 고정 ID(`<SCR-ID>#<요소 키>`). v3.0.0-9에서 처음 등록한 요소는 v3.0.0-9 번호를 유지하고, v3.1.0-1 이후 새 요소는 쓰지 않은 번호를 부여. 버전별 번호는 [elements.json](elements.json)의 `labels`
 - 공통 참조: 「(공통 N)」은 [공통(FEAT-012)](../../FEAT-012-common/v3.1.0/screen-description.md) SCR-032의 N번 요소
 - v3.0.0-9 「카카오톡 연동」(SCR-034) 요소는 v3.1.0-1에서 에이전트 Section으로 이동하여 SCR-033 요소로 등록
 
 ## SCR-033 에이전트
 
-- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-104)
+- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-220)
 
 ![SCR-033 에이전트 채팅 - 시작 전](assets/wireframes/SCR-033.png)
 
@@ -317,6 +317,6 @@ SCR-033의 다른 화면과 응답·입력·토스트 상태. 각 이미지에 �
 
 ## Section 전체 이미지
 
-- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=350-104)
+- Figma: [Section 에이전트](https://www.figma.com/design/8xFZdRpIsZUy0amDVY8SrN/?node-id=397-220)
 
 ![에이전트 Section 전체](assets/wireframes/overview.png)
